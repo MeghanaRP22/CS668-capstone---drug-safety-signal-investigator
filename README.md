@@ -19,8 +19,23 @@ writes a signal assessment report where every claim cites its source.
 ## Setup
 1. `python -m venv .venv` and activate it
 2. `pip install -r requirements.txt`
-3. Copy `.env.example` to `.env` and add your API keys
+3. `pip install -e .` to install the `src/dsi` package for local development
+4. Copy `.env.example` to `.env` and add your API keys
 
 ## Workflow
 One branch per Jira story: `feature/DSI-<number>-<short-name>`, merged to `main`
 through a reviewed pull request.
+
+## DSI-2: Querying FAERS
+The openFDA connector returns the number of reports matching a drug and
+MedDRA adverse-event term. An optional received-date cutoff is inclusive.
+Successful counts are cached under `cache/openfda/`; cache files are ignored by
+Git.
+
+```powershell
+python -m dsi.connectors.faers ciprofloxacin "aortic aneurysm" --received-before 2017-12-31
+```
+
+Set `OPENFDA_API_KEY` in `.env` or the environment to use an openFDA API key.
+FAERS report counts are not incidence rates and do not establish that a drug
+caused an event.
