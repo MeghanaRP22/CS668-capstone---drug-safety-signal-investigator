@@ -1,194 +1,176 @@
-"""Client for querying report counts from the openFDA FAERS API."""
+"""
+openFDA FAERS connector (DSI-2).
 
+Downloads adverse-event report counts from the FDA Adverse Event Reporting
+System (FAERS) through the public openFDA API, and builds the 2x2 table used
+to compute PRR and ROR.
+
+Key idea: every count can be limited to reports RECEIVED on or before a
+cut-off date, so we can "go back in time" for the backtest.
+
+openFDA documentation: https://open.fda.gov/apis/drug/event/
+"""
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
 import os
-import re
-import sys
-from datetime import date, datetime
+import time
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
 
 import requests
 from dotenv import load_dotenv
 
-API_URL = "https://api.fda.gov/drug/event.json"
-_LUCENE_SPECIAL_CHARACTERS = re.compile(r'([+\-&|!(){}\[\]^"~*?:\\/])')
+BASE_URL = "https://api.fda.gov/drug/event.json"
+FAERS_START = "20040101"  # openFDA FAERS data begins in 2004
 
 
-class FaersAPIError(RuntimeError):
-    """Raised when openFDA returns a response the client cannot use."""
+@dataclass
+class TwoByTwo:
+    """Counts for one drug-event pair.
 
+                      event E   not event E
+        drug D           a          b
+        other drugs      c          d
+    """
+    drug: str
+    event: str
+    cutoff: str
+    a: int
+    b: int
+    c: int
+    d: int
 
-class FaersCacheError(RuntimeError):
-    """Raised when a cached response cannot be read or written."""
-
-
-def _quote_search_term(value: str) -> str:
-    term = value.strip()
-    if not term:
-        raise ValueError("Drug and adverse event must not be empty.")
-    escaped = _LUCENE_SPECIAL_CHARACTERS.sub(r"\\\1", term)
-    return f'"{escaped}"'
-
-
-def _format_cutoff(received_before: date | str | None) -> str | None:
-    if received_before is None:
-        return None
-    if isinstance(received_before, datetime):
-        received_before = received_before.date()
-    if isinstance(received_before, date):
-        return received_before.strftime("%Y%m%d")
-    try:
-        return datetime.strptime(received_before, "%Y-%m-%d").strftime("%Y%m%d")
-    except ValueError as exc:
-        raise ValueError("received_before must be a date in YYYY-MM-DD format.") from exc
+    @property
+    def total(self) -> int:
+        return self.a + self.b + self.c + self.d
 
 
 class FaersClient:
-    """Query FAERS counts for drug/event pairs, with a local JSON cache."""
+    """Small client for counting FAERS reports via openFDA, with a local cache."""
 
-    def __init__(
-        self,
-        cache_dir: str | Path | None = None,
-        api_key: str | None = None,
-        timeout: float = 30.0,
-        session: requests.Session | None = None,
-    ) -> None:
-        if timeout <= 0:
-            raise ValueError("timeout must be greater than zero.")
-        load_dotenv()
-        self.cache_dir = (
-            Path(cache_dir)
-            if cache_dir is not None
-            else Path(__file__).resolve().parents[3] / "cache" / "openfda"
-        )
-        self.api_key = api_key or os.getenv("OPENFDA_API_KEY")
-        self.timeout = timeout
-        self._session = session or requests.Session()
+    def __init__(self, api_key: str | None = None, cache_dir: str = "cache/openfda",
+                 pause_seconds: float = 0.3, max_retries: int = 4):
+        load_dotenv()  # reads OPENFDA_API_KEY from .env if present
+        self.api_key = api_key or os.getenv("OPENFDA_API_KEY") or None
+        self.cache_dir = Path(cache_dir)
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        self.pause_seconds = pause_seconds
+        self.max_retries = max_retries
 
-    def count_reports(
-        self,
-        drug: str,
-        adverse_event: str,
-        received_before: date | str | None = None,
-    ) -> int:
-        """Return the number of reports matching a drug/event and optional cutoff.
+    # ------------------------------------------------------------------ #
+    # Low-level request with caching, retries and "no match" handling
+    # ------------------------------------------------------------------ #
+    def _get(self, params: dict) -> dict:
+        """Call openFDA once (or read the cached answer). Returns the JSON body.
 
-        The cutoff is inclusive: reports received on the given date are included.
+        openFDA answers HTTP 404 when a search matches nothing; we turn that
+        into an empty result instead of an error.
         """
-        drug_term = _quote_search_term(drug)
-        event_term = _quote_search_term(adverse_event)
-        cutoff = _format_cutoff(received_before)
+        key_source = json.dumps(params, sort_keys=True)
+        cache_file = self.cache_dir / (hashlib.sha256(key_source.encode()).hexdigest() + ".json")
+        if cache_file.exists():
+            return json.loads(cache_file.read_text(encoding="utf-8"))
 
-        search = (
-            "("
-            f"patient.drug.openfda.generic_name:{drug_term} OR "
-            f"patient.drug.openfda.brand_name:{drug_term}"
-            ") AND "
-            f"patient.reaction.reactionmeddrapt:{event_term}"
-        )
-        if cutoff is not None:
-            search += f" AND receivedate:[20040101 TO {cutoff}]"
-
-        params: dict[str, str | int] = {"search": search, "limit": 1}
+        query = dict(params)
         if self.api_key:
-            params["api_key"] = self.api_key
+            query["api_key"] = self.api_key
 
-        cache_path = self._cache_path(search)
-        cached_count = self._read_cache(cache_path)
-        if cached_count is not None:
-            return cached_count
+        for attempt in range(self.max_retries):
+            response = requests.get(BASE_URL, params=query, timeout=30)
+            if response.status_code == 404:
+                body = {"meta": {"results": {"total": 0}}, "results": []}
+                break
+            if response.status_code == 429 or response.status_code >= 500:
+                time.sleep(2 ** attempt)  # rate limited or server busy: wait and retry
+                continue
+            response.raise_for_status()
+            body = response.json()
+            break
+        else:
+            raise RuntimeError(f"openFDA request failed after {self.max_retries} attempts: {params}")
 
-        response = self._session.get(API_URL, params=params, timeout=self.timeout)
-        if response.status_code == 404:
-            payload = self._response_json(response)
-            error = payload.get("error")
-            if isinstance(error, dict) and error.get("code") == "NOT_FOUND":
-                self._write_cache(cache_path, 0)
-                return 0
-        response.raise_for_status()
+        cache_file.write_text(json.dumps(body), encoding="utf-8")
+        time.sleep(self.pause_seconds)  # be polite to the API
+        return body
 
-        payload = self._response_json(response)
-        meta = payload.get("meta")
-        results = meta.get("results") if isinstance(meta, dict) else None
-        total = results.get("total") if isinstance(results, dict) else None
-        if isinstance(total, bool) or not isinstance(total, int) or total < 0:
-            raise FaersAPIError("openFDA response is missing a valid meta.results.total.")
-
-        self._write_cache(cache_path, total)
-        return total
-
-    def _cache_path(self, search: str) -> Path:
-        cache_key = hashlib.sha256(f"{API_URL}\n{search}".encode("utf-8")).hexdigest()
-        return self.cache_dir / f"{cache_key}.json"
-
-    def _read_cache(self, cache_path: Path) -> int | None:
-        if not cache_path.exists():
-            return None
-        try:
-            cached = json.loads(cache_path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            raise FaersCacheError(f"Could not read FAERS cache file: {cache_path}") from exc
-        count = cached.get("count") if isinstance(cached, dict) else None
-        if isinstance(count, bool) or not isinstance(count, int) or count < 0:
-            raise FaersCacheError(f"FAERS cache file has an invalid count: {cache_path}")
-        return count
-
-    def _write_cache(self, cache_path: Path, count: int) -> None:
-        try:
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_text(
-                json.dumps({"count": count}, sort_keys=True),
-                encoding="utf-8",
-            )
-        except OSError as exc:
-            raise FaersCacheError(f"Could not write FAERS cache file: {cache_path}") from exc
-
+    # ------------------------------------------------------------------ #
+    # Query building
+    # ------------------------------------------------------------------ #
     @staticmethod
-    def _response_json(response: requests.Response) -> dict[str, Any]:
-        try:
-            payload: Any = response.json()
-        except requests.exceptions.JSONDecodeError as exc:
-            raise FaersAPIError("openFDA returned invalid JSON.") from exc
-        if not isinstance(payload, dict):
-            raise FaersAPIError("openFDA returned an unexpected JSON response.")
-        return payload
+    def _search(drug: str | None, event: str | None, cutoff: str, start: str = FAERS_START) -> str:
+        """Build the openFDA search string.
 
+        - drug: generic (active ingredient) name, e.g. "ciprofloxacin"
+        - event: MedDRA preferred term, e.g. "aortic aneurysm" (matched exactly)
+        - cutoff: only reports received on or before this date (YYYYMMDD)
+        """
+        parts = [f"receivedate:[{start} TO {cutoff}]"]
+        if drug:
+            parts.append(f'patient.drug.openfda.generic_name:"{drug.lower()}"')
+        if event:
+            parts.append(f'patient.reaction.reactionmeddrapt.exact:"{event.upper()}"')
+        return " AND ".join(parts)
 
-def main() -> int:
-    parser = argparse.ArgumentParser(
-        description="Count openFDA FAERS reports for a drug and adverse event."
-    )
-    parser.add_argument("drug", help="Drug generic or brand name")
-    parser.add_argument("adverse_event", help="Adverse event / MedDRA term")
-    parser.add_argument(
-        "--received-before",
-        help="Inclusive FDA received-date cutoff in YYYY-MM-DD format",
-    )
-    args = parser.parse_args()
+    # ------------------------------------------------------------------ #
+    # Public methods
+    # ------------------------------------------------------------------ #
+    def count_reports(self, drug: str | None = None, event: str | None = None,
+                      cutoff: str = "20991231") -> int:
+        """Number of reports matching the drug and/or event, received by `cutoff`."""
+        body = self._get({"search": self._search(drug, event, cutoff), "limit": 1})
+        return int(body.get("meta", {}).get("results", {}).get("total", 0))
 
-    try:
-        count = FaersClient().count_reports(
-            args.drug,
-            args.adverse_event,
-            received_before=args.received_before,
-        )
-    except (
-        FaersAPIError,
-        FaersCacheError,
-        requests.RequestException,
-        ValueError,
-    ) as exc:
-        print(f"FAERS query failed: {exc}", file=sys.stderr)
-        return 1
+    def top_events(self, drug: str, cutoff: str = "20991231", limit: int = 100) -> list[tuple[str, int]]:
+        """Most frequently reported side effects (MedDRA terms) for a drug, received by `cutoff`.
 
-    print(count)
-    return 0
+        Returns a list of (event, number_of_reports), largest first. openFDA allows up to 1000.
+        """
+        body = self._get({
+            "search": self._search(drug, None, cutoff),
+            "count": "patient.reaction.reactionmeddrapt.exact",
+            "limit": min(limit, 1000),
+        })
+        return [(row["term"], int(row["count"])) for row in body.get("results", [])]
+
+    def two_by_two(self, drug: str, event: str, cutoff: str = "20991231") -> TwoByTwo:
+        """Build the 2x2 table for one drug-event pair using four counts.
+
+        a        = reports with the drug AND the event
+        a + b    = reports with the drug
+        a + c    = reports with the event (any drug)
+        N        = all reports
+        """
+        a = self.count_reports(drug=drug, event=event, cutoff=cutoff)
+        drug_total = self.count_reports(drug=drug, cutoff=cutoff)
+        event_total = self.count_reports(event=event, cutoff=cutoff)
+        all_total = self.count_reports(cutoff=cutoff)
+
+        b = drug_total - a
+        c = event_total - a
+        d = all_total - a - b - c
+        if min(a, b, c, d) < 0:
+            raise ValueError(f"Inconsistent counts for {drug} / {event}: a={a}, b={b}, c={c}, d={d}")
+        return TwoByTwo(drug=drug, event=event, cutoff=cutoff, a=a, b=b, c=c, d=d)
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    # Quick manual check, e.g.:
+    #   python -m dsi.connectors.faers ciprofloxacin "aortic aneurysm" 20171231
+    import sys
+
+    drug_name = sys.argv[1] if len(sys.argv) > 1 else "ciprofloxacin"
+    event_name = sys.argv[2] if len(sys.argv) > 2 else "aortic aneurysm"
+    cutoff_date = sys.argv[3] if len(sys.argv) > 3 else "20171231"
+
+    client = FaersClient()
+    table = client.two_by_two(drug_name, event_name, cutoff_date)
+    print(f"Drug: {table.drug} | Event: {table.event} | Reports received by {table.cutoff}")
+    print(f"  a (drug + event)        = {table.a:,}")
+    print(f"  b (drug, other events)  = {table.b:,}")
+    print(f"  c (other drugs + event) = {table.c:,}")
+    print(f"  d (other drugs, other)  = {table.d:,}")
+    print("\nTop 10 reported events for this drug:")
+    for term, n in client.top_events(drug_name, cutoff_date, limit=10):
+        print(f"  {term:<40} {n:,}")
