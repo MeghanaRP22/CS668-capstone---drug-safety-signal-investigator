@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+.venv/
+*.pyc
+data/
+cache/
+.ipynb_checkpoints/
+setup_dsi1.py
