@@ -73,3 +73,78 @@ def test_cache_is_used(tmp_path, monkeypatch):
     client.current_label("ciprofloxacin")
     client.current_label("ciprofloxacin")
     assert calls["n"] == 1
+
+
+    # ---------------- Part 3b: label history ----------------
+from dsi.connectors.labels import to_yyyymmdd
+
+FAKE_HISTORY = {
+    "metadata": {"total_pages": "1", "current_page": "1"},
+    "data": {"history": [
+        {"spl_version": "3", "published_date": "Jan 05, 2019"},
+        {"spl_version": "1", "published_date": "Mar 10, 2016"},
+        {"spl_version": "2", "published_date": "Jun 22, 2017"},
+    ]},
+}
+
+
+def test_dailymed_date_is_converted():
+    assert to_yyyymmdd("Aug 31, 2026") == "20260831"
+    assert to_yyyymmdd("2017-06-22") == "20170622"
+
+
+def test_history_is_sorted_oldest_first(tmp_path):
+    versions = FakeLabelClient(FAKE_HISTORY, tmp_path).history("abc-123")
+    assert [v.version for v in versions] == [1, 2, 3]
+    assert [v.published for v in versions] == ["20160310", "20170622", "20190105"]
+
+
+def test_history_unknown_label_is_empty(tmp_path):
+    assert FakeLabelClient(None, tmp_path).history("no-such-id") == []
+
+
+
+    # ---------------- Part 3c: label in force on a date ----------------
+from dsi.connectors.labels import LabelVersion, xml_to_text
+
+VERSIONS = [LabelVersion(1, "20160310"), LabelVersion(2, "20170622"), LabelVersion(3, "20190105")]
+
+
+def test_version_in_force_picks_newest_before_date():
+    assert LabelClient.version_in_force(VERSIONS, "20171231").version == 2
+    assert LabelClient.version_in_force(VERSIONS, "20190105").version == 3
+
+
+def test_version_in_force_before_first_version_is_none():
+    assert LabelClient.version_in_force(VERSIONS, "20150101") is None
+
+
+def test_xml_to_text_removes_tags():
+    xml = "<section><title>WARNINGS</title><p>Risk of aortic&#160;aneurysm</p></section>"
+    assert xml_to_text(xml) == "WARNINGS Risk of aortic aneurysm"
+
+
+class TimeMachineClient(LabelClient):
+    """Fake label with 3 versions: aortic aneurysm appears only from version 3 (2019)."""
+
+    def oldest_set_id(self, drug):
+        return "abc-123"
+
+    def history(self, set_id):
+        return VERSIONS
+
+    def version_text(self, set_id, version):
+        return "tendon rupture" if version < 3 else "tendon rupture. aortic aneurysm and dissection"
+
+
+def test_was_on_label_time_machine(tmp_path):
+    client = TimeMachineClient(cache_dir=str(tmp_path))
+    before = client.was_on_label("ciprofloxacin", "aortic aneurysm", "20171231")
+    after = client.was_on_label("ciprofloxacin", "aortic aneurysm", "20200101")
+    assert (before.version, before.on_label) == (2, False)   # Dec 2017: not on the label yet
+    assert (after.version, after.on_label) == (3, True)      # 2020: on the label
+
+
+def test_was_on_label_before_label_existed(tmp_path):
+    check = TimeMachineClient(cache_dir=str(tmp_path)).was_on_label("ciprofloxacin", "aortic aneurysm", "20100101")
+    assert check.version is None and check.on_label is None
