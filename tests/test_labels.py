@@ -1,0 +1,75 @@
+"""Tests for the drug-label connector, part 3a (DSI-3). Fake API answers, no internet needed."""
+from dsi.connectors.labels import LabelClient
+
+FAKE_LABEL = {
+    "results": [{
+        "set_id": "abc-123",
+        "effective_time": "20240115",
+        "version": "52",
+        "boxed_warning": ["WARNING: SERIOUS ADVERSE REACTIONS INCLUDING TENDINITIS"],
+        "warnings_and_cautions": ["5.9 Risk of Aortic Aneurysm and Dissection ..."],
+        "adverse_reactions": ["Nausea, diarrhea, rash ..."],
+    }]
+}
+
+
+class FakeLabelClient(LabelClient):
+    """Same client, but the answer comes from FAKE_LABEL instead of the internet."""
+
+    def __init__(self, answer, tmp_path):
+        super().__init__(cache_dir=str(tmp_path))
+        self.answer = answer
+        self.calls = []
+
+    def _get(self, url, params):
+        self.calls.append(params)
+        return self.answer
+
+
+def test_label_fields_are_read(tmp_path):
+    label = FakeLabelClient(FAKE_LABEL, tmp_path).current_label("Ciprofloxacin")
+    assert label.drug == "ciprofloxacin"
+    assert label.set_id == "abc-123"
+    assert label.effective_time == "20240115"
+    assert set(label.sections) == {"Boxed Warning", "Warnings and Precautions", "Adverse Reactions"}
+
+
+def test_find_side_effect_any_case(tmp_path):
+    label = FakeLabelClient(FAKE_LABEL, tmp_path).current_label("ciprofloxacin")
+    assert label.find("aortic aneurysm") == ["Warnings and Precautions"]
+    assert label.mentions("TENDINITIS")
+    assert not label.mentions("hair loss")
+
+
+def test_search_uses_generic_name_and_newest_first(tmp_path):
+    client = FakeLabelClient(FAKE_LABEL, tmp_path)
+    client.current_label("Ciprofloxacin")
+    params = client.calls[0]
+    assert params["search"] == 'openfda.generic_name:"ciprofloxacin"'
+    assert params["sort"] == "effective_time:desc"
+
+
+def test_no_label_returns_none(tmp_path):
+    assert FakeLabelClient(None, tmp_path).current_label("madeupdrug") is None
+
+
+def test_cache_is_used(tmp_path, monkeypatch):
+    """Second identical request must come from the cache, not the internet."""
+    client = LabelClient(cache_dir=str(tmp_path), pause_seconds=0)
+    calls = {"n": 0}
+
+    class FakeResponse:
+        status_code = 200
+        def json(self):
+            return FAKE_LABEL
+        def raise_for_status(self):
+            pass
+
+    def fake_get(*args, **kwargs):
+        calls["n"] += 1
+        return FakeResponse()
+
+    monkeypatch.setattr("dsi.connectors.labels.requests.get", fake_get)
+    client.current_label("ciprofloxacin")
+    client.current_label("ciprofloxacin")
+    assert calls["n"] == 1
