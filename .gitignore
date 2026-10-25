@@ -226,3 +226,5 @@ data/
 cache/
 .ipynb_checkpoints/
 setup_dsi1.py
+.DS_Store
+*.zip
