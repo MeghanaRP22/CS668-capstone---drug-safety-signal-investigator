@@ -73,3 +73,31 @@ def test_cache_is_used(tmp_path, monkeypatch):
     client.current_label("ciprofloxacin")
     client.current_label("ciprofloxacin")
     assert calls["n"] == 1
+
+
+    # ---------------- Part 3b: label history ----------------
+from dsi.connectors.labels import to_yyyymmdd
+
+FAKE_HISTORY = {
+    "metadata": {"total_pages": "1", "current_page": "1"},
+    "data": {"history": [
+        {"spl_version": "3", "published_date": "Jan 05, 2019"},
+        {"spl_version": "1", "published_date": "Mar 10, 2016"},
+        {"spl_version": "2", "published_date": "Jun 22, 2017"},
+    ]},
+}
+
+
+def test_dailymed_date_is_converted():
+    assert to_yyyymmdd("Aug 31, 2026") == "20260831"
+    assert to_yyyymmdd("2017-06-22") == "20170622"
+
+
+def test_history_is_sorted_oldest_first(tmp_path):
+    versions = FakeLabelClient(FAKE_HISTORY, tmp_path).history("abc-123")
+    assert [v.version for v in versions] == [1, 2, 3]
+    assert [v.published for v in versions] == ["20160310", "20170622", "20190105"]
+
+
+def test_history_unknown_label_is_empty(tmp_path):
+    assert FakeLabelClient(None, tmp_path).history("no-such-id") == []

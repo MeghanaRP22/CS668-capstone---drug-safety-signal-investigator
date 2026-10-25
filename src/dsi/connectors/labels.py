@@ -1,9 +1,13 @@
-"""Drug-label connector, part 3a (DSI-3).
+"""Drug-label connector (DSI-3).
 
-Gets the CURRENT official FDA label for a drug from the openFDA label API
+Part 3a: gets the CURRENT official FDA label for a drug from the openFDA label API
 and lets us ask: "Does this label mention side effect X, and in which section?"
 
-openFDA documentation: https://open.fda.gov/apis/drug/label/
+Part 3b: gets the label HISTORY from DailyMed: every past version of a label
+and the date it was published. Part 3c (label in force on a date) comes next.
+
+openFDA documentation:  https://open.fda.gov/apis/drug/label/
+DailyMed documentation: https://dailymed.nlm.nih.gov/dailymed/webservices-help/v2/spls_setid_history_api.cfm
 """
 from __future__ import annotations
 
@@ -12,12 +16,14 @@ import json
 import os
 import time
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 
 import requests
 from dotenv import load_dotenv
 
 LABEL_URL = "https://api.fda.gov/drug/label.json"
+HISTORY_URL = "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/{set_id}/history.json"
 
 # openFDA field name  ->  name of the section on the printed label
 SECTIONS = {
@@ -47,6 +53,23 @@ class Label:
         return bool(self.find(term))
 
 
+@dataclass
+class LabelVersion:
+    """One entry in a label's history: version number and the date it was published."""
+    version: int
+    published: str         # YYYYMMDD
+
+
+def to_yyyymmdd(text: str) -> str:
+    """Turn a DailyMed date like 'Aug 31, 2026' into '20260831'."""
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%Y-%m-%d", "%m/%d/%Y", "%Y%m%d"):
+        try:
+            return datetime.strptime(text.strip(), fmt).strftime("%Y%m%d")
+        except ValueError:
+            continue
+    raise ValueError(f"Unknown date format: {text!r}")
+
+
 class LabelClient:
     """Small client for drug labels, with a local cache (same idea as FaersClient)."""
 
@@ -69,7 +92,7 @@ class LabelClient:
         if self.api_key and "api.fda.gov" in url:
             query["api_key"] = self.api_key
         response = requests.get(url, params=query, timeout=30)
-        if response.status_code == 404:      # openFDA: no label matches
+        if response.status_code == 404:      # no label matches
             body = None
         else:
             response.raise_for_status()
@@ -98,6 +121,22 @@ class LabelClient:
             sections=sections,
         )
 
+    def history(self, set_id: str) -> list[LabelVersion]:
+        """Every published version of a label, oldest first (from DailyMed)."""
+        versions, page = [], 1
+        while True:
+            body = self._get(HISTORY_URL.format(set_id=set_id), {"pagesize": 100, "page": page})
+            if not body:
+                break
+            for row in body.get("data", {}).get("history", []):
+                versions.append(LabelVersion(int(row["spl_version"]), to_yyyymmdd(row["published_date"])))
+            pages = str(body.get("metadata", {}).get("total_pages", "1"))
+            total_pages = int(pages) if pages.isdigit() else 1
+            if page >= total_pages:
+                break
+            page += 1
+        return sorted(versions, key=lambda v: v.version)
+
 
 if __name__ == "__main__":
     import sys
@@ -115,3 +154,8 @@ if __name__ == "__main__":
         print(f"Sections found:  {', '.join(label.sections)}")
         where = label.find(term)
         print(f"'{term}' is in:  {', '.join(where) if where else 'NOT on the current label'}")
+
+        versions = LabelClient().history(label.set_id)
+        print(f"\nLabel history: {len(versions)} versions")
+        for v in versions:
+            print(f"  version {v.version:>3}   published {v.published}")
