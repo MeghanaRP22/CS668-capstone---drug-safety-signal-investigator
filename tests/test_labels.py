@@ -101,3 +101,50 @@ def test_history_is_sorted_oldest_first(tmp_path):
 
 def test_history_unknown_label_is_empty(tmp_path):
     assert FakeLabelClient(None, tmp_path).history("no-such-id") == []
+
+
+
+    # ---------------- Part 3c: label in force on a date ----------------
+from dsi.connectors.labels import LabelVersion, xml_to_text
+
+VERSIONS = [LabelVersion(1, "20160310"), LabelVersion(2, "20170622"), LabelVersion(3, "20190105")]
+
+
+def test_version_in_force_picks_newest_before_date():
+    assert LabelClient.version_in_force(VERSIONS, "20171231").version == 2
+    assert LabelClient.version_in_force(VERSIONS, "20190105").version == 3
+
+
+def test_version_in_force_before_first_version_is_none():
+    assert LabelClient.version_in_force(VERSIONS, "20150101") is None
+
+
+def test_xml_to_text_removes_tags():
+    xml = "<section><title>WARNINGS</title><p>Risk of aortic&#160;aneurysm</p></section>"
+    assert xml_to_text(xml) == "WARNINGS Risk of aortic aneurysm"
+
+
+class TimeMachineClient(LabelClient):
+    """Fake label with 3 versions: aortic aneurysm appears only from version 3 (2019)."""
+
+    def oldest_set_id(self, drug):
+        return "abc-123"
+
+    def history(self, set_id):
+        return VERSIONS
+
+    def version_text(self, set_id, version):
+        return "tendon rupture" if version < 3 else "tendon rupture. aortic aneurysm and dissection"
+
+
+def test_was_on_label_time_machine(tmp_path):
+    client = TimeMachineClient(cache_dir=str(tmp_path))
+    before = client.was_on_label("ciprofloxacin", "aortic aneurysm", "20171231")
+    after = client.was_on_label("ciprofloxacin", "aortic aneurysm", "20200101")
+    assert (before.version, before.on_label) == (2, False)   # Dec 2017: not on the label yet
+    assert (after.version, after.on_label) == (3, True)      # 2020: on the label
+
+
+def test_was_on_label_before_label_existed(tmp_path):
+    check = TimeMachineClient(cache_dir=str(tmp_path)).was_on_label("ciprofloxacin", "aortic aneurysm", "20100101")
+    assert check.version is None and check.on_label is None
