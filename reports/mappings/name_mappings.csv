@@ -1,0 +1,11 @@
+type,typed,standard_name,matched_by,faers_reports,suggestions
+drug,Cipro,ciprofloxacin,brand name,,
+event,aortic aneurysm,AORTIC ANEURYSM,MedDRA term,7561,
+drug,Singulair,montelukast,brand name,,
+event,suicidal thoughts,SUICIDAL IDEATION,synonym table,90450,
+drug,Ozempic,oral semaglutide,brand name,,
+event,ileus,ILEUS,MedDRA term,12142,
+drug,Keppra,levetiracetam,brand name,,
+event,DRESS,DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS,synonym table,25217,
+drug,Veozah,fezolinetant,brand name,,
+event,liver damage,DRUG-INDUCED LIVER INJURY,synonym table,30438,
