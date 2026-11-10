@@ -1,4 +1,6 @@
 """Tests for the FAERS connector (DSI-2). They use fake API answers, so no internet is needed."""
+import requests
+
 from dsi.connectors.faers import FaersClient
 
 
@@ -80,3 +82,46 @@ def test_no_match_returns_zero(tmp_path, monkeypatch):
 
     monkeypatch.setattr("dsi.connectors.faers.requests.get", lambda *a, **k: NotFound())
     assert client.count_reports("madeupdrug", "made up event", "20171231") == 0
+
+
+def test_list_of_terms_becomes_or_query():
+    s = FaersClient._search("pantoprazole", ["Taste disorder", "dysgeusia", "DYSGEUSIA"], "20121130")
+    assert ('(patient.reaction.reactionmeddrapt.exact:"TASTE DISORDER" OR '
+            'patient.reaction.reactionmeddrapt.exact:"DYSGEUSIA")') in s
+    assert s.startswith("receivedate:[20040101 TO 20121130] AND ")
+
+
+def test_single_term_list_same_as_string():
+    assert FaersClient._search("x", ["nausea"], "20121231") == FaersClient._search("x", "nausea", "20121231")
+
+
+def test_two_by_two_with_term_list(tmp_path):
+    totals = {(True, True): 60, (True, False): 10_000, (False, True): 12_060, (False, False): 12_010_000}
+    client = FakeFaersClient(totals, tmp_path)
+    t = client.two_by_two("drug a", ["HEPATITIS", "JAUNDICE"], "20121231")
+    assert t.a == 60 and t.event == "HEPATITIS; JAUNDICE"
+    assert all(" OR " in c["search"] for c in client.calls if "reactionmeddrapt" in c["search"])
+
+
+def test_timeout_is_retried(tmp_path, monkeypatch):
+    """A slow answer from openFDA should be tried again, not crash the whole run."""
+    client = FaersClient(cache_dir=str(tmp_path), pause_seconds=0)
+    monkeypatch.setattr("dsi.connectors.faers.time.sleep", lambda s: None)
+    attempts = {"n": 0}
+
+    class Ok:
+        status_code = 200
+        def json(self):
+            return {"meta": {"results": {"total": 7}}}
+        def raise_for_status(self):
+            pass
+
+    def flaky_get(*args, **kwargs):
+        attempts["n"] += 1
+        if attempts["n"] < 3:
+            raise requests.exceptions.ReadTimeout("slow")
+        return Ok()
+
+    monkeypatch.setattr("dsi.connectors.faers.requests.get", flaky_get)
+    assert client.count_reports("ciprofloxacin", cutoff="20171231") == 7
+    assert attempts["n"] == 3
