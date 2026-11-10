@@ -6,3 +6,4 @@ requests
 python-dotenv
 langgraph
 pytest
+mcp>=1.10,<2
