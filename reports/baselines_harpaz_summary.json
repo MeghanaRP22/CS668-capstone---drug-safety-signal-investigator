@@ -1,0 +1,108 @@
+{
+  "by_window": {
+    "6m": {
+      "b1_evans": {
+        "tp": 29,
+        "fn": 32,
+        "fp": 9,
+        "tn": 64,
+        "skipped": 3,
+        "sensitivity": 0.475,
+        "specificity": 0.877
+      },
+      "b2_ror_ci": {
+        "tp": 34,
+        "fn": 27,
+        "fp": 13,
+        "tn": 60,
+        "skipped": 3,
+        "sensitivity": 0.557,
+        "specificity": 0.822
+      },
+      "combined": {
+        "tp": 35,
+        "fn": 26,
+        "fp": 13,
+        "tn": 60,
+        "skipped": 3,
+        "sensitivity": 0.574,
+        "specificity": 0.822
+      }
+    },
+    "12m": {
+      "b1_evans": {
+        "tp": 24,
+        "fn": 36,
+        "fp": 5,
+        "tn": 68,
+        "skipped": 4,
+        "sensitivity": 0.4,
+        "specificity": 0.932
+      },
+      "b2_ror_ci": {
+        "tp": 29,
+        "fn": 31,
+        "fp": 13,
+        "tn": 60,
+        "skipped": 4,
+        "sensitivity": 0.483,
+        "specificity": 0.822
+      },
+      "combined": {
+        "tp": 29,
+        "fn": 31,
+        "fp": 13,
+        "tn": 60,
+        "skipped": 4,
+        "sensitivity": 0.483,
+        "specificity": 0.822
+      }
+    },
+    "24m": {
+      "b1_evans": {
+        "tp": 23,
+        "fn": 34,
+        "fp": 6,
+        "tn": 63,
+        "skipped": 11,
+        "sensitivity": 0.404,
+        "specificity": 0.913
+      },
+      "b2_ror_ci": {
+        "tp": 25,
+        "fn": 32,
+        "fp": 12,
+        "tn": 57,
+        "skipped": 11,
+        "sensitivity": 0.439,
+        "specificity": 0.826
+      },
+      "combined": {
+        "tp": 25,
+        "fn": 32,
+        "fp": 12,
+        "tn": 57,
+        "skipped": 11,
+        "sensitivity": 0.439,
+        "specificity": 0.826
+      }
+    }
+  },
+  "lead_time": {
+    "b1_evans": {
+      "positives_caught_any_window": 31,
+      "positives_scored": 61,
+      "median_lead_months": 24
+    },
+    "b2_ror_ci": {
+      "positives_caught_any_window": 34,
+      "positives_scored": 61,
+      "median_lead_months": 24.0
+    },
+    "combined": {
+      "positives_caught_any_window": 35,
+      "positives_scored": 61,
+      "median_lead_months": 24
+    }
+  }
+}

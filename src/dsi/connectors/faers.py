@@ -51,7 +51,7 @@ class FaersClient:
     """Small client for counting FAERS reports via openFDA, with a local cache."""
 
     def __init__(self, api_key: str | None = None, cache_dir: str = "cache/openfda",
-                 pause_seconds: float = 0.3, max_retries: int = 4):
+                 pause_seconds: float = 0.3, max_retries: int = 5):
         load_dotenv()  # reads OPENFDA_API_KEY from .env if present
         self.api_key = api_key or os.getenv("OPENFDA_API_KEY") or None
         self.cache_dir = Path(cache_dir)
@@ -78,7 +78,11 @@ class FaersClient:
             query["api_key"] = self.api_key
 
         for attempt in range(self.max_retries):
-            response = requests.get(BASE_URL, params=query, timeout=30)
+            try:
+                response = requests.get(BASE_URL, params=query, timeout=60)
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+                time.sleep(2 ** attempt * 5)  # slow or dropped connection: wait 5, 10, 20... seconds and retry
+                continue
             if response.status_code == 404:
                 body = {"meta": {"results": {"total": 0}}, "results": []}
                 break
@@ -99,24 +103,39 @@ class FaersClient:
     # Query building
     # ------------------------------------------------------------------ #
     @staticmethod
-    def _search(drug: str | None, event: str | None, cutoff: str, start: str = FAERS_START) -> str:
+    def _event_clause(event: str | list[str]) -> str:
+        """One MedDRA term, or a list of terms joined with OR.
+
+        Harpaz events are defined by several MedDRA terms, e.g. "acute liver injury" =
+        "DRUG-INDUCED LIVER INJURY" OR "HEPATITIS" OR ... A report counts once if it has ANY of them.
+        """
+        field = "patient.reaction.reactionmeddrapt.exact"
+        terms = [event] if isinstance(event, str) else event
+        terms = list(dict.fromkeys(t.strip().upper() for t in terms if t and t.strip()))  # no duplicates
+        clauses = [f'{field}:"{t}"' for t in terms]
+        if not clauses:
+            raise ValueError("event needs at least one MedDRA term")
+        return clauses[0] if len(clauses) == 1 else "(" + " OR ".join(clauses) + ")"
+
+    @staticmethod
+    def _search(drug: str | None, event: str | list[str] | None, cutoff: str, start: str = FAERS_START) -> str:
         """Build the openFDA search string.
 
         - drug: generic (active ingredient) name, e.g. "ciprofloxacin"
-        - event: MedDRA preferred term, e.g. "aortic aneurysm" (matched exactly)
+        - event: one MedDRA preferred term, e.g. "aortic aneurysm", or a list of terms (any of them)
         - cutoff: only reports received on or before this date (YYYYMMDD)
         """
         parts = [f"receivedate:[{start} TO {cutoff}]"]
         if drug:
             parts.append(f'patient.drug.openfda.generic_name:"{drug.lower()}"')
         if event:
-            parts.append(f'patient.reaction.reactionmeddrapt.exact:"{event.upper()}"')
+            parts.append(FaersClient._event_clause(event))
         return " AND ".join(parts)
 
     # ------------------------------------------------------------------ #
     # Public methods
     # ------------------------------------------------------------------ #
-    def count_reports(self, drug: str | None = None, event: str | None = None,
+    def count_reports(self, drug: str | None = None, event: str | list[str] | None = None,
                       cutoff: str = "20991231") -> int:
         """Number of reports matching the drug and/or event, received by `cutoff`."""
         body = self._get({"search": self._search(drug, event, cutoff), "limit": 1})
@@ -134,8 +153,10 @@ class FaersClient:
         })
         return [(row["term"], int(row["count"])) for row in body.get("results", [])]
 
-    def two_by_two(self, drug: str, event: str, cutoff: str = "20991231") -> TwoByTwo:
+    def two_by_two(self, drug: str, event: str | list[str], cutoff: str = "20991231") -> TwoByTwo:
         """Build the 2x2 table for one drug-event pair using four counts.
+
+        `event` can be one MedDRA term or a list of terms (a report counts if it has any of them).
 
         a        = reports with the drug AND the event
         a + b    = reports with the drug
@@ -152,7 +173,8 @@ class FaersClient:
         d = all_total - a - b - c
         if min(a, b, c, d) < 0:
             raise ValueError(f"Inconsistent counts for {drug} / {event}: a={a}, b={b}, c={c}, d={d}")
-        return TwoByTwo(drug=drug, event=event, cutoff=cutoff, a=a, b=b, c=c, d=d)
+        label = event if isinstance(event, str) else "; ".join(event)
+        return TwoByTwo(drug=drug, event=label, cutoff=cutoff, a=a, b=b, c=c, d=d)
 
 
 if __name__ == "__main__":
