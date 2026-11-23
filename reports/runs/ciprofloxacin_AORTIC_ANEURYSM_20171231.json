@@ -1,0 +1,467 @@
+{
+  "drug": "ciprofloxacin",
+  "event": "aortic aneurysm",
+  "event_terms": [
+    "AORTIC ANEURYSM"
+  ],
+  "as_of": "20171231",
+  "stats": {
+    "a": 42,
+    "b": 41699,
+    "c": 4728,
+    "d": 8569372,
+    "prr": 1.8247254005453257,
+    "ror": 1.8255560791424839,
+    "ror_low": 1.3471044113531996,
+    "ror_high": 2.4739396367549156,
+    "chi2": 15.526376326650134,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (3 -> 21 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:2b3b6a9f-259c-4736-b88f-f49d1eb64286:v19",
+      "kind": "label",
+      "summary": "Label in force on 20171231 (published 20170914): AORTIC ANEURYSM NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ciprofloxacin",
+        "as_of_used": "20171231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20170914",
+        "terms": [
+          {
+            "term": "AORTIC ANEURYSM",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:2b3b6a9f-259c-4736-b88f-f49d1eb64286:v19"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ciprofloxacin|AORTIC ANEURYSM|20171231",
+      "kind": "faers",
+      "summary": "42 FAERS reports of ciprofloxacin + AORTIC ANEURYSM by 20171231; PRR 1.82, ROR 1.83 (95% CI 1.35-2.47), chi-square 15.5",
+      "added_by": "data",
+      "data": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of_used": "20171231",
+        "clamped": false,
+        "a": 42,
+        "b": 41699,
+        "c": 4728,
+        "d": 8569372,
+        "evidence_id": "FAERS:ciprofloxacin|AORTIC ANEURYSM|20171231",
+        "stats": {
+          "a": 42,
+          "b": 41699,
+          "c": 4728,
+          "d": 8569372,
+          "prr": 1.8247254005453257,
+          "ror": 1.8255560791424839,
+          "ror_low": 1.3471044113531996,
+          "ror_high": 2.4739396367549156,
+          "chi2": 15.526376326650134,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ciprofloxacin|AORTIC ANEURYSM|20171231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ciprofloxacin + event up to 20171231 (last years: 2014: 1, 2015: 2, 2016: 9, 2017: 12)",
+      "added_by": "data",
+      "data": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of_used": "20171231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 5
+          },
+          {
+            "year": 2013,
+            "reports": 1
+          },
+          {
+            "year": 2014,
+            "reports": 1
+          },
+          {
+            "year": 2015,
+            "reports": 2
+          },
+          {
+            "year": 2016,
+            "reports": 9
+          },
+          {
+            "year": 2017,
+            "reports": 12
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ciprofloxacin|AORTIC ANEURYSM|20171231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ciprofloxacin|20171231",
+      "kind": "faers",
+      "summary": "Most reported events for ciprofloxacin by 20171231: PAIN (2640), NAUSEA (2509), DIARRHOEA (2440), ARTHRALGIA (2321), FATIGUE (2278)",
+      "added_by": "data",
+      "data": {
+        "drug": "ciprofloxacin",
+        "as_of_used": "20171231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PAIN",
+            "reports": 2640
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2509
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 2440
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 2321
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 2278
+          },
+          {
+            "event": "DRUG HYPERSENSITIVITY",
+            "reports": 2209
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 1965
+          },
+          {
+            "event": "NEUROPATHY PERIPHERAL",
+            "reports": 1931
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 1889
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 1868
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 1819
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1703
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1692
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1684
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1680
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1529
+          },
+          {
+            "event": "URINARY TRACT INFECTION",
+            "reports": 1468
+          },
+          {
+            "event": "RASH",
+            "reports": 1378
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1357
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 1298
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ciprofloxacin|20171231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:19698305",
+      "kind": "literature",
+      "summary": "Bilateral internal iliac artery aneurysm infected with Campylobacter fetus. (Vascular, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19698305",
+        "title": "Bilateral internal iliac artery aneurysm infected with Campylobacter fetus.",
+        "abstract": "This is a case report of a patient with Campylobacter fetus involving bilateral internal iliac artery aneurysms. The patient was treated successfully by ligation of the bilateral iliac artery aneurysms and antibiotics. According to a review of the English-language medical literature, this was the first such patient to be reported. A 69-year-old African-American male presented with a past medical history of repair of a 6.6 cm abdominal aortic aneurysm. It had been repaired with a Dacron bifurcated graft in July 2005. The bilateral internal iliac artery aneurysms (right 2.3 cm and left 3.4 cm) were coil embolized intraoperatively. The patient's past medical history was significant for hypertension and coronary artery disease and was status post-stent placement. He re-presented with fever and chills for 8 days in duration at home in March 2007. His fever was 101 to 102 degrees F. He denied vomiting, diarrhea, and a history of recent travel. The patient was admitted to the hospital for a fever workup. After an extensive workup, a left internal iliac artery aneurysm was found to be the source of sepsis. The patient was taken to the operating room for excision of the left internal iliac artery. No purulence was noted, but tissue overlying the aneurysm was thickened and fibrotic. Multiple cultures were taken. The tissue culture came back as C. fetus. Incidentally, the patient's preoperative computed tomographic scan revealed a right internal iliac artery aneurysm that was 4.2 cm on March 28, 2007, and 4.9 cm on April 23, 2007. Postoperatively, the patient's right internal iliac artery aneurysm was noted to be rapidly growing. He was promptly taken to the operating room for ligation of the right internal iliac artery aneurysm. The patient's postoperative course was unremarkable. He was discharged on ciprofloxacin for 14 days.",
+        "journal": "Vascular",
+        "year": "2009",
+        "evidence_id": "PMID:19698305"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:19795992",
+      "kind": "literature",
+      "summary": "Mycotic abdominal aortic aneurysm due to Streptococcus suis: a case report. (Surgical infections, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19795992",
+        "title": "Mycotic abdominal aortic aneurysm due to Streptococcus suis: a case report.",
+        "abstract": "Streptococcus suis is a common infection of pigs. Human infection is often related to accidental inoculation through skin injuries during occupational exposure to pigs and pork. The disease may present as meningitis, bacteremia, and less commonly endocarditis, arthritis, or bronchopneumonia. Case report and review of the literature. We report a case of bacteremia and severe sepsis caused by S. suis serotype 2 complicated by septic arthritis in a 56-year-old male with history of a prior contact with unprocessed pork. The causative agent was isolated from blood cultures and aspirated synovial fluid. The patient's condition improved after treatment with penicillin, but he was found subsequently to have an abdominal aortic aneurysm, confirmed by computed tomography (CT) scan. The mycotic aneurysm was successfully repaired using an in situ graft reconstruction. Tissue samples analyzed using polymerase chain reaction identified S. suis serotype 2 as the causative organism. After completion of two weeks of parenteral antibiotics, an oral form of ciprofloxacin (0.25 g twice a day) was continued for one month. The patient was discharged from our institution after uncomplicated recovery. Clinical review, a CT scan, and inflammatory markers nine months after surgery revealed no evidence of infection. This is the first report of mycotic aneurysm caused by S. suis, which may be an etiologic agent of mycotic aneurysms, especially when complicated by bacteremia in adults with a recent history of contact with pigs or unprocessed pork.",
+        "journal": "Surgical infections",
+        "year": "2010",
+        "evidence_id": "PMID:19795992"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:16039199",
+      "kind": "literature",
+      "summary": "Antimicrobial drug resistance in salmonella-infected aortic aneurysms. (The Annals of thoracic surgery, 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16039199",
+        "title": "Antimicrobial drug resistance in salmonella-infected aortic aneurysms.",
+        "abstract": "Salmonella infection of the aorta and adjacent arteries is rare, but life-threatening. There is an increasing number of infections caused by antimicrobial drug resistant Salmonella. This study sought to assess the association between antimicrobial drug resistance and clinical outcomes of patients with Salmonella-infected aortic aneurysm. Data were collected by retrospective chart review. Between October 1995 and October 2004, 34 patients with Salmonella-infected aortic aneurysm were included. Aneurysm-related deaths were defined as hospital deaths and late deaths due to prosthetic graft infection. Analysis was performed using the chi2 test, Fisher's exact test, and Mann-Whitney test. Nineteen patients had a suprarenal and 15 patients had an infrarenal aortic infection. The most common responsible pathogen was group C Salmonella (47%). Ciprofloxacin-resistant Salmonella infection occurred since March 2001 and the rate increased from 0 per 15 in the years before March 2001 to 5 per 19 in the years after March 2001 (p = 0.005 by Fisher's exact test). Among the 26 patients who had combined medical and surgical therapy, 4 died in the hospital and 4 died of late prosthetic graft infection 3 to 6 months after operation, whereas 4 of the 8 who had medical therapy alone died of aneurysm rupture during hospitalization. The actuarial survival rates by the Kaplan-Meier method were 64% at 6 months, 61% at 1 year, and 56% at 5 years. The risk factors for aneurysm-related death were old age (78.5 +/- 9.7 years vs 63.5 +/- 11.4 years; p < 0.001) and ciprofloxacin-resistant Salmonella infection (4 of 5 vs 8 of 29; p = 0.042). There was an increased mortality associated with ciprofloxacin resistance in infected aortic aneurysms with Salmonella. With an increasing incidence of ciprofloxacin resistant Salmonella, third generation cephalosporin is the antibiotic of choice for Salmonella-infected aneurysm.",
+        "journal": "The Annals of thoracic surgery",
+        "year": "2005",
+        "evidence_id": "PMID:16039199"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:28031677",
+      "kind": "literature",
+      "summary": "Durable Results with In Situ Graft Repair of Ruptured Salmonella Aneurysm in a Patient with Autoimmune Deficiency Syndrome. (The International journal of angiology : official publication of the International College of Angiology, Inc, 2016)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "28031677",
+        "title": "Durable Results with In Situ Graft Repair of Ruptured Salmonella Aneurysm in a Patient with Autoimmune Deficiency Syndrome.",
+        "abstract": "We describe a case of a 42-year-old male patient with advanced autoimmune deficiency syndrome (AIDS) (CD4 count of 16 cells/mm3) found to have a ruptured infected infrarenal aortic aneurysm. Emergent in situ repair was performed with a Hemashield Dacron graft (Boston Scientific, Natick, MA). Aortic tissue cultures grew group D Salmonella. Patient was placed initially on intravenous ciprofloxacin followed by lifelong oral levofloxacin and trimethoprim. Over 2 years following repair, he remains asymptomatic, with repair intact and no recurrent infection. This case is the first reported successful long-term repair of a ruptured salmonella infected abdominal aortic aneurysm in the setting of advanced AIDS.",
+        "journal": "The International journal of angiology : official publication of the International College of Angiology, Inc",
+        "year": "2016",
+        "evidence_id": "PMID:28031677"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:21706850",
+      "kind": "literature",
+      "summary": "[A case of Salmonella-infected thoracoabdominal aortic aneurysm making final diagnosis difficult]. (Kansenshogaku zasshi. The Journal of the Japanese Association for Infectious Diseases, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21706850",
+        "title": "[A case of Salmonella-infected thoracoabdominal aortic aneurysm making final diagnosis difficult].",
+        "abstract": "We report a case of thoracoabdominal aortic aneurysm (TAAA) due to Salmonella Enteritidis making final diagnosis difficult. A 63-year-old man with a history of diabetes mellitus, hypertension, and cerebral infarction was seen elsewhere for a 40 degrees C fever, vomiting, and shaking on day 1 after onset. He was diagnosed with Salmonella bacteremia and hospitalized by us for intensive care. Computed tomography (CT), magnetic resonance imaging (MRI), and ultrasound imaging did not, however, show critical findings of aneurysm, endocarditis, or osteomyelitis, and laboratory testing suggest significant inflammatory symptoms. He did not respond to antibiotics, but had an intermittent low fever during the first hospitalization. On day 48 after onset during the second hospitalization, abdominal CT showed an aneurysm -3 cm in diameter in the thoracoabdominal aorta above the renal artery- small enough to have been missed in earlier diagnosis. Surgery and TAAA graft replacement were done on day 64. Bacterial culture of the graft showed no Salmonella growth due to long-term in vivo antibiotic exposure. He recovered without significant complications, with oral ciprofloxacin antibiotic therapy continued to the present. This case indicates the importance of an early diagnosis through continuous blood culture and imaging for Salmonella sp blood stream infection.",
+        "journal": "Kansenshogaku zasshi. The Journal of the Japanese Association for Infectious Diseases",
+        "year": "2011",
+        "evidence_id": "PMID:21706850"
+      }
+    },
+    {
+      "id": "E10",
+      "source_id": "PMID:28739200",
+      "kind": "literature",
+      "summary": "Aortic Dissection and Aortic Aneurysms Associated with Fluoroquinolones: A Systematic Review and Meta-Analysis. (The American journal of medicine, 2017)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "28739200",
+        "title": "Aortic Dissection and Aortic Aneurysms Associated with Fluoroquinolones: A Systematic Review and Meta-Analysis.",
+        "abstract": "Our objective was to evaluate the association between fluoroquinolone use and aortic dissection or aortic aneurysm in a systematic review and meta-analysis. We searched Medline, Embase, and Scopus from inception to February 15, 2017. We selected controlled studies for inclusion if they reported data on aortic dissection and aortic aneurysm associated with fluoroquinolones exposure versus no exposure. Data were extracted by 2 independent reviewers, with disagreements resolved through further discussion. We assessed the quality of studies using the Newcastle-Ottawa Scale for observational studies and the strength of evidence using the Grading of Recommendations Assessment, Development, and Evaluation approach. The odds ratios (ORs) from observational studies were pooled using the fixed-effect inverse variance method, and statistical heterogeneity was assessed using the I2 statistic. After a review of 714 citations, we included 2 observational studies in the meta-analysis. Current use of fluoroquinolones was associated with a statistically significantly increased risk of aortic dissection (OR, 2.79; 95% confidence interval [CI], 2.31-3.37; I2 = 0%) and aortic aneurysm (OR, 2.25; 95% CI, 2.03-2.49; I2 = 0%) in a fixed-effects meta-analysis. The unadjusted OR estimates and sensitivity analysis using a random-effects model showed similar results. We rated the strength of evidence to be of moderate quality. The number needed to treat to harm for aortic aneurysm for elderly patients aged more than 65 years who were current users of fluoroquinolones was estimated to be 618 (95% CI, 518-749). Evidence from a small number of studies suggests that exposure to fluoroquinolones is consistently associated with a small but significantly increased risk of aortic dissection and aortic aneurysm.",
+        "journal": "The American journal of medicine",
+        "year": "2017",
+        "evidence_id": "PMID:28739200"
+      }
+    },
+    {
+      "id": "E11",
+      "source_id": "PMID:26436523",
+      "kind": "literature",
+      "summary": "Risk of Aortic Dissection and Aortic Aneurysm in Patients Taking Oral Fluoroquinolone. (JAMA internal medicine, 2015)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "26436523",
+        "title": "Risk of Aortic Dissection and Aortic Aneurysm in Patients Taking Oral Fluoroquinolone.",
+        "abstract": "Fluoroquinolones have been associated with collagen degradation, raising safety concerns related to more serious collagen disorders with use of these antibiotics, including aortic aneurysm and dissection. To examine the relationship between fluoroquinolone therapy and the risk of developing aortic aneurysm and dissection. We conducted a nested case-control analysis of 1477 case patients and 147 700 matched control cases from Taiwan's National Health Insurance Research Database (NHIRD) from among 1 million individuals longitudinally observed from January 2000 through December 2011. Cases patients were defined as those hospitalized for aortic aneurysm or dissection. One hundred control patients were matched for each case based on age and sex. Current, past, or any prior-year use of fluoroquinolone. Current use was defined as a filled fluoroquinolone prescription within 60 days of the aortic aneurysm or dissection; past use refers to a filled fluoroquinolone prescription between 61 and 365 days prior to the aortic aneurysm; and any prior-year use refers to having a fluoroquinolone prescription filled for 3 or more days any time during the 1-year period before the aortic aneurysm or dissection. Risk of developing aortic aneurysm or dissection. A total of 1477 individuals who experienced aortic aneurysm or dissection were matched to 147 700 controls. After propensity score adjustment, current use of fluoroquinolones was found to be associated with increased risk for aortic aneurysm or dissection (rate ratio [RR], 2.43; 95% CI, 1.83-3.22), as was past use, although this risk was attenuated (RR, 1.48; 95% CI, 1.18-1.86). Sensitivity analysis focusing on aortic aneurysm and dissection requiring surgery also demonstrated an increased risk associated with current fluoroquinolone use, but the increase was not statistically significant (propensity score-adjusted RR, 2.15; 95% CI, 0.97-4.60). Use of fluoroquinolones was associated with an increased risk of aortic aneurysm and dissection. While these were rare events, physicians should be aware of this possible drug safety risk associated with fluoroquinolone therapy.",
+        "journal": "JAMA internal medicine",
+        "year": "2015",
+        "evidence_id": "PMID:26436523"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect 'aortic aneurysm' was not on the label in force on 20171231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 42 reports, ROR 1.83 (95% CI 1.35-2.47) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2017-12-31, 1 paper(s) reported aortic aneurysm as a possible side effect of ciprofloxacin or its class (fluoroquinolone): \"Aortic Dissection and Aortic Aneurysms Associated with Fluoroquinolones: A Systematic Review and Meta-Analysis.\" (2017) [E10].",
+      "evidence_ids": [
+        "E10"
+      ]
+    }
+  ],
+  "draft": "Ciprofloxacin was not on the label in force on 20171231 [E1]. There were 42 reports, ROR 1.83 (95% CI 1.35-2.47), and reports were rising in recent years [E2][E3]. One 2017 paper reported aortic aneurysm as a possible side effect of ciprofloxacin or its class (fluoroquinolone) [E10].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ciprofloxacin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ciprofloxacin",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fluoroquinolone",
+        "event_terms": [
+          "AORTIC ANEURYSM"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}
