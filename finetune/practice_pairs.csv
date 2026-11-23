@@ -1,0 +1,109 @@
+drug,event,event_term,as_of
+atorvastatin,rhabdomyolysis,RHABDOMYOLYSIS,20101231
+atorvastatin,rhabdomyolysis,RHABDOMYOLYSIS,20161231
+simvastatin,muscle pain,MYALGIA,20101231
+simvastatin,muscle pain,MYALGIA,20161231
+metformin,lactic acidosis,LACTIC ACIDOSIS,20101231
+metformin,lactic acidosis,LACTIC ACIDOSIS,20161231
+warfarin,bleeding,HAEMORRHAGE,20101231
+warfarin,bleeding,HAEMORRHAGE,20161231
+amiodarone,pulmonary fibrosis,PULMONARY FIBROSIS,20101231
+amiodarone,pulmonary fibrosis,PULMONARY FIBROSIS,20161231
+levofloxacin,tendon rupture,TENDON RUPTURE,20101231
+levofloxacin,tendon rupture,TENDON RUPTURE,20161231
+moxifloxacin,aortic aneurysm,AORTIC ANEURYSM,20101231
+moxifloxacin,aortic aneurysm,AORTIC ANEURYSM,20161231
+canagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20101231
+canagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20161231
+dapagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20101231
+dapagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20161231
+empagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20101231
+empagliflozin,diabetic ketoacidosis,DIABETIC KETOACIDOSIS,20161231
+pioglitazone,bladder cancer,BLADDER CANCER,20101231
+pioglitazone,bladder cancer,BLADDER CANCER,20161231
+rosiglitazone,heart attack,MYOCARDIAL INFARCTION,20101231
+rosiglitazone,heart attack,MYOCARDIAL INFARCTION,20161231
+sitagliptin,pancreatitis,PANCREATITIS,20101231
+sitagliptin,pancreatitis,PANCREATITIS,20161231
+exenatide,acute pancreatitis,PANCREATITIS ACUTE,20101231
+exenatide,acute pancreatitis,PANCREATITIS ACUTE,20161231
+varenicline,suicidal thoughts,SUICIDAL IDEATION,20101231
+varenicline,suicidal thoughts,SUICIDAL IDEATION,20161231
+montelukast,depression,DEPRESSION,20101231
+montelukast,depression,DEPRESSION,20161231
+finasteride,depression,DEPRESSION,20101231
+finasteride,depression,DEPRESSION,20161231
+isotretinoin,depression,DEPRESSION,20101231
+isotretinoin,depression,DEPRESSION,20161231
+lamotrigine,aseptic meningitis,MENINGITIS ASEPTIC,20101231
+lamotrigine,aseptic meningitis,MENINGITIS ASEPTIC,20161231
+carbamazepine,Stevens-Johnson syndrome,STEVENS-JOHNSON SYNDROME,20101231
+carbamazepine,Stevens-Johnson syndrome,STEVENS-JOHNSON SYNDROME,20161231
+allopurinol,Stevens-Johnson syndrome,STEVENS-JOHNSON SYNDROME,20101231
+allopurinol,Stevens-Johnson syndrome,STEVENS-JOHNSON SYNDROME,20161231
+abacavir,hypersensitivity,HYPERSENSITIVITY,20101231
+abacavir,hypersensitivity,HYPERSENSITIVITY,20161231
+celecoxib,heart attack,MYOCARDIAL INFARCTION,20101231
+celecoxib,heart attack,MYOCARDIAL INFARCTION,20161231
+ibuprofen,acute kidney injury,ACUTE KIDNEY INJURY,20101231
+ibuprofen,acute kidney injury,ACUTE KIDNEY INJURY,20161231
+citalopram,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20101231
+citalopram,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20161231
+escitalopram,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20101231
+escitalopram,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20161231
+sertraline,serotonin syndrome,SEROTONIN SYNDROME,20101231
+sertraline,serotonin syndrome,SEROTONIN SYNDROME,20161231
+denosumab,osteonecrosis of the jaw,OSTEONECROSIS OF JAW,20101231
+denosumab,osteonecrosis of the jaw,OSTEONECROSIS OF JAW,20161231
+alendronate,femur fracture,FEMUR FRACTURE,20101231
+alendronate,femur fracture,FEMUR FRACTURE,20161231
+zoledronic acid,osteonecrosis of the jaw,OSTEONECROSIS OF JAW,20101231
+zoledronic acid,osteonecrosis of the jaw,OSTEONECROSIS OF JAW,20161231
+natalizumab,PML,PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY,20101231
+natalizumab,PML,PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY,20161231
+rituximab,PML,PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY,20101231
+rituximab,PML,PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY,20161231
+infliximab,tuberculosis,TUBERCULOSIS,20101231
+infliximab,tuberculosis,TUBERCULOSIS,20161231
+adalimumab,tuberculosis,TUBERCULOSIS,20101231
+adalimumab,tuberculosis,TUBERCULOSIS,20161231
+tofacitinib,pulmonary embolism,PULMONARY EMBOLISM,20101231
+tofacitinib,pulmonary embolism,PULMONARY EMBOLISM,20161231
+dabigatran,gastrointestinal bleeding,GASTROINTESTINAL HAEMORRHAGE,20101231
+dabigatran,gastrointestinal bleeding,GASTROINTESTINAL HAEMORRHAGE,20161231
+rivaroxaban,gastrointestinal bleeding,GASTROINTESTINAL HAEMORRHAGE,20101231
+rivaroxaban,gastrointestinal bleeding,GASTROINTESTINAL HAEMORRHAGE,20161231
+apixaban,bleeding,HAEMORRHAGE,20101231
+apixaban,bleeding,HAEMORRHAGE,20161231
+acetaminophen,liver toxicity,HEPATOTOXICITY,20101231
+acetaminophen,liver toxicity,HEPATOTOXICITY,20161231
+propylthiouracil,liver failure,HEPATIC FAILURE,20101231
+propylthiouracil,liver failure,HEPATIC FAILURE,20161231
+metoclopramide,tardive dyskinesia,TARDIVE DYSKINESIA,20101231
+metoclopramide,tardive dyskinesia,TARDIVE DYSKINESIA,20161231
+olanzapine,weight gain,WEIGHT INCREASED,20101231
+olanzapine,weight gain,WEIGHT INCREASED,20161231
+quetiapine,weight gain,WEIGHT INCREASED,20101231
+quetiapine,weight gain,WEIGHT INCREASED,20161231
+aripiprazole,gambling,GAMBLING,20101231
+aripiprazole,gambling,GAMBLING,20161231
+pramipexole,gambling,GAMBLING,20101231
+pramipexole,gambling,GAMBLING,20161231
+codeine,respiratory depression,RESPIRATORY DEPRESSION,20101231
+codeine,respiratory depression,RESPIRATORY DEPRESSION,20161231
+amlodipine,hypothyroidism,HYPOTHYROIDISM,20101231
+amlodipine,hypothyroidism,HYPOTHYROIDISM,20161231
+metformin,hair loss,ALOPECIA,20101231
+metformin,hair loss,ALOPECIA,20161231
+levothyroxine,rhabdomyolysis,RHABDOMYOLYSIS,20101231
+levothyroxine,rhabdomyolysis,RHABDOMYOLYSIS,20161231
+losartan,tinnitus,TINNITUS,20101231
+losartan,tinnitus,TINNITUS,20161231
+gabapentin,pancreatitis,PANCREATITIS,20101231
+gabapentin,pancreatitis,PANCREATITIS,20161231
+omeprazole,tendon rupture,TENDON RUPTURE,20101231
+omeprazole,tendon rupture,TENDON RUPTURE,20161231
+atorvastatin,hearing loss,DEAFNESS,20101231
+atorvastatin,hearing loss,DEAFNESS,20161231
+amoxicillin,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20101231
+amoxicillin,QT prolongation,ELECTROCARDIOGRAM QT PROLONGED,20161231
