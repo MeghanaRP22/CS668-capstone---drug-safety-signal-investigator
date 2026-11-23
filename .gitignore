@@ -228,3 +228,6 @@ cache/
 setup_dsi1.py
 .DS_Store
 *.zip
+finetune/raw_calls.jsonl
+finetune/done.txt
+finetune/run_log.txt
