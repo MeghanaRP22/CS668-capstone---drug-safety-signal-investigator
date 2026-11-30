@@ -1,0 +1,484 @@
+{
+  "drug": "dalfampridine",
+  "event": "coronary heart disease",
+  "event_terms": [
+    "CORONARY ARTERY DISEASE",
+    "MICROVASCULAR CORONARY ARTERY DISEASE",
+    "CORONARY ARTERY ANEURYSM",
+    "ARTERIOSPASM CORONARY",
+    "CORONARY ARTERY THROMBOSIS",
+    "SUBCLAVIAN CORONARY STEAL SYNDROME",
+    "ARTERIOSCLEROSIS CORONARY ARTERY",
+    "CORONARY ARTERY STENOSIS",
+    "CORONARY ARTERY OCCLUSION",
+    "CORONARY ARTERY RESTENOSIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 6,
+    "b": 1528,
+    "c": 19614,
+    "d": 2619161,
+    "prr": 0.5262136150787114,
+    "ror": 0.5243531973368739,
+    "ror_low": 0.23516945215259694,
+    "ror_high": 1.1691411152286704,
+    "chi2": 2.5778685052362595,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (new reports in the last 2 years)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:550eb76a-e4a6-4fa1-ad65-c0fd8b0ce783:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20100301): CORONARY ARTERY DISEASE NOT on the label; MICROVASCULAR CORONARY ARTERY DISEASE NOT on the label; CORONARY ARTERY ANEURYSM NOT on the label; ARTERIOSPASM CORONARY NOT on the label; CORONARY ARTERY THROMBOSIS NOT on the label; SUBCLAVIAN CORONARY STEAL SYNDROME NOT on the label; ARTERIOSCLEROSIS CORONARY ARTERY NOT on the label; CORONARY ARTERY STENOSIS NOT on the label; CORONARY ARTERY OCCLUSION NOT on the label; CORONARY ARTERY RESTENOSIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "dalfampridine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100301",
+        "terms": [
+          {
+            "term": "CORONARY ARTERY DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "MICROVASCULAR CORONARY ARTERY DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "CORONARY ARTERY ANEURYSM",
+            "on_label": false
+          },
+          {
+            "term": "ARTERIOSPASM CORONARY",
+            "on_label": false
+          },
+          {
+            "term": "CORONARY ARTERY THROMBOSIS",
+            "on_label": false
+          },
+          {
+            "term": "SUBCLAVIAN CORONARY STEAL SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "ARTERIOSCLEROSIS CORONARY ARTERY",
+            "on_label": false
+          },
+          {
+            "term": "CORONARY ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "CORONARY ARTERY OCCLUSION",
+            "on_label": false
+          },
+          {
+            "term": "CORONARY ARTERY RESTENOSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:550eb76a-e4a6-4fa1-ad65-c0fd8b0ce783:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dalfampridine|CORONARY ARTERY DISEASE+MICROVASCULAR CORONARY ARTERY DISEASE+CORONARY ARTERY ANEURYSM+ARTERIOSPASM CORONARY+CORONARY ARTERY THROMBOSIS+SUBCLAVIAN CORONARY STEAL SYNDROME+ARTERIOSCLEROSIS CORONARY ARTERY+CORONARY ARTERY STENOSIS+CORONARY ARTERY OCCLUSION+CORONARY ARTERY RESTENOSIS|20111231",
+      "kind": "faers",
+      "summary": "6 FAERS reports of dalfampridine + CORONARY ARTERY DISEASE/MICROVASCULAR CORONARY ARTERY DISEASE/CORONARY ARTERY ANEURYSM/ARTERIOSPASM CORONARY/CORONARY ARTERY THROMBOSIS/SUBCLAVIAN CORONARY STEAL SYNDROME/ARTERIOSCLEROSIS CORONARY ARTERY/CORONARY ARTERY STENOSIS/CORONARY ARTERY OCCLUSION/CORONARY ARTERY RESTENOSIS by 20111231; PRR 0.53, ROR 0.52 (95% CI 0.24-1.17), chi-square 2.6",
+      "added_by": "data",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 6,
+        "b": 1528,
+        "c": 19614,
+        "d": 2619161,
+        "evidence_id": "FAERS:dalfampridine|CORONARY ARTERY DISEASE+MICROVASCULAR CORONARY ARTERY DISEASE+CORONARY ARTERY ANEURYSM+ARTERIOSPASM CORONARY+CORONARY ARTERY THROMBOSIS+SUBCLAVIAN CORONARY STEAL SYNDROME+ARTERIOSCLEROSIS CORONARY ARTERY+CORONARY ARTERY STENOSIS+CORONARY ARTERY OCCLUSION+CORONARY ARTERY RESTENOSIS|20111231",
+        "stats": {
+          "a": 6,
+          "b": 1528,
+          "c": 19614,
+          "d": 2619161,
+          "prr": 0.5262136150787114,
+          "ror": 0.5243531973368739,
+          "ror_low": 0.23516945215259694,
+          "ror_high": 1.1691411152286704,
+          "chi2": 2.5778685052362595,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dalfampridine|CORONARY ARTERY DISEASE+MICROVASCULAR CORONARY ARTERY DISEASE+CORONARY ARTERY ANEURYSM+ARTERIOSPASM CORONARY+CORONARY ARTERY THROMBOSIS+SUBCLAVIAN CORONARY STEAL SYNDROME+ARTERIOSCLEROSIS CORONARY ARTERY+CORONARY ARTERY STENOSIS+CORONARY ARTERY OCCLUSION+CORONARY ARTERY RESTENOSIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dalfampridine + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 1, 2011: 5)",
+      "added_by": "data",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dalfampridine|CORONARY ARTERY DISEASE+MICROVASCULAR CORONARY ARTERY DISEASE+CORONARY ARTERY ANEURYSM+ARTERIOSPASM CORONARY+CORONARY ARTERY THROMBOSIS+SUBCLAVIAN CORONARY STEAL SYNDROME+ARTERIOSCLEROSIS CORONARY ARTERY+CORONARY ARTERY STENOSIS+CORONARY ARTERY OCCLUSION+CORONARY ARTERY RESTENOSIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:dalfampridine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for dalfampridine by 20111231: GAIT DISTURBANCE (187), CONVULSION (180), MULTIPLE SCLEROSIS RELAPSE (173), FALL (171), DIZZINESS (159)",
+      "added_by": "data",
+      "data": {
+        "drug": "dalfampridine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "GAIT DISTURBANCE",
+            "reports": 187
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 180
+          },
+          {
+            "event": "MULTIPLE SCLEROSIS RELAPSE",
+            "reports": 173
+          },
+          {
+            "event": "FALL",
+            "reports": 171
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 159
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 158
+          },
+          {
+            "event": "BALANCE DISORDER",
+            "reports": 147
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 123
+          },
+          {
+            "event": "URINARY TRACT INFECTION",
+            "reports": 122
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 104
+          },
+          {
+            "event": "MUSCULAR WEAKNESS",
+            "reports": 96
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 96
+          },
+          {
+            "event": "ABASIA",
+            "reports": 89
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 86
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 86
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 80
+          },
+          {
+            "event": "INAPPROPRIATE SCHEDULE OF DRUG ADMINISTRATION",
+            "reports": 72
+          },
+          {
+            "event": "TREMOR",
+            "reports": 72
+          },
+          {
+            "event": "HYPOAESTHESIA",
+            "reports": 70
+          },
+          {
+            "event": "LOSS OF CONSCIOUSNESS",
+            "reports": 69
+          }
+        ],
+        "evidence_id": "FAERS-TOP:dalfampridine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:dalfampridine|CORONARY ARTERY DISEASE+MICROVASCULAR CORONARY ARTERY DISEASE+CORONARY ARTERY ANEURYSM+ARTERIOSPASM CORONARY+CORONARY ARTERY THROMBOSIS+SUBCLAVIAN CORONARY STEAL SYNDROME+ARTERIOSCLEROSIS CORONARY ARTERY+CORONARY ARTERY STENOSIS+CORONARY ARTERY OCCLUSION+CORONARY ARTERY RESTENOSIS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dalfampridine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:dalfampridine|coronary heart disease|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dalfampridine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "coronary heart disease"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect 'coronary heart disease' was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 6 reports, ROR 0.52 (95% CI 0.24-1.17) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on dalfampridine and coronary heart disease were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 6 reports, ROR 0.52 (95% CI 0.24-1.17), and reports were rising [E2][E3]. No PubMed papers on dalfampridine and coronary heart disease were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: none of the listed coronary heart disease variants are explicitly stated as not on the label"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "dalfampridine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "CORONARY ARTERY DISEASE",
+          "MICROVASCULAR CORONARY ARTERY DISEASE",
+          "CORONARY ARTERY ANEURYSM",
+          "ARTERIOSPASM CORONARY",
+          "CORONARY ARTERY THROMBOSIS",
+          "SUBCLAVIAN CORONARY STEAL SYNDROME",
+          "ARTERIOSCLEROSIS CORONARY ARTERY",
+          "CORONARY ARTERY STENOSIS",
+          "CORONARY ARTERY OCCLUSION",
+          "CORONARY ARTERY RESTENOSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "coronary heart disease"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

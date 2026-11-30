@@ -1,0 +1,374 @@
+{
+  "drug": "dextroamphetamine",
+  "event": "nightmares",
+  "event_terms": [
+    "NIGHTMARE"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 9,
+    "b": 990,
+    "c": 7952,
+    "d": 2631358,
+    "prr": 2.9901367665452177,
+    "ror": 3.0082289189683555,
+    "ror_low": 1.56000049325134,
+    "ror_high": 5.800922030515998,
+    "chi2": 11.943661958895886,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (2 -> 2 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111014): NIGHTMARE NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "dextroamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111014",
+        "terms": [
+          {
+            "term": "NIGHTMARE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dextroamphetamine|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "9 FAERS reports of dextroamphetamine + NIGHTMARE by 20111231; PRR 2.99, ROR 3.01 (95% CI 1.56-5.80), chi-square 11.9",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 9,
+        "b": 990,
+        "c": 7952,
+        "d": 2631358,
+        "evidence_id": "FAERS:dextroamphetamine|NIGHTMARE|20111231",
+        "stats": {
+          "a": 9,
+          "b": 990,
+          "c": 7952,
+          "d": 2631358,
+          "prr": 2.9901367665452177,
+          "ror": 3.0082289189683555,
+          "ror_low": 1.56000049325134,
+          "ror_high": 5.800922030515998,
+          "chi2": 11.943661958895886,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dextroamphetamine|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dextroamphetamine + event up to 20111231 (last years: 2008: 1, 2009: 1, 2010: 0, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dextroamphetamine|NIGHTMARE|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:dextroamphetamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for dextroamphetamine by 20111231: DRUG INEFFECTIVE (219), DEPRESSION (77), FATIGUE (76), INSOMNIA (64), NAUSEA (64)",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 219
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 77
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 76
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 64
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 64
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 56
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 54
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 52
+          },
+          {
+            "event": "PHARMACEUTICAL PRODUCT COMPLAINT",
+            "reports": 47
+          },
+          {
+            "event": "VOMITING",
+            "reports": 44
+          },
+          {
+            "event": "PAIN",
+            "reports": 42
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 40
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 40
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 38
+          },
+          {
+            "event": "FEELING ABNORMAL",
+            "reports": 37
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 36
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 34
+          },
+          {
+            "event": "AGITATION",
+            "reports": 33
+          },
+          {
+            "event": "DISTURBANCE IN ATTENTION",
+            "reports": 33
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 31
+          }
+        ],
+        "evidence_id": "FAERS-TOP:dextroamphetamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:dextroamphetamine|NIGHTMARE|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dextroamphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:dextroamphetamine|nightmares|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dextroamphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "nightmares"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nightmares was not on the dextroamphetamine label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 9 reports, ROR 3.01 (95% CI 1.56-5.80) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on dextroamphetamine and nightmares were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Dextroamphetamine was not mentioned on the label in force on 2011-12-31 [E1]. There were 9 reports of nightmares, with a relative odds ratio (ROR) of 3.01 (95% CI 1.56-5.80), indicating a possible new risk [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "nightmares"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

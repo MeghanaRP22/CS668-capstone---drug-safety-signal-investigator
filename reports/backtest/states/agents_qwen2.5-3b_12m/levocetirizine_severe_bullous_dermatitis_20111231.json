@@ -1,0 +1,388 @@
+{
+  "drug": "levocetirizine",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 9,
+    "b": 1139,
+    "c": 10372,
+    "d": 2628789,
+    "prr": 1.9948213059550572,
+    "ror": 2.0026820537633063,
+    "ror_low": 1.0390371303841464,
+    "ror_high": 3.860050128317156,
+    "chi2": 4.478812498008492,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "falling (6 -> 3 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:2965ef46-18db-4615-9dce-bfb0f0b3366a:v7",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111123): STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "levocetirizine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111123",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:2965ef46-18db-4615-9dce-bfb0f0b3366a:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levocetirizine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "9 FAERS reports of levocetirizine + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20111231; PRR 1.99, ROR 2.00 (95% CI 1.04-3.86), chi-square 4.5",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 9,
+        "b": 1139,
+        "c": 10372,
+        "d": 2628789,
+        "evidence_id": "FAERS:levocetirizine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+        "stats": {
+          "a": 9,
+          "b": 1139,
+          "c": 10372,
+          "d": 2628789,
+          "prr": 1.9948213059550572,
+          "ror": 2.0026820537633063,
+          "ror_low": 1.0390371303841464,
+          "ror_high": 3.860050128317156,
+          "chi2": 4.478812498008492,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levocetirizine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levocetirizine + event up to 20111231 (last years: 2008: 3, 2009: 3, 2010: 2, 2011: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 3
+          },
+          {
+            "year": 2009,
+            "reports": 3
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levocetirizine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:levocetirizine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for levocetirizine by 20111231: DYSPNOEA (78), NAUSEA (60), FATIGUE (58), DRUG EXPOSURE DURING PREGNANCY (53), DRUG INEFFECTIVE (53)",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DYSPNOEA",
+            "reports": 78
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 60
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 58
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 53
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 53
+          },
+          {
+            "event": "PAIN",
+            "reports": 53
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 52
+          },
+          {
+            "event": "URTICARIA",
+            "reports": 49
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 48
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 48
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 45
+          },
+          {
+            "event": "RASH",
+            "reports": 44
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 42
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 39
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 37
+          },
+          {
+            "event": "MALAISE",
+            "reports": 36
+          },
+          {
+            "event": "VOMITING",
+            "reports": 36
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 35
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 31
+          },
+          {
+            "event": "ABORTION SPONTANEOUS",
+            "reports": 30
+          }
+        ],
+        "evidence_id": "FAERS-TOP:levocetirizine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:levocetirizine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levocetirizine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:levocetirizine|severe bullous dermatitis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levocetirizine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "severe bullous dermatitis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severe bullous dermatitis was not on the levocetirizine label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 9 reports, ROR 2.00 (95% CI 1.04-3.86) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on levocetirizine and severe bullous dermatitis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Levocetirizine was not listed as causing severe bullous dermatitis in the label in force on 2011-12-31 [E1]. There were 9 reports of severe bullous dermatitis associated with levocetirizine, with a relative odds ratio (ROR) of 2.00 (95% CI 1.04-3.86) [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: severe bullous dermatitis not listed"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "levocetirizine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "severe bullous dermatitis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

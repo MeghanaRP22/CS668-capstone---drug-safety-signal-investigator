@@ -1,0 +1,369 @@
+{
+  "drug": "amphetamine",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 4,
+    "b": 966,
+    "c": 2691,
+    "d": 3284600,
+    "prr": 5.037472751860919,
+    "ror": 5.054191065533221,
+    "ror_low": 1.8916770182742424,
+    "ror_high": 13.503810153712253,
+    "chi2": 12.935329748062664,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (new reports in the last 2 years)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20070119): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070119",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:amphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "4 FAERS reports of amphetamine + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20121130; PRR 5.04, ROR 5.05 (95% CI 1.89-13.50), chi-square 12.9",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 4,
+        "b": 966,
+        "c": 2691,
+        "d": 3284600,
+        "evidence_id": "FAERS:amphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+        "stats": {
+          "a": 4,
+          "b": 966,
+          "c": 2691,
+          "d": 3284600,
+          "prr": 5.037472751860919,
+          "ror": 5.054191065533221,
+          "ror_low": 1.8916770182742424,
+          "ror_high": 13.503810153712253,
+          "chi2": 12.935329748062664,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:amphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of amphetamine + event up to 20121130 (last years: 2009: 0, 2010: 0, 2011: 1, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:amphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:amphetamine|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for amphetamine by 20121130: COMPLETED SUICIDE (91), PAIN (72), FATIGUE (70), ANXIETY (68), DEPRESSION (65)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 91
+          },
+          {
+            "event": "PAIN",
+            "reports": 72
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 70
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 68
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 65
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 65
+          },
+          {
+            "event": "TOXICITY TO VARIOUS AGENTS",
+            "reports": 58
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 54
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 51
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 48
+          },
+          {
+            "event": "INJURY",
+            "reports": 46
+          },
+          {
+            "event": "OVERDOSE",
+            "reports": 46
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 43
+          },
+          {
+            "event": "CARDIAC ARREST",
+            "reports": 40
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 39
+          },
+          {
+            "event": "DRUG TOXICITY",
+            "reports": 36
+          },
+          {
+            "event": "RESPIRATORY ARREST",
+            "reports": 36
+          },
+          {
+            "event": "DRUG ABUSE",
+            "reports": 35
+          },
+          {
+            "event": "MALAISE",
+            "reports": 34
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 34
+          }
+        ],
+        "evidence_id": "FAERS-TOP:amphetamine|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:17065976",
+      "kind": "literature",
+      "summary": "Priapism and quetiapine: a case report. (Psychopharmacology bulletin, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17065976",
+        "title": "Priapism and quetiapine: a case report.",
+        "abstract": "Priapism is a \"persistent erection not accompanied by sexual desire or stimulation, usually lasting more than six hours and typically involving only the corpora cavernosa.\" Here we report on a gay male patient from our HIV/AIDS mental health clinic who developed serious priapism on quetiapine and recreational amphetamine. Gay men are at high risk for amphetamine use, and as such, this potential association between priapism, quetiapine, and amphetamine use should be considered in making prescription decisions with these patients.",
+        "journal": "Psychopharmacology bulletin",
+        "year": "2006",
+        "evidence_id": "PMID:17065976"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 4 reports, ROR 5.05 (95% CI 1.89-13.50) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported this association [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Amphetamine was not on the label in force on 2012-11-30 [E1]. There were 4 reports, ROR 5.05 (95% CI 1.89-13.50), and reports were rising in recent years [E2][E3]. One 2012 study reported priapism with the drug [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The evidence states 'PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label' but does not explicitly state 'Amphetamine was not on the label'",
+        "warning: sentence 3 not supported by its evidence: The evidence cites quetiapine, not amphetamine."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "amphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

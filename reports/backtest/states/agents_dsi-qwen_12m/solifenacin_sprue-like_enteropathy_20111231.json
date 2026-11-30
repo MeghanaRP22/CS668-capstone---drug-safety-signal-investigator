@@ -1,0 +1,400 @@
+{
+  "drug": "solifenacin",
+  "event": "sprue-like enteropathy",
+  "event_terms": [
+    "INTESTINAL VILLI ATROPHY",
+    "MALABSORPTION",
+    "COELIAC DISEASE"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 113,
+    "c": 1687,
+    "d": 2638509,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.07224951470075189,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:solifenacin|20111231",
+      "kind": "label",
+      "summary": "No label version for solifenacin was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "INTESTINAL VILLI ATROPHY",
+            "on_label": null
+          },
+          {
+            "term": "MALABSORPTION",
+            "on_label": null
+          },
+          {
+            "term": "COELIAC DISEASE",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:solifenacin|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:solifenacin|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of solifenacin + INTESTINAL VILLI ATROPHY/MALABSORPTION/COELIAC DISEASE by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 113,
+        "c": 1687,
+        "d": 2638509,
+        "evidence_id": "FAERS:solifenacin|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20111231",
+        "stats": {
+          "a": 0,
+          "b": 113,
+          "c": 1687,
+          "d": 2638509,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.07224951470075189,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:solifenacin|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of solifenacin + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:solifenacin|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:solifenacin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for solifenacin by 20111231: NAUSEA (11), ATRIAL FIBRILLATION (9), PYREXIA (9), CONSTIPATION (8), MALAISE (8)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 11
+          },
+          {
+            "event": "ATRIAL FIBRILLATION",
+            "reports": 9
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 9
+          },
+          {
+            "event": "CONSTIPATION",
+            "reports": 8
+          },
+          {
+            "event": "MALAISE",
+            "reports": 8
+          },
+          {
+            "event": "VOMITING",
+            "reports": 8
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 7
+          },
+          {
+            "event": "VASCULITIC RASH",
+            "reports": 7
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 6
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 5
+          },
+          {
+            "event": "CUTANEOUS VASCULITIS",
+            "reports": 5
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 5
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 5
+          },
+          {
+            "event": "DYSPEPSIA",
+            "reports": 5
+          },
+          {
+            "event": "FEAR OF EATING",
+            "reports": 5
+          },
+          {
+            "event": "HAEMORRHOIDS",
+            "reports": 5
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 5
+          },
+          {
+            "event": "PAIN",
+            "reports": 5
+          },
+          {
+            "event": "POLLAKIURIA",
+            "reports": 5
+          },
+          {
+            "event": "RENAL PAIN",
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TOP:solifenacin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:solifenacin|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for solifenacin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:solifenacin|sprue-like enteropathy|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for solifenacin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No solifenacin label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on solifenacin and sprue-like enteropathy were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show association of sprue-like enteropathy with solifenacin, as no label version was found in force on 2011-12-31 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. No PubMed papers on solifenacin and sprue-like enteropathy were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: The sentence states 'reports were too few to judge in recent years', which is not supported by the evidence. The evidence shows 0 reports for solifenacin + INTESTINAL VILLI ATROPHY/MALABSORPTION/COELIAC DISEASE up to 20111231."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "solifenacin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,557 @@
+{
+  "drug": "exemestane",
+  "event": "pruritis",
+  "event_terms": [
+    "EYE PRURITUS",
+    "PRURITUS",
+    "ANAL PRURITUS",
+    "PRURITUS GENITAL",
+    "SENILE PRURITUS",
+    "AQUAGENIC PRURITUS",
+    "PRURITUS GENERALISED",
+    "EAR PRURITUS",
+    "EYELIDS PRURITUS",
+    "INJECTION SITE PRURITUS",
+    "APPLICATION SITE PRURITUS",
+    "GINGIVAL PRURITUS",
+    "ORAL PRURITUS",
+    "BRACHIORADIAL PRURITUS",
+    "CHOLESTATIC PRURITUS",
+    "LIP PRURITUS",
+    "PRURITUS ALLERGIC",
+    "TONGUE PRURITUS",
+    "URAEMIC PRURITUS",
+    "VULVOVAGINAL PRURITUS"
+  ],
+  "as_of": "20120131",
+  "stats": {
+    "a": 62,
+    "b": 2653,
+    "c": 65670,
+    "d": 2640514,
+    "prr": 0.9410488347760343,
+    "ror": 0.9396711595992964,
+    "ror_low": 0.7304048081918493,
+    "ror_high": 1.2088938603355426,
+    "chi2": 0.23443513201538516,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "falling (23 -> 11 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7",
+      "kind": "label",
+      "summary": "Label in force on 20120131 (published 20110425): EYE PRURITUS NOT on the label; PRURITUS NOT on the label; ANAL PRURITUS NOT on the label; PRURITUS GENITAL NOT on the label; SENILE PRURITUS NOT on the label; AQUAGENIC PRURITUS NOT on the label; PRURITUS GENERALISED NOT on the label; EAR PRURITUS NOT on the label; EYELIDS PRURITUS NOT on the label; INJECTION SITE PRURITUS NOT on the label; APPLICATION SITE PRURITUS NOT on the label; GINGIVAL PRURITUS NOT on the label; ORAL PRURITUS NOT on the label; BRACHIORADIAL PRURITUS NOT on the label; CHOLESTATIC PRURITUS NOT on the label; LIP PRURITUS NOT on the label; PRURITUS ALLERGIC NOT on the label; TONGUE PRURITUS NOT on the label; URAEMIC PRURITUS NOT on the label; VULVOVAGINAL PRURITUS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110425",
+        "terms": [
+          {
+            "term": "EYE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "ANAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS GENITAL",
+            "on_label": false
+          },
+          {
+            "term": "SENILE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "AQUAGENIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS GENERALISED",
+            "on_label": false
+          },
+          {
+            "term": "EAR PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "EYELIDS PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "APPLICATION SITE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "GINGIVAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "ORAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "BRACHIORADIAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "CHOLESTATIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "LIP PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS ALLERGIC",
+            "on_label": false
+          },
+          {
+            "term": "TONGUE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "URAEMIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "VULVOVAGINAL PRURITUS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:exemestane|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20120131",
+      "kind": "faers",
+      "summary": "62 FAERS reports of exemestane + EYE PRURITUS/PRURITUS/ANAL PRURITUS/PRURITUS GENITAL/SENILE PRURITUS/AQUAGENIC PRURITUS/PRURITUS GENERALISED/EAR PRURITUS/EYELIDS PRURITUS/INJECTION SITE PRURITUS/APPLICATION SITE PRURITUS/GINGIVAL PRURITUS/ORAL PRURITUS/BRACHIORADIAL PRURITUS/CHOLESTATIC PRURITUS/LIP PRURITUS/PRURITUS ALLERGIC/TONGUE PRURITUS/URAEMIC PRURITUS/VULVOVAGINAL PRURITUS by 20120131; PRR 0.94, ROR 0.94 (95% CI 0.73-1.21), chi-square 0.2",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "a": 62,
+        "b": 2653,
+        "c": 65670,
+        "d": 2640514,
+        "evidence_id": "FAERS:exemestane|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20120131",
+        "stats": {
+          "a": 62,
+          "b": 2653,
+          "c": 65670,
+          "d": 2640514,
+          "prr": 0.9410488347760343,
+          "ror": 0.9396711595992964,
+          "ror_low": 0.7304048081918493,
+          "ror_high": 1.2088938603355426,
+          "chi2": 0.23443513201538516,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:exemestane|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20120131",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of exemestane + event up to 20120131 (last years: 2009: 9, 2010: 14, 2011: 9, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 4
+          },
+          {
+            "year": 2006,
+            "reports": 3
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 16
+          },
+          {
+            "year": 2009,
+            "reports": 9
+          },
+          {
+            "year": 2010,
+            "reports": 14
+          },
+          {
+            "year": 2011,
+            "reports": 9
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:exemestane|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20120131"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:exemestane|20120131",
+      "kind": "faers",
+      "summary": "Most reported events for exemestane by 20120131: ARTHRALGIA (289), OSTEONECROSIS (176), FATIGUE (172), PAIN (151), DYSPNOEA (140)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 289
+          },
+          {
+            "event": "OSTEONECROSIS",
+            "reports": 176
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 172
+          },
+          {
+            "event": "PAIN",
+            "reports": 151
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 140
+          },
+          {
+            "event": "BONE DISORDER",
+            "reports": 130
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 130
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 109
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 109
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 109
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 108
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 108
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 105
+          },
+          {
+            "event": "OSTEONECROSIS OF JAW",
+            "reports": 104
+          },
+          {
+            "event": "DEATH",
+            "reports": 103
+          },
+          {
+            "event": "METASTASES TO BONE",
+            "reports": 102
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 101
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 96
+          },
+          {
+            "event": "PAIN IN JAW",
+            "reports": 92
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 91
+          }
+        ],
+        "evidence_id": "FAERS-TOP:exemestane|20120131"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:20479064",
+      "kind": "literature",
+      "summary": "Tremelimumab in combination with exemestane in patients with advanced breast cancer and treatment-associated modulation of inducible costimulator expression on patient T cells. (Clinical cancer research : an official journal of the American Association for Cancer Research, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20479064",
+        "title": "Tremelimumab in combination with exemestane in patients with advanced breast cancer and treatment-associated modulation of inducible costimulator expression on patient T cells.",
+        "abstract": "Tremelimumab is a fully human monoclonal antibody specific for CTL-associated antigen 4 (CTLA4) with single-agent activity in certain tumors but has not been evaluated in patients with breast cancer. In a phase 1 study, 26 patients with advanced, hormone-responsive breast cancer received tremelimumab (3-10 mg/kg) every 28 days or every 90 days plus exemestane 25 mg daily. The objectives were to determine safety and the maximum tolerated dose (MTD) of tremelimumab with exemestane and, secondarily, to assess tumor response, pharmacokinetics, and immune pharmacodynamics. Most treatment-related adverse events were mild to moderate with the most common being diarrhea (46% of patients), pruritus (42%), constipation (23%), and fatigue (23%). Dose-limiting toxicities were transient serum transaminase elevations (one patient) and diarrhea (four patients). The MTD of tremelimumab with exemestane was 6 mg/kg every 90 days. Among 13 patients treated at the MTD, none developed grade 3 or 4 treatment-related diarrhea. No pharmacokinetic interaction was observed between tremelimumab and exemestane. The best overall response was stable disease for >or=12 weeks in 11 patients (42%). Treatment was associated in most patients with increased peripheral CD4+ and CD8+ T cells expressing inducible costimulator (ICOS) and a marked increase in the ratio of ICOS+ T cells to FoxP3+ regulatory T cells. Tremelimumab plus exemestane is tolerable in patients with hormone-responsive advanced breast cancer. Treatment is associated with increased ICOS+ T cells, which likely signals immune activation secondary to CTL-associated antigen 4 blockade.",
+        "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+        "year": "2010",
+        "evidence_id": "PMID:20479064"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PRURITUS was not on the label in force on 20120131 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 62 reports, ROR 0.94 (95% CI 0.73-1.21) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2012-01-31 studied pruritis as a side effect of exemestane; they concerned treatment or other topics [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Exemestane was not mentioned in the label in force on 20120131 [E1]. There were 62 reports, with a relative odds ratio (ROR) of 0.94 (95% CI 0.73-1.21), and reports were falling in recent years [E2][E3]. No relevant papers were found by 2012-01-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: exemestane not mentioned for pruritus",
+        "warning: sentence 2 not supported by its evidence: The sentence mentions PRURITUS but the evidence lists specific subtypes of pruritus.",
+        "warning: sentence 3 not supported by its evidence: No information about pruritis"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "exemestane",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

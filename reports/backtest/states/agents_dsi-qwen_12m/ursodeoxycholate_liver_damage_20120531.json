@@ -1,0 +1,770 @@
+{
+  "drug": "ursodeoxycholate",
+  "event": "liver damage",
+  "event_terms": [
+    "BILIARY TRACT DISORDER",
+    "HEPATIC PAIN",
+    "HEPATORENAL SYNDROME",
+    "COMA HEPATIC",
+    "HEPATIC CONGESTION",
+    "HEPATIC NECROSIS",
+    "JAUNDICE",
+    "BILIRUBIN EXCRETION DISORDER",
+    "LIVER DISORDER",
+    "HEPATIC INFARCTION",
+    "LIVER FUNCTION TEST ABNORMAL",
+    "HEPATIC ENZYME INCREASED",
+    "HEPATITIS",
+    "HEPATOMEGALY",
+    "HEPATOTOXICITY",
+    "HEPATIC CIRRHOSIS",
+    "HEPATIC FIBROSIS",
+    "HEPATIC STEATOSIS",
+    "HEPATIC FAILURE",
+    "LIVER INJURY",
+    "HYPERBILIRUBINAEMIA",
+    "ICTERUS INDEX INCREASED",
+    "JAUNDICE HEPATOCELLULAR",
+    "MIXED LIVER INJURY",
+    "OCULAR ICTERUS",
+    "YELLOW SKIN",
+    "ALANINE AMINOTRANSFERASE ABNORMAL",
+    "ALANINE AMINOTRANSFERASE INCREASED",
+    "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+    "ASPARTATE AMINOTRANSFERASE INCREASED",
+    "BILIRUBIN CONJUGATED ABNORMAL",
+    "BILIRUBIN CONJUGATED INCREASED",
+    "BIOPSY LIVER ABNORMAL",
+    "BLOOD BILIRUBIN ABNORMAL",
+    "BLOOD BILIRUBIN INCREASED",
+    "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+    "HEPATIC ENZYME ABNORMAL",
+    "HEPATIC ENZYME DECREASED",
+    "HEPATIC FUNCTION ABNORMAL",
+    "HYPERTRANSAMINASAEMIA",
+    "TRANSAMINASES ABNORMAL"
+  ],
+  "as_of": "20120531",
+  "stats": {
+    "a": 0,
+    "b": 0,
+    "c": 92175,
+    "d": 2836112,
+    "prr": null,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": null,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 0"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:ursodeoxycholate|20120531",
+      "kind": "label",
+      "summary": "No label version for ursodeoxycholate was found in force on 20120531",
+      "added_by": "label",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "BILIARY TRACT DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC PAIN",
+            "on_label": null
+          },
+          {
+            "term": "HEPATORENAL SYNDROME",
+            "on_label": null
+          },
+          {
+            "term": "COMA HEPATIC",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC CONGESTION",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC NECROSIS",
+            "on_label": null
+          },
+          {
+            "term": "JAUNDICE",
+            "on_label": null
+          },
+          {
+            "term": "BILIRUBIN EXCRETION DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "LIVER DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC INFARCTION",
+            "on_label": null
+          },
+          {
+            "term": "LIVER FUNCTION TEST ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC ENZYME INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "HEPATITIS",
+            "on_label": null
+          },
+          {
+            "term": "HEPATOMEGALY",
+            "on_label": null
+          },
+          {
+            "term": "HEPATOTOXICITY",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC CIRRHOSIS",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC FIBROSIS",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC STEATOSIS",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC FAILURE",
+            "on_label": null
+          },
+          {
+            "term": "LIVER INJURY",
+            "on_label": null
+          },
+          {
+            "term": "HYPERBILIRUBINAEMIA",
+            "on_label": null
+          },
+          {
+            "term": "ICTERUS INDEX INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "JAUNDICE HEPATOCELLULAR",
+            "on_label": null
+          },
+          {
+            "term": "MIXED LIVER INJURY",
+            "on_label": null
+          },
+          {
+            "term": "OCULAR ICTERUS",
+            "on_label": null
+          },
+          {
+            "term": "YELLOW SKIN",
+            "on_label": null
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "BIOPSY LIVER ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "BLOOD BILIRUBIN ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "BLOOD BILIRUBIN INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC ENZYME ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC ENZYME DECREASED",
+            "on_label": null
+          },
+          {
+            "term": "HEPATIC FUNCTION ABNORMAL",
+            "on_label": null
+          },
+          {
+            "term": "HYPERTRANSAMINASAEMIA",
+            "on_label": null
+          },
+          {
+            "term": "TRANSAMINASES ABNORMAL",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:ursodeoxycholate|20120531"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ursodeoxycholate|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120531",
+      "kind": "faers",
+      "summary": "0 FAERS reports of ursodeoxycholate + BILIARY TRACT DISORDER/HEPATIC PAIN/HEPATORENAL SYNDROME/COMA HEPATIC/HEPATIC CONGESTION/HEPATIC NECROSIS/JAUNDICE/BILIRUBIN EXCRETION DISORDER/LIVER DISORDER/HEPATIC INFARCTION/LIVER FUNCTION TEST ABNORMAL/HEPATIC ENZYME INCREASED/HEPATITIS/HEPATOMEGALY/HEPATOTOXICITY/HEPATIC CIRRHOSIS/HEPATIC FIBROSIS/HEPATIC STEATOSIS/HEPATIC FAILURE/LIVER INJURY/HYPERBILIRUBINAEMIA/ICTERUS INDEX INCREASED/JAUNDICE HEPATOCELLULAR/MIXED LIVER INJURY/OCULAR ICTERUS/YELLOW SKIN/ALANINE AMINOTRANSFERASE ABNORMAL/ALANINE AMINOTRANSFERASE INCREASED/ASPARTATE AMINOTRANSFERASE ABNORMAL/ASPARTATE AMINOTRANSFERASE INCREASED/BILIRUBIN CONJUGATED ABNORMAL/BILIRUBIN CONJUGATED INCREASED/BIOPSY LIVER ABNORMAL/BLOOD BILIRUBIN ABNORMAL/BLOOD BILIRUBIN INCREASED/BLOOD BILIRUBIN UNCONJUGATED INCREASED/HEPATIC ENZYME ABNORMAL/HEPATIC ENZYME DECREASED/HEPATIC FUNCTION ABNORMAL/HYPERTRANSAMINASAEMIA/TRANSAMINASES ABNORMAL by 20120531; PRR n/a, ROR n/a (95% CI n/a-n/a), chi-square n/a",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 0,
+        "b": 0,
+        "c": 92175,
+        "d": 2836112,
+        "evidence_id": "FAERS:ursodeoxycholate|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120531",
+        "stats": {
+          "a": 0,
+          "b": 0,
+          "c": 92175,
+          "d": 2836112,
+          "prr": null,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": null,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ursodeoxycholate|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ursodeoxycholate + event up to 20120531 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ursodeoxycholate|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ursodeoxycholate|20120531",
+      "kind": "faers",
+      "summary": "Most reported events for ursodeoxycholate by 20120531: ",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "top_events": [],
+        "evidence_id": "FAERS-TOP:ursodeoxycholate|20120531"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:8055235",
+      "kind": "literature",
+      "summary": "The current status of ursodeoxycholate in the treatment of chronic cholestatic liver disease. (The Gastroenterologist, 1994)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8055235",
+        "title": "The current status of ursodeoxycholate in the treatment of chronic cholestatic liver disease.",
+        "abstract": "Cholestasis results from either failure of bile formation or obstruction to bile flow. Liver diseases characterized by chronic cholestasis frequently cause progressive hepatocellular injury, cirrhosis, and death. Recent studies have shown that bile salts have an important role in the genesis and maintenance of liver injury in chronic cholestatic liver diseases. Ursodeoxycholic acid, a unique bile acid, protects the liver from injury by harmful bile acids and has been shown to improve symptoms and to delay the onset of liver failure and complications of cirrhosis. The rationale for its use and the results from clinical trials in chronic cholestasis are reviewed. Recommendations for the use of ursodeoxycholic acid in chronic cholestatic liver diseases are provided.",
+        "journal": "The Gastroenterologist",
+        "year": "1994",
+        "evidence_id": "PMID:8055235"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:8809226",
+      "kind": "literature",
+      "summary": "Ursodeoxycholate improves hepatobiliary dysfunction induced by valproate-carbamazepine treatment in the rat. (Life sciences, 1996)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8809226",
+        "title": "Ursodeoxycholate improves hepatobiliary dysfunction induced by valproate-carbamazepine treatment in the rat.",
+        "abstract": "Carbamazepine (CBZ) and valproate (VPA) are commonly used antiepileptic drugs. These drugs, either alone or combined, may produce hepatotoxicity. We report results of a biochemical and histological study of the liver in rats treated for eight days with VPA (500 mg/Kg/day), CBZ (200 mg/Kg/day) and VPA plus CBZ. A hepatoprotective bile salt, ursodeoxycholate (UDC, 60 mg/Kg/day) was given as a supplement to rats treated with the VPA+CBZ combination. VPA strongly modified the biliary biochemical parameters inducing hypercholeresis and hyposecretion of phospholipids. Microscopically, hepatocytes showed intense vacuolation of the peripheral cytoplasm and alterations of the mitochondrial matrix. CBZ produced increased choleresis but had no effect on biliary lipid parameters. Ultrastructurally, CBZ induced marked proliferation of the smooth endoplasmic reticulum of hepatocytes. The VPA+CBZ association produced a combination of the alterations induced independently by each drug. In both bile and plasma, increased CBZ-epoxide and decreased VPA levels were observed. The addition of UDC restored the biliary phospholipid secretion, decreased cytoplasmic vacuoles and mitochondrial alterations, and diminished the hypertrophy of smooth endoplasmic reticulum, indicating a clear beneficial effect of UDC on hepatobiliary dysfunction induced by the VPA+CBZ combination. Furthermore, the supplementation with UDC did not significantly change the plasma levels of the antiepileptic drugs.",
+        "journal": "Life sciences",
+        "year": "1996",
+        "evidence_id": "PMID:8809226"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:12033284",
+      "kind": "literature",
+      "summary": "Disruption of mitochondrial calcium homeostasis after chronic alpha-naphthylisothiocyanate administration: relevance for cholestasis. (Journal of investigative medicine : the official publication of the American Federation for Clinical Research, 2002)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12033284",
+        "title": "Disruption of mitochondrial calcium homeostasis after chronic alpha-naphthylisothiocyanate administration: relevance for cholestasis.",
+        "abstract": "Hepatocyte dysfunction caused by impaired mitochondrial function has been pointed out as a probable leading cause of cholestatic liver injury. The aim of this study was to evaluate liver mitochondrial bioenergetics that followed repeated in vivo administration of alpha-naphthylisothiocyanate, a known cholestatic agent. Serum markers of liver injury and endogenous adenine nucleotides were measured in alpha-naphthylisothiocyanate-treated rats (intraperitoneally, 100 mg/Kg/wk x 6 wk). Changes in membrane potential, mitochondrial respiration, as well as alterations in mitochondrial calcium homeostasis were monitored. In rats injected with alpha-naphthylisothiocyanate, liver injury with cholestasis developed within 48 hours, as indicated by both serum enzyme activities and total bilirubin concentration. However, 1 week after the last injection, serum enzyme activity returned to control levels. In addition, after chronic alpha-naphthylisothiocyanate administration, no alterations in mitochondrial respiratory function and membrane potential were observed. Associated with these parameters, mitochondria from treated animals exhibited increased susceptibility to disruption of mitochondrial calcium homeostasis by calcium phosphate and by bile acids, which was probably caused by induction of permeability transition pore. Our data suggest that chronic cholestasis in rats leads to impaired mitochondrial function due to the disruption of mitochondrial calcium homeostasis. The initiating event is the induction of a cyclosporine A-sensitive release of calcium. This event may be an important determinant of the progression of cholestatic liver injury and associated liver cirrhosis. In addition, in the present study we observed that impairment of mitochondrial function is potentiated by chenodeoxycholate, a bile acid that is known to be toxic. Ursodeoxycholate (the beta- epimer of chenodeoxycholate) is approved for the treatment of chronic cholestatic liver disease. Interestingly, we show that the susceptibility to the cyclosporine A-sensitive release of calcium was increased by the combination of both bile acids. These results indicate that the reported improvement of biochemical parameters in cholestatic patients treated with ursodeoxycholate would not prevent the associated mitochondrial dysfunction. This may explain the progression of the histological stage and the maintenance of symptoms during cholestasis.",
+        "journal": "Journal of investigative medicine : the official publication of the American Federation for Clinical Research",
+        "year": "2002",
+        "evidence_id": "PMID:12033284"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:8271525",
+      "kind": "literature",
+      "summary": "Protection against alpha-naphthylisothiocyanate-induced acute cholestasis in mice by a novel taurine conjugate of ursodeoxycholate (UR-906). (Japanese journal of pharmacology, 1993)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8271525",
+        "title": "Protection against alpha-naphthylisothiocyanate-induced acute cholestasis in mice by a novel taurine conjugate of ursodeoxycholate (UR-906).",
+        "abstract": "We investigated the effects of tauroursodeoxycholate (UR-906) and ursodeoxycholic acid (UDCA) on alpha-naphthylisothiocyanate (ANIT)-induced cholestasis in mice. UR-906 and UDCA were given intravenously 2 hr prior to and 2 hr after ANIT (80 mg/kg, p.o.) treatment. The animals were sacrificed 48 hr after ANIT administration, and serum markers of liver injury were examined. UR-906 prevented significant elevations in total bilirubin, bile acids and LDH. Furthermore, this drug reduced significant elevations in ALP and LAP. UDCA also prevented significant elevations in total bilirubin and LAP. These results indicate that UR-906 as well as UDCA has a beneficial effect against ANIT-induced cholestasis in mice.",
+        "journal": "Japanese journal of pharmacology",
+        "year": "1993",
+        "evidence_id": "PMID:8271525"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:11408015",
+      "kind": "literature",
+      "summary": "Cytokine network in nonresponding chronic hepatitis C patients with genotype 1: role of triple therapy with interferon alpha, ribavirin, and ursodeoxycholate. (Clinical biochemistry, 2001)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "11408015",
+        "title": "Cytokine network in nonresponding chronic hepatitis C patients with genotype 1: role of triple therapy with interferon alpha, ribavirin, and ursodeoxycholate.",
+        "abstract": "(i) to characterize the profile of tumor necrosis factor alpha (TNF alpha), interleukin-6 (IL-6), IL 10, Fas-ligand and transforming growth factor beta (TGF beta), chronic hepatitis C (HCV) patients with genotype 1; (ii) to determine the influence of triple therapy (TT) with interferon alpha (IFN alpha) + ribavirin + ursodeoxycholic acid on these cytokines and (iii) to establish the relationship between the pro-inflammatory cytokines and the outcome of treatment. 22 patients infected with HCV-genotype 1 a/b and non responsive to IFN-alpha monotherapy were enrolled in the TT. The controls were 49 HCV naïve patients with genotype 1 a/b. Cytokine levels were measured using enzyme-linked immunosorbent assay (ELISA). The baseline TNF alpha values (pg/mL) in the sustained responders (SRs) (63+/-3) were significantly lower than non-responders (NRs) (140+/-16) (p < 0.001). Baseline Fas (ng/mL) levels were also lower in SRs (4.3+/-0.2) than NRs (5.4+/-0.4) (p < 0.05). Fas and TNF alpha may be used as serological markers of inflammation and effectiveness of therapy.",
+        "journal": "Clinical biochemistry",
+        "year": "2001",
+        "evidence_id": "PMID:11408015"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No label version for ursodeoxycholate was found in force on 2012-05-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 5 paper(s) checked by 2012-05-31 studied liver damage as a side effect of ursodeoxycholate; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. None of the 5 paper(s) checked by 2012-05-31 studied liver damage as a side effect of ursodeoxycholate; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The sentence states 'not on the label' but the evidence only says 'No label version for ursodeoxycholate was found in force on 20120531'. It does not specify hepatotoxicity.",
+        "warning: sentence 3 not supported by its evidence: None of the paper(s) checked by 2012-05-31 studied liver damage as a side effect"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

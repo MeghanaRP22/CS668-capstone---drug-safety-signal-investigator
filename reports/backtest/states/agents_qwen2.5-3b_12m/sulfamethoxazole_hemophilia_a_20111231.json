@@ -1,0 +1,431 @@
+{
+  "drug": "sulfamethoxazole",
+  "event": "hemophilia a",
+  "event_terms": [
+    "FACTOR VIII DEFICIENCY",
+    "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 12556,
+    "c": 45,
+    "d": 2627708,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.21502387403219453,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20100930): FACTOR VIII DEFICIENCY NOT on the label; HAEMOPHILIA A WITH ANTI FACTOR VIII NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "sulfamethoxazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100930",
+        "terms": [
+          {
+            "term": "FACTOR VIII DEFICIENCY",
+            "on_label": false
+          },
+          {
+            "term": "HAEMOPHILIA A WITH ANTI FACTOR VIII",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sulfamethoxazole|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of sulfamethoxazole + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTOR VIII by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.2",
+      "added_by": "data",
+      "data": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 12556,
+        "c": 45,
+        "d": 2627708,
+        "evidence_id": "FAERS:sulfamethoxazole|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+        "stats": {
+          "a": 0,
+          "b": 12556,
+          "c": 45,
+          "d": 2627708,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.21502387403219453,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sulfamethoxazole|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sulfamethoxazole + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sulfamethoxazole|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:sulfamethoxazole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for sulfamethoxazole by 20111231: PYREXIA (1225), NAUSEA (926), VOMITING (787), DIARRHOEA (726), RENAL FAILURE ACUTE (712)",
+      "added_by": "data",
+      "data": {
+        "drug": "sulfamethoxazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PYREXIA",
+            "reports": 1225
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 926
+          },
+          {
+            "event": "VOMITING",
+            "reports": 787
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 726
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 712
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 615
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 592
+          },
+          {
+            "event": "RASH",
+            "reports": 548
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 535
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 479
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 475
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 470
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 468
+          },
+          {
+            "event": "PAIN",
+            "reports": 459
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 450
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 422
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 421
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 400
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 394
+          },
+          {
+            "event": "BLOOD CREATININE INCREASED",
+            "reports": 381
+          }
+        ],
+        "evidence_id": "FAERS-TOP:sulfamethoxazole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:sulfamethoxazole|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for sulfamethoxazole + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:12525899",
+      "kind": "literature",
+      "summary": "The first isolation of Nocardia nova from an HIV-1 infected individual in Japan. (Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy, 2002)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12525899",
+        "title": "The first isolation of Nocardia nova from an HIV-1 infected individual in Japan.",
+        "abstract": "Nocardia species are opportunistic pathogens of immunocompromised patients. We report a case of Nocardia nova infection complicating Pneumocystis carinii pneumonia (PCP) in an HIV-1 infected individual. A 27-year-old man with hemophilia A was admitted on October 17, 2000, with fever and dyspnea. CD4 cell counts were 5/microl on admission. Prophylaxis against PCP was administered by inhalation of pentamidine isethionate because he was allergic to sulfamethoxazole-trimethoprim (SMZ-TMP). He was diagnosed with PCP from chest X-ray and bronchoalveolar lavage. The sputum obtained for culture on admission was positive for Gram-positive branching rods; the organism was later identified as Nocardia nova. He died from respiratory failure on November 7, 2000. Although PCP might be a principal factor in respiratory failure, this case shows the need to consider pulmonary nocardiosis as a cause of respiratory illness in patients with advanced HIV-1 infection.",
+        "journal": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+        "year": "2002",
+        "evidence_id": "PMID:12525899"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:19571510",
+      "kind": "literature",
+      "summary": "[Acquired hemophilia complicated with multiple muscle abscess by Nocardia]. ([Rinsho ketsueki] The Japanese journal of clinical hematology, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19571510",
+        "title": "[Acquired hemophilia complicated with multiple muscle abscess by Nocardia].",
+        "abstract": "An 82-year-old man was referred to our hospital because of bilateral leg swelling and ecchymosis. A hemostatic study showed prolonged aPTT, <1% factor VIII coagulant activity, and a high titer (30.4 Bethesda Units/ml) of factor VIII inhibitor. The diagnosis of acquired hemophilia A (AHA) was made, and treatment with prednisolone (PSL) was started. Within one month of treatment, the hemorrhagic symptom disappeared, aPTT levels returned to normal, and his factor VIII inhibitor was eradicated; however, factor VIII inhibitor was detected again when PSL was decreased to 10 mg/day. We then added cyclosporine A (CyA) to PSL as a second line salvage therapy. CyA therapy resulted in the resolution of AHA with marked and prolonged efficacy; however, hot, red tumors appeared in his right arm and left thigh. Needle aspiration of the tumors revealed muscle abscess, and Nocardia brasiliensis was isolated. We started treatment with sulfamethoxazole-trimethoprim, and the abscess healed promptly without recurrence.",
+        "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
+        "year": "2009",
+        "evidence_id": "PMID:19571510"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:6603612",
+      "kind": "literature",
+      "summary": "Acquired immune deficiency syndrome. A deadly new disease. (Postgraduate medicine, 1983)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "6603612",
+        "title": "Acquired immune deficiency syndrome. A deadly new disease.",
+        "abstract": "The acquired immune deficiency syndrome (AIDS) represents a new epidemic of major proportions. Risk factors include homosexuality, intravenous drug abuse, Haitian descent, and multiple transfusion in the presence of hemophilia A. The etiology of AIDS remains unknown, but there is increasing evidence implicating a transmissible infectious agent and/or multiple antigenic exposures inducing a loss of immunoregulation. In a high-risk patient, the features of weight loss, generalized lymphadenopathy, and fever should arouse suspicion of AIDS. Diagnostic confirmation includes demonstration of reduced numbers of T lymphocytes with reversal of helper-suppressor T-lymphocyte ratio, presence of unusual opportunistic infections, and a progressive downhill course. The most common infection in AIDS is Pneumocystis carinii pneumonia. Treatment failures with trimethoprim-sulfamethoxazole (Bactrim, Septra) are common; pentamidine isethionate (Lomidine) may be more effective in eradicating the infection. In spite of initial improvement, recurrences of P carinii pneumonia and other opportunistic infections are common. In addition, other protozoan, viral, fungal, and atypical mycobacterial infections are frequent in patients with AIDS. Finally, rare neoplasms such as Kaposi's sarcoma and B-cell lymphoma, including primary lymphoma of the brain, are also being recognized as complications. At present there is no specific therapy for AIDS, and the disease is usually fatal. Continued research will hopefully result in immunomodulation techniques and specific vaccines to combat this serious epidemic.",
+        "journal": "Postgraduate medicine",
+        "year": "1983",
+        "evidence_id": "PMID:6603612"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:8717304",
+      "kind": "literature",
+      "summary": "[Nodular and cavitary pneumocystosis in a patient with hemophilia A and the acquired immunodeficiency syndrome]. (Nihon Kyobu Shikkan Gakkai zasshi, 1996)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8717304",
+        "title": "[Nodular and cavitary pneumocystosis in a patient with hemophilia A and the acquired immunodeficiency syndrome].",
+        "abstract": "A 25-year-old man with hemophilia A who had received concentrated plasma and plasma factor VIII products since childhood presented with a productive cough and a fever. The CD4/CD8 ratio of peripheral lymphocyte subsets was very low and the serum was positive for anti-HIV antibodies. The chest roentgenogram showed bilateral multiple nodules with cavity formation. The patient underwent transbronchial lung biopsy, and the specimen obtained had Pneumocystic carinii organisms. The patient was treated with sulfamethoxazole and trimethoprim compounds, and with inhaled pentamizine. His condition improved. Patients with pulmonary pneumocystosis usually present with interstitial infiltrates spreading from the hilium to the periphery of the lungs, and nodular and cavitary lesions are unusual pulmonary radiographic findings in this condition.",
+        "journal": "Nihon Kyobu Shikkan Gakkai zasshi",
+        "year": "1996",
+        "evidence_id": "PMID:8717304"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HAEMOPHILIA A was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 1 paper(s) reported hemophilia a as a possible side effect of sulfamethoxazole: \"[Acquired hemophilia complicated with multiple muscle abscess by Nocardia].\" (2009) [E7].",
+      "evidence_ids": [
+        "E7"
+      ]
+    }
+  ],
+  "draft": "Sulfamethoxazole was not mentioned on the label in force on 20111231 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. No relevant literature papers were found by 2011-12-31 [E7].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: NOT on the label does not mention sulfamethoxazole",
+        "warning: sentence 3 not supported by its evidence: contradicts evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sulfamethoxazole",
+        "event_terms": [
+          "hemophilia a"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

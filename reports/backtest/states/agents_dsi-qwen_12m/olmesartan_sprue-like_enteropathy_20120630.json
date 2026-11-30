@@ -1,0 +1,470 @@
+{
+  "drug": "olmesartan",
+  "event": "sprue-like enteropathy",
+  "event_terms": [
+    "INTESTINAL VILLI ATROPHY",
+    "MALABSORPTION",
+    "COELIAC DISEASE"
+  ],
+  "as_of": "20120630",
+  "stats": {
+    "a": 61,
+    "b": 11435,
+    "c": 1929,
+    "d": 2969905,
+    "prr": 8.174767304732043,
+    "ror": 8.213041096213344,
+    "ror_low": 6.360921706643536,
+    "ror_high": 10.604444946655802,
+    "chi2": 372.59671030541256,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "falling (35 -> 13 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:olmesartan|20120630",
+      "kind": "label",
+      "summary": "No label version for olmesartan was found in force on 20120630",
+      "added_by": "label",
+      "data": {
+        "drug": "olmesartan",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "INTESTINAL VILLI ATROPHY",
+            "on_label": null
+          },
+          {
+            "term": "MALABSORPTION",
+            "on_label": null
+          },
+          {
+            "term": "COELIAC DISEASE",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:olmesartan|20120630"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "faers",
+      "summary": "61 FAERS reports of olmesartan + INTESTINAL VILLI ATROPHY/MALABSORPTION/COELIAC DISEASE by 20120630; PRR 8.17, ROR 8.21 (95% CI 6.36-10.60), chi-square 372.6",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 61,
+        "b": 11435,
+        "c": 1929,
+        "d": 2969905,
+        "evidence_id": "FAERS:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+        "stats": {
+          "a": 61,
+          "b": 11435,
+          "c": 1929,
+          "d": 2969905,
+          "prr": 8.174767304732043,
+          "ror": 8.213041096213344,
+          "ror_low": 6.360921706643536,
+          "ror_high": 10.604444946655802,
+          "chi2": 372.59671030541256,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of olmesartan + event up to 20120630 (last years: 2009: 14, 2010: 21, 2011: 12, 2012: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 3
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 14
+          },
+          {
+            "year": 2010,
+            "reports": 21
+          },
+          {
+            "year": 2011,
+            "reports": 12
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:olmesartan|20120630",
+      "kind": "faers",
+      "summary": "Most reported events for olmesartan by 20120630: NAUSEA (802), DIZZINESS (780), DRUG INEFFECTIVE (723), HEADACHE (580), FATIGUE (575)",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 802
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 780
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 723
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 580
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 575
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 533
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 532
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 525
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 467
+          },
+          {
+            "event": "VOMITING",
+            "reports": 456
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 438
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 428
+          },
+          {
+            "event": "PAIN",
+            "reports": 427
+          },
+          {
+            "event": "BLOOD PRESSURE INCREASED",
+            "reports": 421
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 420
+          },
+          {
+            "event": "FALL",
+            "reports": 371
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 371
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 358
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 336
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 325
+          }
+        ],
+        "evidence_id": "FAERS-TOP:olmesartan|20120630"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "literature",
+      "summary": "No PubMed papers found for olmesartan + event by 20120630",
+      "added_by": "literature",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": "20120630",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120630",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:olmesartan|sprue-like enteropathy|20120630",
+      "kind": "literature",
+      "summary": "No PubMed papers found for olmesartan + event by 20120630",
+      "added_by": "literature",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": "20120630",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120630",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PUBMED-NONE:angiotensin receptor blocker|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "literature",
+      "summary": "No PubMed papers found for angiotensin receptor blocker + event by 20120630",
+      "added_by": "literature",
+      "data": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": "20120630",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120630",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PUBMED-NONE:angiotensin receptor blocker|sprue-like enteropathy|20120630",
+      "kind": "literature",
+      "summary": "No PubMed papers found for angiotensin receptor blocker + event by 20120630",
+      "added_by": "literature",
+      "data": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": "20120630",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120630",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No olmesartan label version was found in force on 2012-06-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 61 reports, ROR 8.21 (95% CI 6.36-10.60) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on olmesartan and sprue-like enteropathy were found by 2012-06-30 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show association of sprue-like enteropathy with olmesartan, not on the label in force on 2012-06-30 [E1]. There were 61 reports, ROR 8.21 (95% CI 6.36-10.60), and reports were falling in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The evidence only states 'No label version for olmesartan was found in force on 20120630' and does not mention sprue-like enteropathy or association with olmesartan."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "olmesartan",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "sprue-like enteropathy"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

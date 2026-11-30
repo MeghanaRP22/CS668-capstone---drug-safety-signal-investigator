@@ -1,0 +1,404 @@
+{
+  "drug": "olmesartan",
+  "event": "dysphonia",
+  "event_terms": [
+    "DYSPHONIA",
+    "SPASMODIC DYSPHONIA",
+    "APHONIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 67,
+    "b": 9954,
+    "c": 8821,
+    "d": 2621467,
+    "prr": 1.993651400305589,
+    "ror": 2.000339630546746,
+    "ror_low": 1.5716918959337605,
+    "ror_high": 2.5458925174126685,
+    "chi2": 33.04242207063114,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (17 -> 33 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:olmesartan|20111231",
+      "kind": "label",
+      "summary": "No label version for olmesartan was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "olmesartan",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "DYSPHONIA",
+            "on_label": null
+          },
+          {
+            "term": "SPASMODIC DYSPHONIA",
+            "on_label": null
+          },
+          {
+            "term": "APHONIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:olmesartan|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:olmesartan|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "faers",
+      "summary": "67 FAERS reports of olmesartan + DYSPHONIA/SPASMODIC DYSPHONIA/APHONIA by 20111231; PRR 1.99, ROR 2.00 (95% CI 1.57-2.55), chi-square 33.0",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 67,
+        "b": 9954,
+        "c": 8821,
+        "d": 2621467,
+        "evidence_id": "FAERS:olmesartan|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+        "stats": {
+          "a": 67,
+          "b": 9954,
+          "c": 8821,
+          "d": 2621467,
+          "prr": 1.993651400305589,
+          "ror": 2.000339630546746,
+          "ror_low": 1.5716918959337605,
+          "ror_high": 2.5458925174126685,
+          "chi2": 33.04242207063114,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:olmesartan|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of olmesartan + event up to 20111231 (last years: 2008: 6, 2009: 11, 2010: 16, 2011: 17)",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 4
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 8
+          },
+          {
+            "year": 2008,
+            "reports": 6
+          },
+          {
+            "year": 2009,
+            "reports": 11
+          },
+          {
+            "year": 2010,
+            "reports": 16
+          },
+          {
+            "year": 2011,
+            "reports": 17
+          }
+        ],
+        "evidence_id": "FAERS-TREND:olmesartan|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:olmesartan|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for olmesartan by 20111231: NAUSEA (714), DIZZINESS (707), DRUG INEFFECTIVE (606), FATIGUE (504), HEADACHE (503)",
+      "added_by": "data",
+      "data": {
+        "drug": "olmesartan",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 714
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 707
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 606
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 504
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 503
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 495
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 454
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 449
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 420
+          },
+          {
+            "event": "VOMITING",
+            "reports": 394
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 376
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 368
+          },
+          {
+            "event": "BLOOD PRESSURE INCREASED",
+            "reports": 350
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 349
+          },
+          {
+            "event": "PAIN",
+            "reports": 320
+          },
+          {
+            "event": "FALL",
+            "reports": 318
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 310
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 303
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 303
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 266
+          }
+        ],
+        "evidence_id": "FAERS-TOP:olmesartan|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:olmesartan|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for olmesartan + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:angiotensin receptor blocker|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for angiotensin receptor blocker + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No olmesartan label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 67 reports, ROR 2.00 (95% CI 1.57-2.55) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on olmesartan and dysphonia were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show an association between olmesartan and dysphonia, with 67 reports in force on 2011-12-31 [E2]. Reports were rising in recent years [E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: does not mention dysphonia"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "olmesartan",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "angiotensin receptor blocker",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

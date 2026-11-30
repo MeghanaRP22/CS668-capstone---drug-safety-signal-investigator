@@ -1,0 +1,369 @@
+{
+  "drug": "clopidogrel",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 7,
+    "b": 44190,
+    "c": 2357,
+    "d": 2593755,
+    "prr": 0.1744492436182357,
+    "ror": 0.17431847069914377,
+    "ror_low": 0.08300615193172695,
+    "ror_high": 0.3660804472887945,
+    "chi2": 27.2908862011354,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (1 -> 2 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:clopidogrel|20111231",
+      "kind": "label",
+      "summary": "No label version for clopidogrel was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": null
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of clopidogrel + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231; PRR 0.17, ROR 0.17 (95% CI 0.08-0.37), chi-square 27.3",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 44190,
+        "c": 2357,
+        "d": 2593755,
+        "evidence_id": "FAERS:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+        "stats": {
+          "a": 7,
+          "b": 44190,
+          "c": 2357,
+          "d": 2593755,
+          "prr": 0.1744492436182357,
+          "ror": 0.17431847069914377,
+          "ror_low": 0.08300615193172695,
+          "ror_high": 0.3660804472887945,
+          "chi2": 27.2908862011354,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20111231 (last years: 2008: 0, 2009: 1, 2010: 1, 2011: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clopidogrel|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for clopidogrel by 20111231: MYOCARDIAL INFARCTION (2920), DYSPNOEA (2354), NAUSEA (2305), DIZZINESS (2110), CHEST PAIN (1919)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 2920
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2354
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2305
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 2110
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1919
+          },
+          {
+            "event": "CEREBROVASCULAR ACCIDENT",
+            "reports": 1906
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1898
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1672
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1546
+          },
+          {
+            "event": "PAIN",
+            "reports": 1542
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1495
+          },
+          {
+            "event": "FALL",
+            "reports": 1477
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1459
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1402
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1381
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1340
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1271
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1224
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1214
+          },
+          {
+            "event": "DEATH",
+            "reports": 1193
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No clopidogrel label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 7 reports, ROR 0.17 (95% CI 0.08-0.37) [E2]. Reports were rising in recent years, with a significant increase from 1 to 2 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on clopidogrel and priapism were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 7 reports, ROR 0.17 (95% CI 0.08-0.37), and reports were rising from 1 to 2 cases over the last two years [E2][E3]. No PubMed papers on clopidogrel and priapism were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The sentence states hepatotoxicity was not on the label, but the evidence only states no label version for clopidogrel was found in force on 20111231. It does not mention hepatotoxicity."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clopidogrel",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

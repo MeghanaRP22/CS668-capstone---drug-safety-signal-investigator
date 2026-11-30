@@ -1,0 +1,378 @@
+{
+  "drug": "sorafenib",
+  "event": "osteonecrosis of the jaw",
+  "event_terms": [
+    "OSTEONECROSIS OF JAW"
+  ],
+  "as_of": "20120930",
+  "stats": {
+    "a": 19,
+    "b": 8097,
+    "c": 4891,
+    "d": 3146359,
+    "prr": 1.5083313524131137,
+    "ror": 1.5095241763844423,
+    "ror_low": 0.9615002227058658,
+    "ror_high": 2.369904015910144,
+    "chi2": 3.247448499364985,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (6 -> 11 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v14",
+      "kind": "label",
+      "summary": "Label in force on 20120930 (published 20120830): OSTEONECROSIS OF JAW NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "sorafenib",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120830",
+        "terms": [
+          {
+            "term": "OSTEONECROSIS OF JAW",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "faers",
+      "summary": "19 FAERS reports of sorafenib + OSTEONECROSIS OF JAW by 20120930; PRR 1.51, ROR 1.51 (95% CI 0.96-2.37), chi-square 3.2",
+      "added_by": "data",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 19,
+        "b": 8097,
+        "c": 4891,
+        "d": 3146359,
+        "evidence_id": "FAERS:sorafenib|OSTEONECROSIS OF JAW|20120930",
+        "stats": {
+          "a": 19,
+          "b": 8097,
+          "c": 4891,
+          "d": 3146359,
+          "prr": 1.5083313524131137,
+          "ror": 1.5095241763844423,
+          "ror_low": 0.9615002227058658,
+          "ror_high": 2.369904015910144,
+          "chi2": 3.247448499364985,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sorafenib + event up to 20120930 (last years: 2009: 1, 2010: 5, 2011: 9, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 5
+          },
+          {
+            "year": 2011,
+            "reports": 9
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sorafenib|OSTEONECROSIS OF JAW|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:sorafenib|20120930",
+      "kind": "faers",
+      "summary": "Most reported events for sorafenib by 20120930: DIARRHOEA (1156), PALMAR-PLANTAR ERYTHRODYSAESTHESIA SYNDROME (1070), RASH (758), FATIGUE (645), HYPERTENSION (569)",
+      "added_by": "data",
+      "data": {
+        "drug": "sorafenib",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DIARRHOEA",
+            "reports": 1156
+          },
+          {
+            "event": "PALMAR-PLANTAR ERYTHRODYSAESTHESIA SYNDROME",
+            "reports": 1070
+          },
+          {
+            "event": "RASH",
+            "reports": 758
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 645
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 569
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 545
+          },
+          {
+            "event": "HEPATIC FUNCTION ABNORMAL",
+            "reports": 500
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 475
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 434
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 412
+          },
+          {
+            "event": "HEPATIC NEOPLASM MALIGNANT",
+            "reports": 391
+          },
+          {
+            "event": "DEATH",
+            "reports": 379
+          },
+          {
+            "event": "VOMITING",
+            "reports": 372
+          },
+          {
+            "event": "ALOPECIA",
+            "reports": 358
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 356
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 334
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 332
+          },
+          {
+            "event": "BLISTER",
+            "reports": 312
+          },
+          {
+            "event": "ASCITES",
+            "reports": 263
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 262
+          }
+        ],
+        "evidence_id": "FAERS-TOP:sorafenib|20120930"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "literature",
+      "summary": "No PubMed papers found for sorafenib + event by 20120930",
+      "added_by": "literature",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": "20120930",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120930",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:20401503",
+      "kind": "literature",
+      "summary": "Osteonecrosis of the jaw related to sunitinib. (Oral and maxillofacial surgery, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20401503",
+        "title": "Osteonecrosis of the jaw related to sunitinib.",
+        "abstract": "A 59-year-old male patient was referred to the hospital with exposed bone measuring 10 mm in diameter in the posterior, left-side region of the lower jaw. Two months previous, the first molar had been extracted. The patient had contracted renal cell carcinoma and had been treated by nephrectomy in 2003. Soft tissue metastases occurred. After initial therapy with interferon and vinblastine, a relapse occurred and the therapy was changed to sorafenib, followed by sunitinib. Osteonecrosis of the lower jaw appeared 1 year after initial and exclusive therapy with sunitinib. Bisphosphonates had never been applied. With increasing application of multi-kinase inhibitors, complications due to osteonecrosis could occur more frequently.",
+        "journal": "Oral and maxillofacial surgery",
+        "year": "2011",
+        "evidence_id": "PMID:20401503"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect osteonecrosis of the jaw was not on the label in force on 2012-09-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 19 reports, ROR 1.51 (95% CI 0.96-2.37) [E2]. Reports were rising in recent years, with a significant increase from 6 to 11 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2012-09-30 studied osteonecrosis of the jaw as a side effect of sorafenib; they concerned treatment or other topics [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on 2012-09-30 [E1]. There were 19 reports, ROR 1.51 (95% CI 0.96-2.37), and reports were rising from 6 to 11 cases over the last two years [E2][E3]. None of the 1 paper(s) checked by 2012-09-30 studied osteonecrosis of the jaw as a side effect of sorafenib; they concerned treatment or other topics [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is mentioned but osteonecrosis of the jaw is not",
+        "warning: sentence 3 not supported by its evidence: The sentence states that none of the 1 paper(s) checked by 2012-09-30 studied osteonecrosis of the jaw as a side effect of sorafenib, but the evidence only mentions sunitinib and does not confirm or deny sorafenib."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "sorafenib",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "osteonecrosis of the jaw"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

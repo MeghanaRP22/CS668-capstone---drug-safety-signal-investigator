@@ -1,0 +1,414 @@
+{
+  "drug": "methylphenidate",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 29,
+    "b": 14623,
+    "c": 2666,
+    "d": 3270943,
+    "prr": 2.430343995704086,
+    "ror": 2.4331806212853904,
+    "ror_low": 1.6869157571465572,
+    "ror_high": 3.509581264338385,
+    "chi2": 24.169557815303907,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (2 -> 12 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v15",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120713): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120713",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v15"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "29 FAERS reports of methylphenidate + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20121130; PRR 2.43, ROR 2.43 (95% CI 1.69-3.51), chi-square 24.2",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 29,
+        "b": 14623,
+        "c": 2666,
+        "d": 3270943,
+        "evidence_id": "FAERS:methylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+        "stats": {
+          "a": 29,
+          "b": 14623,
+          "c": 2666,
+          "d": 3270943,
+          "prr": 2.430343995704086,
+          "ror": 2.4331806212853904,
+          "ror_low": 1.6869157571465572,
+          "ror_high": 3.509581264338385,
+          "chi2": 24.169557815303907,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methylphenidate + event up to 20121130 (last years: 2009: 2, 2010: 0, 2011: 4, 2012: 8)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 4
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 5
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 4
+          },
+          {
+            "year": 2012,
+            "reports": 8
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methylphenidate|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for methylphenidate by 20121130: PRODUCT QUALITY ISSUE (2267), NO ADVERSE EVENT (1411), DRUG INEFFECTIVE (1129), OFF LABEL USE (913), WRONG TECHNIQUE IN DRUG USAGE PROCESS (902)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 2267
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 1411
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1129
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 913
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 902
+          },
+          {
+            "event": "DRUG ADMINISTRATION ERROR",
+            "reports": 843
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 638
+          },
+          {
+            "event": "APPLICATION SITE ERYTHEMA",
+            "reports": 604
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 588
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 585
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 561
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 544
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 535
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 500
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 484
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 480
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 444
+          },
+          {
+            "event": "VOMITING",
+            "reports": 431
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 402
+          },
+          {
+            "event": "INCORRECT DRUG ADMINISTRATION DURATION",
+            "reports": 395
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methylphenidate|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:22552161",
+      "kind": "literature",
+      "summary": "Methylphenidate-induced erections in a prepubertal child. (Journal of pediatric urology, 2013)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "22552161",
+        "title": "Methylphenidate-induced erections in a prepubertal child.",
+        "abstract": "Methylphenidate is a medication used routinely in the management of attention deficit hyperactivity disorder. We report a case of a prepubertal child who developed unwanted erections after commencing a response-adjusted dosing regimen of sustained release methylphenidate. Despite priapism being a rare adverse reaction associated with methylphenidate, physicians and parents need to be aware as it can have significant long-term complications.",
+        "journal": "Journal of pediatric urology",
+        "year": "2013",
+        "evidence_id": "PMID:22552161"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:21043394",
+      "kind": "literature",
+      "summary": "Priapism associated with methylphenidate: a case report. (The Turkish journal of pediatrics, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21043394",
+        "title": "Priapism associated with methylphenidate: a case report.",
+        "abstract": "Priapism is a persistent unwanted erection that is not associated with sexual desire or sexual stimulation. Immediate diagnosis and treatment are essential for priapism; otherwise, it causes ischemia of cavernous tissues, which will result in erectile dysfunction. In this paper, we report a 14-year-old male patient who presented with priapism after administration of immediate-release methylphenidate. When the usage of immediate-release methylphenidate was terminated, priapism spontaneously disappeared. To our knowledge, this is the first report in the literature of priapism associated with immediate-release methylphenidate use. This issue is significant because in the case of immediate-release methylphenidate prescription to adolescent male patients, the probability of the development of priapism should not be ignored.",
+        "journal": "The Turkish journal of pediatrics",
+        "year": "2010",
+        "evidence_id": "PMID:21043394"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:15127013",
+      "kind": "literature",
+      "summary": "Stuttering priapism associated with withdrawal from sustained-release methylphenidate. (The Journal of pediatrics, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15127013",
+        "title": "Stuttering priapism associated with withdrawal from sustained-release methylphenidate.",
+        "abstract": "Stuttering priapism is intermittent, prolonged, painful, pathologic erections with intervening periods of detumescence. An adolescent had stuttering priapism associated with withdrawal from sustained-release methylphenidate. To our knowledge, this is the first such report of stuttering priapism associated with stimulant drugs for treatment of attention deficit hyperactivity disorder.",
+        "journal": "The Journal of pediatrics",
+        "year": "2004",
+        "evidence_id": "PMID:15127013"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:17044274",
+      "kind": "literature",
+      "summary": "[Priapism in childhood--case report of 14-year-old boy]. (Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17044274",
+        "title": "[Priapism in childhood--case report of 14-year-old boy].",
+        "abstract": "In this article, a 14-year-old boy with priapism is presented. A secondary low-flow type of priapism, persisting 11 hours, as a result of olanzapine and methylphenidate therapy was diagnosted. There was a good response to conservative treatment (diazepam, metamisolum), detumescence appeared in 3 hours. No recurrence of priapism was observed, after the olanzapine and methylphenidate therapy was stopped.",
+        "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+        "year": "2006",
+        "evidence_id": "PMID:17044274"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the methylphenidate label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 29 reports, ROR 2.43 (95% CI 1.69-3.51) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-11-30, 2 paper(s) reported priapism as a possible side effect of methylphenidate: \"Methylphenidate-induced erections in a prepubertal child.\" (2013) [E5]; \"Priapism associated with methylphenidate: a case report.\" (2010) [E6].",
+      "evidence_ids": [
+        "E5",
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Methylphenidate was not mentioned on the label in force on 2012-11-30 [E1]. There were 29 reports of priapism, with a relative odds ratio (ROR) of 2.43 (95% CI 1.69-3.51), and reports were increasing in recent years [E2][E3]. Two papers from 2010 and 2013 reported priapism as a possible side effect of methylphenidate [E5][E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: PRIAPISM NOT on the label does not support the claim that Methylphenidate was not mentioned on the label"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

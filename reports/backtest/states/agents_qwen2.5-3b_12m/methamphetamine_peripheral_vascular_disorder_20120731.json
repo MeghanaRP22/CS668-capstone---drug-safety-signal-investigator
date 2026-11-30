@@ -1,0 +1,460 @@
+{
+  "drug": "methamphetamine",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20120731",
+  "stats": {
+    "a": 0,
+    "b": 417,
+    "c": 4005,
+    "d": 3038762,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.5495937814101696,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:methamphetamine|20120731",
+      "kind": "label",
+      "summary": "No label version for methamphetamine was found in force on 20120731",
+      "added_by": "label",
+      "data": {
+        "drug": "methamphetamine",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": null
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": null
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": null
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": null
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:methamphetamine|20120731"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120731",
+      "kind": "faers",
+      "summary": "0 FAERS reports of methamphetamine + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20120731; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.5",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "a": 0,
+        "b": 417,
+        "c": 4005,
+        "d": 3038762,
+        "evidence_id": "FAERS:methamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120731",
+        "stats": {
+          "a": 0,
+          "b": 417,
+          "c": 4005,
+          "d": 3038762,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.5495937814101696,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120731",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methamphetamine + event up to 20120731 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120731"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methamphetamine|20120731",
+      "kind": "faers",
+      "summary": "Most reported events for methamphetamine by 20120731: TOXICITY TO VARIOUS AGENTS (109), DRUG ABUSE (56), DRUG INTERACTION (54), COMPLETED SUICIDE (46), CARDIO-RESPIRATORY ARREST (44)",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "TOXICITY TO VARIOUS AGENTS",
+            "reports": 109
+          },
+          {
+            "event": "DRUG ABUSE",
+            "reports": 56
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 54
+          },
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 46
+          },
+          {
+            "event": "CARDIO-RESPIRATORY ARREST",
+            "reports": 44
+          },
+          {
+            "event": "DRUG TOXICITY",
+            "reports": 39
+          },
+          {
+            "event": "CARDIAC ARREST",
+            "reports": 38
+          },
+          {
+            "event": "RESPIRATORY ARREST",
+            "reports": 38
+          },
+          {
+            "event": "INTENTIONAL DRUG MISUSE",
+            "reports": 33
+          },
+          {
+            "event": "DEATH",
+            "reports": 28
+          },
+          {
+            "event": "PULMONARY OEDEMA",
+            "reports": 25
+          },
+          {
+            "event": "RESPIRATORY DEPRESSION",
+            "reports": 25
+          },
+          {
+            "event": "SUBSTANCE ABUSE",
+            "reports": 23
+          },
+          {
+            "event": "OVERDOSE",
+            "reports": 22
+          },
+          {
+            "event": "PULMONARY CONGESTION",
+            "reports": 19
+          },
+          {
+            "event": "HEPATITIS C",
+            "reports": 16
+          },
+          {
+            "event": "POISONING",
+            "reports": 16
+          },
+          {
+            "event": "DRUG ABUSER",
+            "reports": 14
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 14
+          },
+          {
+            "event": "ACCIDENTAL DEATH",
+            "reports": 13
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methamphetamine|20120731"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:1761842",
+      "kind": "literature",
+      "summary": "Methamphetamine-induced ischemic colitis. (Journal of clinical gastroenterology, 1991)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1761842",
+        "title": "Methamphetamine-induced ischemic colitis.",
+        "abstract": "A 50-year-old woman with acute onset of right lower quadrant pain and hematochezia proved to have segmental ischemic colitis associated with methamphetamine abuse. The diagnosis was established by colonoscopy with biopsy, and abdominal angiography revealed no thrombosis, vasculitis, or vasospasm. The condition resolved within 10 days. Since methamphetamine abuse is increasing, physicians should be aware of its potential to produce intestinal ischemia.",
+        "journal": "Journal of clinical gastroenterology",
+        "year": "1991",
+        "evidence_id": "PMID:1761842"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:1945533",
+      "kind": "literature",
+      "summary": "Substance abuse in pregnancy: teratogenesis. (Pediatric annals, 1991)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1945533",
+        "title": "Substance abuse in pregnancy: teratogenesis.",
+        "abstract": "Substances of abuse include those that are legal (such as alcohol) and those that are illegal (street drugs). Many of these agents produce reproductive toxicity including intrauterine growth retardation. Teratogenesis is unproven with most of these agents. Alcohol is an exception, producing the fetal alcohol syndrome. Cocaine causes marked reproductive toxicity including decreased growth and morbidity. A number of birth defects have been associated with cocaine use including genitourinary, cardiac, and limb anomalies. The reproductive toxic and putative teratogenic effects of cocaine are probably associated with its well-known pharmacologic action causing vasoconstriction. From preliminary studies, it would appear that methamphetamine also produces reproductive toxic effects similar to those of cocaine.",
+        "journal": "Pediatric annals",
+        "year": "1991",
+        "evidence_id": "PMID:1945533"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:21979424",
+      "kind": "literature",
+      "summary": "Methamphetamine-induced vascular changes lead to striatal hypoxia and dopamine reduction. (Neuroreport, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21979424",
+        "title": "Methamphetamine-induced vascular changes lead to striatal hypoxia and dopamine reduction.",
+        "abstract": "Methamphetamine (meth) is a potent psychostimulant known to cause neurotoxicity. Clinical reports suggest meth abuse is a risk factor for Parkinson's disease. We investigated changes in the blood-brain barrier and cerebral vasculature as a mechanism underlying this risk in rats treated acutely and trained to self-administer meth. We observed blood-brain barrier leakage in rats treated acutely with meth. Hypoperfusion in the striatum was detected with acute and chronic meth treatment and was associated with hypoxia. This was correlated with reductions in striatal tyrosine hydroxylase in rats trained to self-administer meth. These findings suggest a new mechanism of meth-induced neurotoxicity involving striatal vasoconstriction resulting in hypoxia and dopamine reductions leading to an increased risk for Parkinson's disease for meth abusers.",
+        "journal": "Neuroreport",
+        "year": "2011",
+        "evidence_id": "PMID:21979424"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:2934418",
+      "kind": "literature",
+      "summary": "Amaurosis fugax and retinal vasculitis associated with methamphetamine inhalation. (Journal of clinical neuro-ophthalmology, 1985)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "2934418",
+        "title": "Amaurosis fugax and retinal vasculitis associated with methamphetamine inhalation.",
+        "abstract": "A 26-year-old male drug abuser developed amaurosis fugax followed by retinal vasculitis in the right eye after nasal inhalation of methamphetamine. He gradually recovered, but required prolonged systemic corticosteroid therapy. We believe that the amaurosis fugax was due to drug-induced vasospasm and that the retinal vasculitis was a drug-induced hypersensitivity vasculitis.",
+        "journal": "Journal of clinical neuro-ophthalmology",
+        "year": "1985",
+        "evidence_id": "PMID:2934418"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:2124040",
+      "kind": "literature",
+      "summary": "Cocaine- and methamphetamine-induced acute cerebral vasospasm: an angiographic study in rabbits. (AJNR. American journal of neuroradiology, 1990)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "2124040",
+        "title": "Cocaine- and methamphetamine-induced acute cerebral vasospasm: an angiographic study in rabbits.",
+        "abstract": "Stroke is a frequently reported, though uncommon, complication of drug abuse, primarily cocaine. The pathogenesis is uncertain, although such cerebrovascular events may result from sympathetically mediated vasoconstriction of cerebral vessels. Amphetamine, another sympathomimetic amine that is commonly abused, may also cause strokes by producing cerebral vasospasm and/or vasculitis. Amphetamine and its derivatives are frequent adulterants of illegally obtained cocaine and may also be used concurrently; the effect(s) of this combination of drugs upon the cerebral vasculature is not known. Our aim was to develop an animal model that would enable us to study the ability of these drugs to produce acute cerebral vasospasm and to observe the response to IV administration of amphetamine and cocaine, either alone or together. Magnified basilar artery arteriograms were obtained in 12 New Zealand white rabbits before and after IV administration of cocaine, methamphetamine, or both, at various dosages. Low doses produced mild vasodilatation. At higher doses, the animals who received cocaine and methamphetamine alone showed little or no basilar artery spasm, but coadministration produced definite basilar artery vasospasm, reflecting a synergistic vasoconstrictive effect. If a similar response exists in the human cerebral vasculature, then this could help explain the cause of strokes associated with drug abuse.",
+        "journal": "AJNR. American journal of neuroradiology",
+        "year": "1990",
+        "evidence_id": "PMID:2124040"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No methamphetamine label version was found in force on 2012-07-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported methamphetamine-induced ischemic colitis [E5]. Another study investigated methamphetamine's vascular changes leading to hypoxia and dopamine reduction [E7].",
+      "evidence_ids": [
+        "E5",
+        "E7"
+      ]
+    }
+  ],
+  "draft": "Methamphetamine was not on the label in force on 2012-07-31 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. One study reported methamphetamine-induced ischemic colitis [E5], suggesting a possible new risk.",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methamphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

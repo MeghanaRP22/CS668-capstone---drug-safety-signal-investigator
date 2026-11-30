@@ -1,0 +1,448 @@
+{
+  "drug": "alfuzosin",
+  "event": "movement disorders",
+  "event_terms": [
+    "MOVEMENT DISORDER",
+    "MYOCLONUS",
+    "OCULOGYRIC CRISIS",
+    "DYSTONIA",
+    "EXTRAPYRAMIDAL DISORDER",
+    "CHOREOATHETOSIS",
+    "DYSKINESIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 9,
+    "b": 1939,
+    "c": 29059,
+    "d": 2609302,
+    "prr": 0.4194759927989032,
+    "ror": 0.41678145124923327,
+    "ror_low": 0.21650466781746763,
+    "ror_high": 0.8023234780871652,
+    "chi2": 7.308850541036477,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (3 -> 4 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:d2af616e-673a-4fdd-ace8-db2d0f154604:v6",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111125): MOVEMENT DISORDER NOT on the label; MYOCLONUS NOT on the label; OCULOGYRIC CRISIS NOT on the label; DYSTONIA NOT on the label; EXTRAPYRAMIDAL DISORDER NOT on the label; CHOREOATHETOSIS NOT on the label; DYSKINESIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "alfuzosin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111125",
+        "terms": [
+          {
+            "term": "MOVEMENT DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "MYOCLONUS",
+            "on_label": false
+          },
+          {
+            "term": "OCULOGYRIC CRISIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSTONIA",
+            "on_label": false
+          },
+          {
+            "term": "EXTRAPYRAMIDAL DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "CHOREOATHETOSIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSKINESIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:d2af616e-673a-4fdd-ace8-db2d0f154604:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:alfuzosin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "faers",
+      "summary": "9 FAERS reports of alfuzosin + MOVEMENT DISORDER/MYOCLONUS/OCULOGYRIC CRISIS/DYSTONIA/EXTRAPYRAMIDAL DISORDER/CHOREOATHETOSIS/DYSKINESIA by 20111231; PRR 0.42, ROR 0.42 (95% CI 0.22-0.80), chi-square 7.3",
+      "added_by": "data",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 9,
+        "b": 1939,
+        "c": 29059,
+        "d": 2609302,
+        "evidence_id": "FAERS:alfuzosin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+        "stats": {
+          "a": 9,
+          "b": 1939,
+          "c": 29059,
+          "d": 2609302,
+          "prr": 0.4194759927989032,
+          "ror": 0.41678145124923327,
+          "ror_low": 0.21650466781746763,
+          "ror_high": 0.8023234780871652,
+          "chi2": 7.308850541036477,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:alfuzosin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of alfuzosin + event up to 20111231 (last years: 2008: 2, 2009: 1, 2010: 1, 2011: 3)",
+      "added_by": "data",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:alfuzosin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:alfuzosin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for alfuzosin by 20111231: DIZZINESS (186), DRUG INEFFECTIVE (112), DYSPNOEA (90), SYNCOPE (86), FATIGUE (85)",
+      "added_by": "data",
+      "data": {
+        "drug": "alfuzosin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DIZZINESS",
+            "reports": 186
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 112
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 90
+          },
+          {
+            "event": "SYNCOPE",
+            "reports": 86
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 85
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 79
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 77
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 77
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 72
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 67
+          },
+          {
+            "event": "FALL",
+            "reports": 66
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 52
+          },
+          {
+            "event": "MALAISE",
+            "reports": 51
+          },
+          {
+            "event": "URINARY RETENTION",
+            "reports": 51
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 50
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 48
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 48
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 47
+          },
+          {
+            "event": "LOSS OF CONSCIOUSNESS",
+            "reports": 47
+          },
+          {
+            "event": "BLOOD PRESSURE DECREASED",
+            "reports": 46
+          }
+        ],
+        "evidence_id": "FAERS-TOP:alfuzosin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:alfuzosin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for alfuzosin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:alfuzosin|movement disorders|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for alfuzosin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "MOVEMENT DISORDER is NOT on the label as of 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 9 reports, ROR 0.42 (95% CI 0.22-0.80) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on alfuzosin and movement disorders were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show an association between alfuzosin and movement disorders, with 9 reports and a relative odds ratio (ROR) of 0.42 (95% CI 0.22-0.80) [E2][E3]. The label does not mention movement disorders [E1].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: The sentence states movement disorders are not on the label, but the evidence only lists specific disorders (myoclonus, oculogyric crisis, dystonia, extrapyramidal disorder, choreoathetosis, dyskinesia) and does not explicitly state they are not on the label"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "alfuzosin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

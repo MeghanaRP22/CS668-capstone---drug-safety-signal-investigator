@@ -1,0 +1,331 @@
+{
+  "drug": "ursodeoxycholate",
+  "event": "anaphylaxis",
+  "event_terms": [
+    "ANAPHYLACTIC REACTION",
+    "ANAPHYLACTIC SHOCK",
+    "ANAPHYLACTIC TRANSFUSION REACTION",
+    "KOUNIS SYNDROME"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 0,
+    "c": 13722,
+    "d": 2626587,
+    "prr": null,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": null,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 0"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:ursodeoxycholate|20111231",
+      "kind": "label",
+      "summary": "No label version for ursodeoxycholate was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "ANAPHYLACTIC REACTION",
+            "on_label": null
+          },
+          {
+            "term": "ANAPHYLACTIC SHOCK",
+            "on_label": null
+          },
+          {
+            "term": "ANAPHYLACTIC TRANSFUSION REACTION",
+            "on_label": null
+          },
+          {
+            "term": "KOUNIS SYNDROME",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:ursodeoxycholate|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ursodeoxycholate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of ursodeoxycholate + ANAPHYLACTIC REACTION/ANAPHYLACTIC SHOCK/ANAPHYLACTIC TRANSFUSION REACTION/KOUNIS SYNDROME by 20111231; PRR n/a, ROR n/a (95% CI n/a-n/a), chi-square n/a",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 0,
+        "c": 13722,
+        "d": 2626587,
+        "evidence_id": "FAERS:ursodeoxycholate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+        "stats": {
+          "a": 0,
+          "b": 0,
+          "c": 13722,
+          "d": 2626587,
+          "prr": null,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": null,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ursodeoxycholate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ursodeoxycholate + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ursodeoxycholate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ursodeoxycholate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for ursodeoxycholate by 20111231: ",
+      "added_by": "data",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [],
+        "evidence_id": "FAERS-TOP:ursodeoxycholate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:ursodeoxycholate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for ursodeoxycholate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:ursodeoxycholate|anaphylaxis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for ursodeoxycholate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No label version for ursodeoxycholate was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on ursodeoxycholate and anaphylaxis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2][E3]. No PubMed papers on ursodeoxycholate and anaphylaxis were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The sentence states hepatotoxicity was not on the label, but the evidence only states no label version for ursodeoxycholate was found in force, which does not specify a particular side effect like anaphylaxis."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ursodeoxycholate",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

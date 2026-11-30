@@ -1,0 +1,405 @@
+{
+  "drug": "clopidogrel",
+  "event": "hemophilia a",
+  "event_terms": [
+    "FACTOR VIII DEFICIENCY",
+    "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 1,
+    "b": 52302,
+    "c": 49,
+    "d": 3235909,
+    "prr": 1.2626418978581242,
+    "ror": 1.262646919499703,
+    "ror_low": 0.174347021619087,
+    "ror_high": 9.144275758293498,
+    "chi2": 0.053540262862383566,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120517): FACTOR VIII DEFICIENCY NOT on the label; HAEMOPHILIA A WITH ANTI FACTOR VIII NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120517",
+        "terms": [
+          {
+            "term": "FACTOR VIII DEFICIENCY",
+            "on_label": false
+          },
+          {
+            "term": "HAEMOPHILIA A WITH ANTI FACTOR VIII",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20121130",
+      "kind": "faers",
+      "summary": "1 FAERS reports of clopidogrel + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTOR VIII by 20121130; PRR 1.26, ROR 1.26 (95% CI 0.17-9.14), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 1,
+        "b": 52302,
+        "c": 49,
+        "d": 3235909,
+        "evidence_id": "FAERS:clopidogrel|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20121130",
+        "stats": {
+          "a": 1,
+          "b": 52302,
+          "c": 49,
+          "d": 3235909,
+          "prr": 1.2626418978581242,
+          "ror": 1.262646919499703,
+          "ror_low": 0.174347021619087,
+          "ror_high": 9.144275758293498,
+          "chi2": 0.053540262862383566,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20121130 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clopidogrel|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for clopidogrel by 20121130: MYOCARDIAL INFARCTION (3460), DYSPNOEA (2854), NAUSEA (2706), DIZZINESS (2442), CHEST PAIN (2299)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 3460
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2854
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2706
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 2442
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 2299
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2273
+          },
+          {
+            "event": "CEREBROVASCULAR ACCIDENT",
+            "reports": 2262
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1974
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1936
+          },
+          {
+            "event": "PAIN",
+            "reports": 1931
+          },
+          {
+            "event": "FALL",
+            "reports": 1837
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1748
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1698
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1659
+          },
+          {
+            "event": "DEATH",
+            "reports": 1651
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1610
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1605
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1547
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1452
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1420
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clopidogrel|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:clopidogrel|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20121130",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:22479283",
+      "kind": "literature",
+      "summary": "A patient with acquired hemophilia A induced by clopidogrel. (The Korean journal of hematology, 2012)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "22479283",
+        "title": "A patient with acquired hemophilia A induced by clopidogrel.",
+        "abstract": "Acquired hemophilia A (AHA) is a rare bleeding disorder caused by autoantibodies against factor VIII (FVIII). Treatment with clopidogrel is a cause of AHA, but its clinical course is unknown. Recently, we treated a 65-year-old man who was hospitalized for cerebellar infarction and had a prolonged activated partial thromboplastin time (aPTT) with soft tissue oozing after 3 weeks of clopidogrel use. We terminated clopidogrel administration and transfused the patient with fresh frozen plasma. However, the aPTT increased up to 98.8 seconds, and the FVIII and FVIII inhibitor levels were <1% and 5.4 Bethesda units/mL, respectively. Clopidogrel-associated AHA was considered, and we began steroid treatment. Two months later, FVIII, FVIII inhibitor, and aPTT values were normalized. No further bleeding or aPTT prolongation has been reported during the 2-year follow-up period. AHA should be considered in patients taking clopidogrel and experiencing bleeding, unless the platelet count and coagulation screen are normal.",
+        "journal": "The Korean journal of hematology",
+        "year": "2012",
+        "evidence_id": "PMID:22479283"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:15558771",
+      "kind": "literature",
+      "summary": "Thrombosis after septal closure device placement: a review of the current literature. (Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15558771",
+        "title": "Thrombosis after septal closure device placement: a review of the current literature.",
+        "abstract": "Thrombus formation has been described for all types of commercially available transcatheter septal occlusion devices. Most reports have been single-institution case studies. Screening for hypercoagulable conditions prior to device placement and anticoagulation after device deployment has been variable. The objective of this study was to synthesize the current experience with device thrombosis; the Medline database from 1980 until 2004 was searched. Seventeen articles identified 54 unique patients with device thrombosis. Thrombus developed on eight different types of transcatheter devices. All commercially available devices had at least one reported case of thrombosis. Patient mean age was 44.2 +/- 9.8 years. Thrombosis was diagnosed at a mean of 5 months after device deployment. Prior to device placement, 12 patients had normal coagulation evaluations and 5 had coagulopathies. For 37 patients, no mention was made in the report of coagulation studies. Prior to device thrombosis, 26 patients received aspirin and clopidogrel, 15 patients received aspirin alone, 8 received warfarin, 2 heparin alone, 1 aspirin and warfarin. One patient with hemophilia A received no anticoagulation and in one case treatment prior to thrombosis was not reported. After device thrombosis, 35 patients were treated with warfarin with thrombus resolution, 2 had successful lytic therapy, 1 was treated with heparin alone. Sixteen patients had surgical explantation of the device. Septal occlusion device thrombosis is rare. All types of commercially available devices have been associated with thrombosis. All patients should have early (< or = 3 months) echocardiographic surveillance for device thrombosis. Thorough coagulation evaluation is imperative prior to transcatheter device placement.",
+        "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+        "year": "2004",
+        "evidence_id": "PMID:15558771"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hemophilia A was not on the clopidogrel label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1 report of clopidogrel + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTOR VIII by 20121130, with a relative risk of odds ratio (ROR) of 1.26 (95% CI 0.17-9.14) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported this association [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hemophilia A was not on the label in force on 2012-11-30 [E1]. There were 1 report(s) of clopidogrel + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTOR VIII by 20121130, with a relative risk of odds ratio (ROR) of 1.26 (95% CI 0.17-9.14), and reports were too few to judge in recent years [E2][E3]. One 2012 study reported this association [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hemophilia A was not explicitly stated as 'NOT on the label'",
+        "warning: sentence 2 not supported by its evidence: The sentence states '1 report(s)' but the evidence shows '1 FAERS reports of clopidogrel + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTER VIII by 20121130'; PRR 1.26, ROR 1.26 (95% CI 0.17-9.14), chi-square 0.1"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clopidogrel",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "hemophilia a"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

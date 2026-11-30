@@ -1,0 +1,461 @@
+{
+  "drug": "pantoprazole",
+  "event": "taste disorders",
+  "event_terms": [
+    "AGEUSIA",
+    "DYSGEUSIA",
+    "HYPOGEUSIA",
+    "HYPERGEUSIA"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 302,
+    "b": 36809,
+    "c": 24563,
+    "d": 3226587,
+    "prr": 1.077109570750904,
+    "ror": 1.0777422173962017,
+    "ror_low": 0.9616810900325453,
+    "ror_high": 1.207810259759577,
+    "chi2": 1.6594076142317131,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (62 -> 102 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20121012): AGEUSIA NOT on the label; DYSGEUSIA NOT on the label; HYPOGEUSIA NOT on the label; HYPERGEUSIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20121012",
+        "terms": [
+          {
+            "term": "AGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "DYSGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPOGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPERGEUSIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "faers",
+      "summary": "302 FAERS reports of pantoprazole + AGEUSIA/DYSGEUSIA/HYPOGEUSIA/HYPERGEUSIA by 20121130; PRR 1.08, ROR 1.08 (95% CI 0.96-1.21), chi-square 1.7",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 302,
+        "b": 36809,
+        "c": 24563,
+        "d": 3226587,
+        "evidence_id": "FAERS:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+        "stats": {
+          "a": 302,
+          "b": 36809,
+          "c": 24563,
+          "d": 3226587,
+          "prr": 1.077109570750904,
+          "ror": 1.0777422173962017,
+          "ror_low": 0.9616810900325453,
+          "ror_high": 1.207810259759577,
+          "chi2": 1.6594076142317131,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pantoprazole + event up to 20121130 (last years: 2009: 14, 2010: 48, 2011: 54, 2012: 48)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 18
+          },
+          {
+            "year": 2005,
+            "reports": 26
+          },
+          {
+            "year": 2006,
+            "reports": 47
+          },
+          {
+            "year": 2007,
+            "reports": 31
+          },
+          {
+            "year": 2008,
+            "reports": 16
+          },
+          {
+            "year": 2009,
+            "reports": 14
+          },
+          {
+            "year": 2010,
+            "reports": 48
+          },
+          {
+            "year": 2011,
+            "reports": 54
+          },
+          {
+            "year": 2012,
+            "reports": 48
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:pantoprazole|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for pantoprazole by 20121130: NAUSEA (3160), DYSPNOEA (2426), VOMITING (2164), PAIN (2090), DIARRHOEA (2048)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 3160
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2426
+          },
+          {
+            "event": "VOMITING",
+            "reports": 2164
+          },
+          {
+            "event": "PAIN",
+            "reports": 2090
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 2048
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1946
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1889
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1741
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1636
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1548
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 1544
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 1460
+          },
+          {
+            "event": "FALL",
+            "reports": 1413
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1408
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1401
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 1396
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 1364
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1347
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 1240
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 1201
+          }
+        ],
+        "evidence_id": "FAERS-TOP:pantoprazole|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20121130",
+      "added_by": "literature",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:pantoprazole|taste disorders|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20121130",
+      "added_by": "literature",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "taste disorders"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:9289833",
+      "kind": "literature",
+      "summary": "[Effectiveness of short-term triple therapy for healing Helicobacter pylori infection in ulcer disease]. (Schweizerische medizinische Wochenschrift. Supplementum, 1997)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9289833",
+        "title": "[Effectiveness of short-term triple therapy for healing Helicobacter pylori infection in ulcer disease].",
+        "abstract": "There is evidence that triple therapy with two antibiotics and a proton pump inhibitor is more cost-effective than various dual therapies for the eradication of Helicobacter pylori. We have analyzed the effectiveness and acceptability of the so-called \"Italian protocol\" (clarithromycin 250 mg b.i.d., metronidazole 500 mg b.i.d. and omeprazole 20 mg daily for one week, followed by 20 mg omeprazole daily for further 3 weeks) in a prospective study of 36 patients with Helicobacter pylori-associated ulcers (10 gastric ulcers, 26 duodenal ulcers). Primary eradication was achieved in 35 out of 36 patients (96%). Side effects such as dysgeusia and diarrhea were rare and rapidly reversible. We conclude that this triple therapy was cost-effective and well tolerated in our study population.",
+        "journal": "Schweizerische medizinische Wochenschrift. Supplementum",
+        "year": "1997",
+        "evidence_id": "PMID:9289833"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:22065160",
+      "kind": "literature",
+      "summary": "A large-scale nationwide multicenter prospective observational study of triple therapy using rabeprazole, amoxicillin, and clarithromycin for Helicobacter pylori eradication in Japan. (Journal of gastroenterology, 2012)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "22065160",
+        "title": "A large-scale nationwide multicenter prospective observational study of triple therapy using rabeprazole, amoxicillin, and clarithromycin for Helicobacter pylori eradication in Japan.",
+        "abstract": "In recent years in Japan, the rate of clarithromycin (CAM) resistance in Helicobacter pylori has risen to around 30%, and the eradication rate with triple therapy [proton pump inhibitor + amoxicillin (AMPC) + CAM] has been trending downward to around 70%. In 2007, rabeprazole (RPZ)-based triple therapy (RPZ + AMPC + CAM: RAC therapy) was approved in Japan, and a large-scale nationwide study was therefore initiated to evaluate the efficacy and safety of RAC therapy in clinical practice. Patients with H. pylori-positive gastric/duodenal ulcer (including ulcer scars) were administered triple therapy comprising RPZ 10 mg, AMPC 750 mg, and CAM 200 mg (or 400 mg), twice daily for 7 days. The eradication rate was 80.7% (2,551/3,162). The results of multivariate analysis indicated the following as factors affecting the eradication rate: sex, treatment compliance, history of H. pylori treatment, presence of urologic disease, presence of respiratory disease, and year of starting treatment. The incidence of adverse drug reactions (such as diarrhea and dysgeusia) was 4.4% (166/3,789). The results of multivariate analysis indicated the following as factors affecting the incidence of adverse drug reactions: sex, daily CAM dose, and history of allergies. In a large-scale nationwide study of use in clinical practice, RAC therapy was confirmed to be effective and safe.",
+        "journal": "Journal of gastroenterology",
+        "year": "2012",
+        "evidence_id": "PMID:22065160"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Taste disorders was not on the pantoprazole label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 302 reports, ROR 1.08 (95% CI 0.96-1.21) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 2 paper(s) checked by 2012-11-30 studied taste disorders as a side effect of pantoprazole or its class (proton pump inhibitor); they concerned treatment or other topics [E7][E8].",
+      "evidence_ids": [
+        "E7",
+        "E8"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports of taste disorders with pantoprazole showed an ROR 1.08 (95% CI 0.96-1.21) [E2]. Reports were rising in recent years [E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "pantoprazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "taste disorders"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,349 @@
+{
+  "drug": "solifenacin",
+  "event": "palpitations",
+  "event_terms": [
+    "PALPITATIONS"
+  ],
+  "as_of": "20120930",
+  "stats": {
+    "a": 1,
+    "b": 182,
+    "c": 24709,
+    "d": 3134474,
+    "prr": 0.6986642552093252,
+    "ror": 0.6970085643038818,
+    "ror_low": 0.09764911500367433,
+    "ror_high": 4.975169910087543,
+    "chi2": 0.1309861128070506,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:solifenacin|20120930",
+      "kind": "label",
+      "summary": "No label version for solifenacin was found in force on 20120930",
+      "added_by": "label",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PALPITATIONS",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:solifenacin|20120930"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:solifenacin|PALPITATIONS|20120930",
+      "kind": "faers",
+      "summary": "1 FAERS reports of solifenacin + PALPITATIONS by 20120930; PRR 0.70, ROR 0.70 (95% CI 0.10-4.98), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 1,
+        "b": 182,
+        "c": 24709,
+        "d": 3134474,
+        "evidence_id": "FAERS:solifenacin|PALPITATIONS|20120930",
+        "stats": {
+          "a": 1,
+          "b": 182,
+          "c": 24709,
+          "d": 3134474,
+          "prr": 0.6986642552093252,
+          "ror": 0.6970085643038818,
+          "ror_low": 0.09764911500367433,
+          "ror_high": 4.975169910087543,
+          "chi2": 0.1309861128070506,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:solifenacin|PALPITATIONS|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of solifenacin + event up to 20120930 (last years: 2009: 0, 2010: 0, 2011: 1, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:solifenacin|PALPITATIONS|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:solifenacin|20120930",
+      "kind": "faers",
+      "summary": "Most reported events for solifenacin by 20120930: PYREXIA (11), FALL (10), MALAISE (9), NAUSEA (9), ATRIAL FIBRILLATION (8)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PYREXIA",
+            "reports": 11
+          },
+          {
+            "event": "FALL",
+            "reports": 10
+          },
+          {
+            "event": "MALAISE",
+            "reports": 9
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 9
+          },
+          {
+            "event": "ATRIAL FIBRILLATION",
+            "reports": 8
+          },
+          {
+            "event": "CONSTIPATION",
+            "reports": 8
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 8
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 7
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 7
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 7
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 7
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 7
+          },
+          {
+            "event": "RASH",
+            "reports": 7
+          },
+          {
+            "event": "VASCULITIC RASH",
+            "reports": 7
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 6
+          },
+          {
+            "event": "POLLAKIURIA",
+            "reports": 6
+          },
+          {
+            "event": "VOMITING",
+            "reports": 6
+          },
+          {
+            "event": "AGITATION",
+            "reports": 5
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 5
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TOP:solifenacin|20120930"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:solifenacin|PALPITATIONS|20120930",
+      "kind": "literature",
+      "summary": "No PubMed papers found for solifenacin + event by 20120930",
+      "added_by": "literature",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": "20120930",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120930",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No solifenacin label version was found in force on 2012-09-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1 reports of solifenacin associated with palpitations (ROR 0.70, 95% CI 0.10-4.98) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on solifenacin and palpitations were found by 2012-09-30 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Solifenacin was not mentioned in the label version in force on 2012-09-30 [E1]. There were 1 reports of solifenacin associated with palpitations, with a relative odds ratio (ROR) of 0.70 (95% CI 0.10-4.98) [E2]. Reports were too few to judge as a new signal [E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradicts the sentence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "solifenacin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

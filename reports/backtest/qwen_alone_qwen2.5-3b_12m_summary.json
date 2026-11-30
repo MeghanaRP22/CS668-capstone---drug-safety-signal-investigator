@@ -1,0 +1,45 @@
+{
+  "file": "reports/backtest/qwen_alone_qwen2.5-3b_12m.csv",
+  "rows": 137,
+  "errors": 0,
+  "all_scored": {
+    "scored": 137,
+    "tp": 61,
+    "fn": 1,
+    "fp": 71,
+    "tn": 4,
+    "sensitivity": 0.984,
+    "specificity": 0.053
+  },
+  "same_pairs_as_baselines": {
+    "scored": 133,
+    "tp": 59,
+    "fn": 1,
+    "fp": 69,
+    "tn": 4,
+    "sensitivity": 0.983,
+    "specificity": 0.055
+  },
+  "model_rates": {
+    "label_model_ok": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "data_model_ok": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "literature_model_labels": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "literature_model_text": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "supervisor_report_by_model": {
+      "n": 0,
+      "share": null
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "drug": "vigabatrin",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20120930",
+  "stats": {
+    "a": 3,
+    "b": 897,
+    "c": 11556,
+    "d": 3146910,
+    "prr": 0.911060920733818,
+    "ror": 0.9107634656192153,
+    "ror_low": 0.29313662135233676,
+    "ror_high": 2.8297047515933356,
+    "chi2": 0.026135944993285868,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (1 -> 2 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:a5d389d2-d0e1-4395-a2a2-b552808e7f98:v6",
+      "kind": "label",
+      "summary": "Label in force on 20120930 (published 20120320): STEVENS-JOHNSON SYNDROME ON the label; TOXIC EPIDERMAL NECROLYSIS ON the label",
+      "added_by": "label",
+      "data": {
+        "drug": "vigabatrin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120320",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": true
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": true
+          }
+        ],
+        "evidence_id": "LABEL:a5d389d2-d0e1-4395-a2a2-b552808e7f98:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:vigabatrin|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20120930",
+      "kind": "faers",
+      "summary": "3 FAERS reports of vigabatrin + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20120930; PRR 0.91, ROR 0.91 (95% CI 0.29-2.83), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 3,
+        "b": 897,
+        "c": 11556,
+        "d": 3146910,
+        "evidence_id": "FAERS:vigabatrin|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20120930",
+        "stats": {
+          "a": 3,
+          "b": 897,
+          "c": 11556,
+          "d": 3146910,
+          "prr": 0.911060920733818,
+          "ror": 0.9107634656192153,
+          "ror_low": 0.29313662135233676,
+          "ror_high": 2.8297047515933356,
+          "chi2": 0.026135944993285868,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:vigabatrin|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of vigabatrin + event up to 20120930 (last years: 2009: 0, 2010: 1, 2011: 2, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:vigabatrin|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:vigabatrin|20120930",
+      "kind": "faers",
+      "summary": "Most reported events for vigabatrin by 20120930: CONVULSION (135), DEATH (84), DRUG INEFFECTIVE (61), SOMNOLENCE (44), CONDITION AGGRAVATED (35)",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 135
+          },
+          {
+            "event": "DEATH",
+            "reports": 84
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 61
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 44
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 35
+          },
+          {
+            "event": "GRAND MAL CONVULSION",
+            "reports": 33
+          },
+          {
+            "event": "VOMITING",
+            "reports": 33
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 28
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 25
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 24
+          },
+          {
+            "event": "EPILEPSY",
+            "reports": 23
+          },
+          {
+            "event": "STATUS EPILEPTICUS",
+            "reports": 23
+          },
+          {
+            "event": "RETINAL DISORDER",
+            "reports": 22
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 21
+          },
+          {
+            "event": "RETINOGRAM ABNORMAL",
+            "reports": 21
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 20
+          },
+          {
+            "event": "RESPIRATORY DISTRESS",
+            "reports": 20
+          },
+          {
+            "event": "VISUAL FIELD DEFECT",
+            "reports": 20
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 19
+          },
+          {
+            "event": "HYDRONEPHROSIS",
+            "reports": 18
+          }
+        ],
+        "evidence_id": "FAERS-TOP:vigabatrin|20120930"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:7727052",
+      "kind": "literature",
+      "summary": "The new anticonvulsant drugs. Implications for avoidance of adverse effects. (Drug safety, 1994)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "7727052",
+        "title": "The new anticonvulsant drugs. Implications for avoidance of adverse effects.",
+        "abstract": "Several new antiepileptic drugs offer a worthwhile alternative when standard antiepileptic drugs have failed. Suggestions have been made to improve the risk-benefit ratio of the new antiepileptic agents. More specifically, vigabatrin, which is a very useful and well tolerated new antiepileptic drug for refractory partial epilepsy, should be started at a low dosage of 0.5 g/day with increments of 0.5 g/day every week. Daily dosages exceeding 3 g/day should be restricted to patients with improvement. If necessary, the daily dosage of vigabatrin should be withdrawn slowly, i.e. by not more than 1 g/week. Lamotrigine is also a beneficial new drug for refractory partial and generalized seizures. However, the drug is associated with rash. In patients also receiving valproic acid (sodium valproate) [which inhibits the metabolism of lamotrigine], the incidence of rash can be reduced by slow titration of 25mg every other day for the first week and 25mg per day for the second week. Rare hypersensitivity reactions, e.g. Stevens-Johnson syndrome, remain a problem. The risk-benefit ratio of felbamate has recently been compromised by fatal aplastic anaemia and fatal liver disease in a number of patients. In general, patients should be withdrawn from felbamate, if possible, until further clarification of its definitive risk-benefit ratio. Finally, gabapentin is a very safe add-on medication. Its remarkably low potential to cause adverse effects makes it a welcome addition for the treatment of refractory partial epilepsy.",
+        "journal": "Drug safety",
+        "year": "1994",
+        "evidence_id": "PMID:7727052"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:19262378",
+      "kind": "literature",
+      "summary": "Genetic basis for idiosyncratic reactions to antiepileptic drugs. (Current opinion in neurology, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19262378",
+        "title": "Genetic basis for idiosyncratic reactions to antiepileptic drugs.",
+        "abstract": "In recent years, there has been an explosion of genetic research in epilepsy, including a search for genetic markers of adverse reactions to antiepileptic drugs. This article will focus on recent findings concerning genetic factors affecting susceptibility to idiosyncratic reactions to antiepileptic drugs. Recent studies have investigated the role of genetic factors in the development of antiepileptic drug-induced cutaneous reactions, carbamazepine and valproate-induced liver toxicity, vigabatrin-induced visual field defects, and antiepileptic drug-induced teratogenicity. The greatest progress has been an improved definition of the role of human leukocyte antigen-related genes as predictors of the risk of serious antiepileptic drug-induced cutaneous reactions. This has led to the recommendation that patients of Asian ancestry be tested for the HLA-B*1502 allele, in order to identify those at high risk of developing Stevens-Johnson syndrome and toxic epidermal necrolysis after administration of carbamazepine and, possibly, phenytoin and other antiepileptic drugs. Future research will probably lead to discovery of additional genetic predictors of susceptibility to adverse reactions to antiepileptic drugs. Identification of genetic markers should, in turn, allow unravelling of the molecular mechanisms underlying these reactions. Ultimately, these advances should lead not only to improved personalization of therapy but also to development of safer drugs.",
+        "journal": "Current opinion in neurology",
+        "year": "2009",
+        "evidence_id": "PMID:19262378"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:17502552",
+      "kind": "literature",
+      "summary": "Comparison and predictors of rash associated with 15 antiepileptic drugs. (Neurology, 2007)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17502552",
+        "title": "Comparison and predictors of rash associated with 15 antiepileptic drugs.",
+        "abstract": "To determine predictors and relative incidence of antiepileptic drug (AED)-related rash in patients taking all common AEDs. We reviewed 1,890 outpatients. Eighty-one variables were tested as potential predictors of rash. We compared the rate of rash attributed to each AED (AED rash) with the average rate of rash attributed to the other AEDs in all adults (aged > or =16 years; n = 1,649) when taking carbamazepine (CBZ), clobazam (CLB), felbamate (FBM), gabapentin (GBP), lamotrigine (LTG), levetiracetam (LEV), oxcarbazepine (OXC), phenobarbital (PB), phenytoin (PHT), primidone (PRM), tiagabine (TGB), topiramate (TPM), vigabatrin (VGB), valproate (VPA), or zonisamide (ZNS). We repeated this analysis for patients with and without the identified nondrug predictors of AED rash. The average rate of AED rash was 2.8%. The only nondrug predictor significant in multivariate analysis was occurrence of another AED rash (odds ratio 3.1, 95% CI 1.8 to 5.1; p < 0.0001); the rate of rash in this subgroup was 8.8%, vs 1.7% in those without another AED rash. Higher AED rash rates were seen with PHT (5.9% overall, p = 0.0008; 25.0% in those with another AED rash, p = 0.001), LTG (4.8%, p = 0.00095; 14.4%, p = 0.025), and CBZ (3.7%, not significant; 16.5%, p = 0.01). Lower rates were seen with LEV (0.6% overall; p = 0.00042), GBP (0.3%, p = 0.00035), and VPA (0.7%, p = 0.01). Rash rates were also low (<1% overall) with FBM, PRM, TPM, and VGB (not significant). These AED differences remained similar in patients with and without other AED rashes. There were four cases of Stevens-Johnson syndrome involving four AEDs. The rate of an antiepileptic drug (AED) rash is approximately five times greater in patients with another AED rash (8.8%) vs those without (1.7%). Rash rates were highest with phenytoin, lamotrigine, and carbamazepine and low (<1%) with several AEDs.",
+        "journal": "Neurology",
+        "year": "2007",
+        "evidence_id": "PMID:17502552"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:10094443",
+      "kind": "literature",
+      "summary": "5-Oxoprolinuria in patients with and without defects in the gamma-glutamyl cycle. (European journal of pediatrics, 1999)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "10094443",
+        "title": "5-Oxoprolinuria in patients with and without defects in the gamma-glutamyl cycle.",
+        "abstract": "In patients with defects in the synthesis, breakdown and metabolism of glutathione (GSH), like glutathione synthetase deficiency (GSD) and 5-oxoprolinase deficiency, urinary excretion of 5-oxoproline, an intermediate of the gamma-glutamyl cycle, is increased. We identified 20 patients with significantly elevated urinary excretion of 5-oxoproline (> or =150 mmol/mol creatinine) during 5 years of selective screening for organic acidurias. In 6 of them, 5-oxoprolinuria was a constant finding including three patients with GSD and one with 5-oxoprolinase deficiency. One patient with constant 5-oxoprolinuria had GM2 gangliosidosis and one was clinically unaffected. In 14 patients, 5-oxoprolinuria was a transient abnormality and most often associated with an inborn error of metabolism outside the gamma-glutamyl cycle. In 9 of them 5-oxoprolinuria was associated with a neonatal urea cycle defect, with tyrosinaemia type I or occurred during metabolic decompensation in propionic acidaemia or methylmalonic acidaemia. Additionally, transient 5-oxoprolinuria was associated with homocystinuria, Stevens-Johnson syndrome, paracetamol intoxication, vigabatrin medication or extreme prematurity. 5-Oxoprolinuria is a more common condition than hitherto thought and is primarily associated with defects in the gamma-glutamyl cycle. However, several other inborn errors of metabolism and pathophysiological conditions must be taken into account when discovering 5-oxoprolinuria.",
+        "journal": "European journal of pediatrics",
+        "year": "1999",
+        "evidence_id": "PMID:10094443"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severe bullous dermatitis was already on the vigabatrin label in force on 2012-09-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 3 reports, ROR 0.91 (95% CI 0.29-2.83) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 4 paper(s) checked by 2012-09-30 studied severe bullous dermatitis as a side effect of vigabatrin; they concerned treatment or other topics [E5][E6][E7][E8].",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    }
+  ],
+  "draft": "Severe bullous dermatitis was already on the vigabatrin label in force on 2012-09-30 [E1]. There were 3 reports, ROR 0.91 (95% CI 0.29-2.83), and reports were rising in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: no mention of severe bullous dermatitis",
+        "warning: sentence 2 not supported by its evidence: STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS does not match severe bullous dermatitis"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "vigabatrin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "known",
+  "revisions": 0
+}
