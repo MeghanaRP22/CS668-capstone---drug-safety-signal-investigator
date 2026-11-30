@@ -1,0 +1,427 @@
+{
+  "drug": "dextroamphetamine",
+  "event": "thrombocytopenia",
+  "event_terms": [
+    "THROMBOCYTOPENIA",
+    "PLATELET COUNT DECREASED",
+    "PLATELET PRODUCTION DECREASED",
+    "PLATELET DESTRUCTION INCREASED",
+    "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+    "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+    "AUTOIMMUNE THROMBOCYTOPENIA",
+    "THROMBOCYTOPENIC PURPURA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 4,
+    "b": 995,
+    "c": 38570,
+    "d": 2600740,
+    "prr": 0.2739903502153956,
+    "ror": 0.2710717184574675,
+    "ror_low": 0.10153099187263169,
+    "ror_high": 0.7237186911328843,
+    "chi2": 7.808294224879248,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (new reports in the last 2 years)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111014): THROMBOCYTOPENIA NOT on the label; PLATELET COUNT DECREASED NOT on the label; PLATELET PRODUCTION DECREASED NOT on the label; PLATELET DESTRUCTION INCREASED NOT on the label; THROMBOTIC THROMBOCYTOPENIC PURPURA NOT on the label; IDIOPATHIC THROMBOCYTOPENIC PURPURA NOT on the label; AUTOIMMUNE THROMBOCYTOPENIA NOT on the label; THROMBOCYTOPENIC PURPURA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "dextroamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111014",
+        "terms": [
+          {
+            "term": "THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET COUNT DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET PRODUCTION DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET DESTRUCTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "AUTOIMMUNE THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dextroamphetamine|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+      "kind": "faers",
+      "summary": "4 FAERS reports of dextroamphetamine + THROMBOCYTOPENIA/PLATELET COUNT DECREASED/PLATELET PRODUCTION DECREASED/PLATELET DESTRUCTION INCREASED/THROMBOTIC THROMBOCYTOPENIC PURPURA/IDIOPATHIC THROMBOCYTOPENIC PURPURA/AUTOIMMUNE THROMBOCYTOPENIA/THROMBOCYTOPENIC PURPURA by 20111231; PRR 0.27, ROR 0.27 (95% CI 0.10-0.72), chi-square 7.8",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 4,
+        "b": 995,
+        "c": 38570,
+        "d": 2600740,
+        "evidence_id": "FAERS:dextroamphetamine|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+        "stats": {
+          "a": 4,
+          "b": 995,
+          "c": 38570,
+          "d": 2600740,
+          "prr": 0.2739903502153956,
+          "ror": 0.2710717184574675,
+          "ror_low": 0.10153099187263169,
+          "ror_high": 0.7237186911328843,
+          "chi2": 7.808294224879248,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dextroamphetamine|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dextroamphetamine + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 1, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dextroamphetamine|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:dextroamphetamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for dextroamphetamine by 20111231: DRUG INEFFECTIVE (219), DEPRESSION (77), FATIGUE (76), INSOMNIA (64), NAUSEA (64)",
+      "added_by": "data",
+      "data": {
+        "drug": "dextroamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 219
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 77
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 76
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 64
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 64
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 56
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 54
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 52
+          },
+          {
+            "event": "PHARMACEUTICAL PRODUCT COMPLAINT",
+            "reports": 47
+          },
+          {
+            "event": "VOMITING",
+            "reports": 44
+          },
+          {
+            "event": "PAIN",
+            "reports": 42
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 40
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 40
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 38
+          },
+          {
+            "event": "FEELING ABNORMAL",
+            "reports": 37
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 36
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 34
+          },
+          {
+            "event": "AGITATION",
+            "reports": 33
+          },
+          {
+            "event": "DISTURBANCE IN ATTENTION",
+            "reports": 33
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 31
+          }
+        ],
+        "evidence_id": "FAERS-TOP:dextroamphetamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:dextroamphetamine|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dextroamphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Thrombocytopenia was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 4 reports, ROR 0.27 (95% CI 0.10-0.72) [E2]. Reports were rising in recent years, with a significant increase from 2010 to 2011 [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on dextroamphetamine and thrombocytopenia were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Thrombocytopenia was not on the label in force on 2011-12-31 [E1]. There were 4 reports, ROR 0.27 (95% CI 0.10-0.72) [E2]. Reports were rising in recent years, with a significant increase from 2010 to 2011 [E3]. No PubMed papers on dextroamphetamine and thrombocytopenia were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

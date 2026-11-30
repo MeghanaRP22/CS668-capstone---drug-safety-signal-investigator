@@ -1,0 +1,534 @@
+{
+  "drug": "lisinopril",
+  "event": "hallucinations",
+  "event_terms": [
+    "HALLUCINATION",
+    "HALLUCINATION, AUDITORY",
+    "HALLUCINATION, VISUAL",
+    "HALLUCINATION, OLFACTORY",
+    "HALLUCINATION, GUSTATORY",
+    "HALLUCINATION, TACTILE",
+    "SOMATIC HALLUCINATION",
+    "HALLUCINATIONS, MIXED"
+  ],
+  "as_of": "20121031",
+  "stats": {
+    "a": 529,
+    "b": 66682,
+    "c": 23942,
+    "d": 3133632,
+    "prr": 1.0380264640505072,
+    "ror": 1.038328134658508,
+    "ror_low": 0.9522929012482385,
+    "ror_high": 1.1321362511578534,
+    "chi2": 0.7265006661007614,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (141 -> 177 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:0e6364a4-6d66-4151-8197-d45e2a762895:v10",
+      "kind": "label",
+      "summary": "Label in force on 20121031 (published 20120111): HALLUCINATION NOT on the label; HALLUCINATION, AUDITORY NOT on the label; HALLUCINATION, VISUAL NOT on the label; HALLUCINATION, OLFACTORY NOT on the label; HALLUCINATION, GUSTATORY NOT on the label; HALLUCINATION, TACTILE NOT on the label; SOMATIC HALLUCINATION NOT on the label; HALLUCINATIONS, MIXED NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lisinopril",
+        "as_of_used": "20121031",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120111",
+        "terms": [
+          {
+            "term": "HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, AUDITORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, VISUAL",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, OLFACTORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, GUSTATORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, TACTILE",
+            "on_label": false
+          },
+          {
+            "term": "SOMATIC HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATIONS, MIXED",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:0e6364a4-6d66-4151-8197-d45e2a762895:v10"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisinopril|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031",
+      "kind": "faers",
+      "summary": "529 FAERS reports of lisinopril + HALLUCINATION/HALLUCINATION, AUDITORY/HALLUCINATION, VISUAL/HALLUCINATION, OLFACTORY/HALLUCINATION, GUSTATORY/HALLUCINATION, TACTILE/SOMATIC HALLUCINATION/HALLUCINATIONS, MIXED by 20121031; PRR 1.04, ROR 1.04 (95% CI 0.95-1.13), chi-square 0.7",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20121031",
+        "clamped": false,
+        "a": 529,
+        "b": 66682,
+        "c": 23942,
+        "d": 3133632,
+        "evidence_id": "FAERS:lisinopril|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031",
+        "stats": {
+          "a": 529,
+          "b": 66682,
+          "c": 23942,
+          "d": 3133632,
+          "prr": 1.0380264640505072,
+          "ror": 1.038328134658508,
+          "ror_low": 0.9522929012482385,
+          "ror_high": 1.1321362511578534,
+          "chi2": 0.7265006661007614,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisinopril|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisinopril + event up to 20121031 (last years: 2009: 67, 2010: 74, 2011: 93, 2012: 84)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20121031",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 28
+          },
+          {
+            "year": 2005,
+            "reports": 35
+          },
+          {
+            "year": 2006,
+            "reports": 42
+          },
+          {
+            "year": 2007,
+            "reports": 45
+          },
+          {
+            "year": 2008,
+            "reports": 68
+          },
+          {
+            "year": 2009,
+            "reports": 67
+          },
+          {
+            "year": 2010,
+            "reports": 74
+          },
+          {
+            "year": 2011,
+            "reports": 93
+          },
+          {
+            "year": 2012,
+            "reports": 84
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisinopril|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lisinopril|20121031",
+      "kind": "faers",
+      "summary": "Most reported events for lisinopril by 20121031: NAUSEA (4686), DYSPNOEA (4022), DIZZINESS (3926), FATIGUE (3437), DRUG INEFFECTIVE (3385)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "as_of_used": "20121031",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 4686
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 4022
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 3926
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 3437
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 3385
+          },
+          {
+            "event": "PAIN",
+            "reports": 3259
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 3097
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2939
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 2793
+          },
+          {
+            "event": "VOMITING",
+            "reports": 2742
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 2536
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 2410
+          },
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 2305
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 2301
+          },
+          {
+            "event": "COUGH",
+            "reports": 2251
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 2189
+          },
+          {
+            "event": "FALL",
+            "reports": 2158
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 2154
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 2147
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 2147
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lisinopril|20121031"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lisinopril|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lisinopril + event by 20121031",
+      "added_by": "literature",
+      "data": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20121031",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121031",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:18840374",
+      "kind": "literature",
+      "summary": "A probable case of gabapentin-related reversible hearing loss in a patient with acute renal failure. (Clinical therapeutics, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18840374",
+        "title": "A probable case of gabapentin-related reversible hearing loss in a patient with acute renal failure.",
+        "abstract": "As described in the literature, gabapentin toxicity in patients with impaired renal function can manifest as coma, myoclonus, tremulousness, or altered mental status. Gabapentin is an antiepileptic agent indicated for use as an adjunct therapy in partial seizures and postherpetic neuralgia but is also prescribed for the treatment of diabetic peripheral neuropathy. A 46-year-old white woman (height, 167 cm; weight, 177 kg; body mass index, 62.8 kg/m2) with a 6-year history of diabetes mellitus and previously normal renal function, presented to the emergency department of Wake Forest University Baptist Medical Center with anuria (a serum creatinine level of 7.4 mg/dL), hearing loss, myoclonus, and confusion with hallucinations lasting for 3 days. Her blood pressure was 110/74 mm Hg. The patient's preadmit medication list included: lisinopril (40 mg QD), hydrochlorothiazide (25 mg QD), and furosemide (80 mg QD) for hypertension; atorvastatin (10 mg QD) for hyperlipidemia; omeprazole (20 mg QD) for gastroesophageal reflux disease; salmeterol/fluticasone inhaler (100/50 microg; 1 puff BID) and albuterol metered-dose inhaler (90 microg as needed) for asthma; metformin (500 mg BID) and insulin lispro per sliding scale for type 2 diabetes mellitus; oxycodone controlled release (60 mg TID) for chronic osteoarthritis and low back pain; alprazolam (0.5 mg every 8 hours as needed) for generalized anxiety disorder; venlafaxine (150 mg BID) for depression; and gabapentin (300 mg TID) for diabetic peripheral neuropathy. The patient's symptoms (hearing loss, myoclonus, and confusion) improved after 1 session of hemodialysis (approximately 10 hours following admission) and had resolved at the time of discharge (4 days later). On admission, the gabapentin concentration was 17.6 microg/mL, and following hemodialysis, the gabapentin concentration was undetectable (by discharge/day 4). The timing of the patient's last dose of gabapentin is unknown. Normal doses for the treatment of diabetic peripheral neuropathy range from 900 to 3600 mg/d divided 3 times daily. We report a patient with acute renal failure who developed hearing loss, myoclonus, and confusion with hallucinations in the presence of elevated gabapentin concentrations. Due to rapid improvement after hemodialysis and discontinuation of gabapentin, we believe that these symptoms were probably due to gabapentin toxicity.",
+        "journal": "Clinical therapeutics",
+        "year": "2008",
+        "evidence_id": "PMID:18840374"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PUBMED-NONE:ACE inhibitor|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20121031",
+      "kind": "literature",
+      "summary": "No PubMed papers found for ACE inhibitor + event by 20121031",
+      "added_by": "literature",
+      "data": {
+        "drug": "ACE inhibitor",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20121031",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121031",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:11985373",
+      "kind": "literature",
+      "summary": "Highlights of the 22nd French pharmacovigilance meeting. (Prescrire international, 2002)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "11985373",
+        "title": "Highlights of the 22nd French pharmacovigilance meeting.",
+        "abstract": "(1) The 22nd French pharmacovigilance meeting, held in July 2001, presented data on adverse effects notified by health professionals to regional pharmacovigilance centres in France. (2) Non specific \"immunostimulants\" are not harmless placebos, as might be concluded from the relative lack of data. There have been 315 notifications of severe adverse effects, some with positive rechallenge, reporting cutaneous, gastrointestinal, respiratory, haematological and other disorders. Attributability was considered \"likely\" in 68% of cases. Three deaths occurred. (3) Other well known adverse effects continue to occur: convulsions with camphor, visual hallucinations with oxybutynin, headache with antimigraine drugs, liver damage with dextropropoxyphene, neuropsychological disorders after buflomedil overdose (especially in patients with renal failure), hyperkalaemia during spironolactone combination with an angiotensin-converting-enzyme inhibitor (ACE inhibitor), and severe infections after intravesical BCG. (4) Rare adverse effects of old drugs were identified, such as oedema with valproic acid, interstitial pneumonia with flecainide, and a bleeding risk due to tramadol interaction with oral anticoagulants. (5) The adverse effects of new drugs are better documented: celecoxib is now implicated in visual disorders. (6) Overall, the meeting confirmed that only a small proportion of adverse drug reactions are notified, that a large number of hospitalised patients suffer from drug induced complications, and that summaries of product characteristics (SPC) are often too brief or reassuring regarding pharmacovigilance data. The poor risk-benefit ratios of some drugs call for their immediate market withdrawal.",
+        "journal": "Prescrire international",
+        "year": "2002",
+        "evidence_id": "PMID:11985373"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HALLUCINATION was not on the lisinopril label in force on 20121031 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 529 reports, ROR 1.04 (95% CI 0.95-1.13) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2012-10-31 studied hallucinations as a side effect of lisinopril; they concerned treatment or other topics [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Halininations were not on the lisinopril label in force on 2012-10-31 [E1]. There were 529 reports, ROR 1.04 (95% CI 0.95-1.13), and reports were stable in recent years [E2][E3]. None of the 1 paper(s) checked by 2012-10-31 studied hallucinations as a side effect of lisinopril; they concerned treatment or other topics [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 3 not supported by its evidence: The sentence states that no paper(s) studied hallucinations as a side effect of lisinopril, but the evidence only mentions gabapentin-related reversible hearing loss and does not address lisinopril or hallucinations."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lisinopril",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ACE inhibitor",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ACE inhibitor",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

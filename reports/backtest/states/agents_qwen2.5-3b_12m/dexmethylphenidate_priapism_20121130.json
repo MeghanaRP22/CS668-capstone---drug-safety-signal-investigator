@@ -1,0 +1,373 @@
+{
+  "drug": "dexmethylphenidate",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 2,
+    "b": 666,
+    "c": 2693,
+    "d": 3284900,
+    "prr": 3.655066028359175,
+    "ror": 3.6630391996155085,
+    "ror_low": 0.9137212636020701,
+    "ror_high": 14.684846147745304,
+    "chi2": 3.857616854515363,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v16",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120619): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120619",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v16"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dexmethylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "2 FAERS reports of dexmethylphenidate + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20121130; PRR 3.66, ROR 3.66 (95% CI 0.91-14.68), chi-square 3.9",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 2,
+        "b": 666,
+        "c": 2693,
+        "d": 3284900,
+        "evidence_id": "FAERS:dexmethylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+        "stats": {
+          "a": 2,
+          "b": 666,
+          "c": 2693,
+          "d": 3284900,
+          "prr": 3.655066028359175,
+          "ror": 3.6630391996155085,
+          "ror_low": 0.9137212636020701,
+          "ror_high": 14.684846147745304,
+          "chi2": 3.857616854515363,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dexmethylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dexmethylphenidate + event up to 20121130 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dexmethylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:dexmethylphenidate|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for dexmethylphenidate by 20121130: DRUG INEFFECTIVE (46), CONVULSION (42), AGGRESSION (36), PRODUCT QUALITY ISSUE (36), ABNORMAL BEHAVIOUR (35)",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 46
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 42
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 36
+          },
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 36
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 35
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 31
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 30
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 29
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 28
+          },
+          {
+            "event": "VOMITING",
+            "reports": 27
+          },
+          {
+            "event": "AGITATION",
+            "reports": 24
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 24
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 23
+          },
+          {
+            "event": "HALLUCINATION",
+            "reports": 23
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 22
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 22
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 22
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 21
+          },
+          {
+            "event": "ANGER",
+            "reports": 20
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 20
+          }
+        ],
+        "evidence_id": "FAERS-TOP:dexmethylphenidate|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:dexmethylphenidate|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dexmethylphenidate + event by 20121130",
+      "added_by": "literature",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the dexmethylphenidate label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 2 reports, ROR 3.66 (95% CI 0.91-14.68) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on dexmethylphenidate and priapism were found by 2012-11-30 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Priapism was not on the label in force on 2012-11-30 [E1]. There were 2 reports, ROR 3.66 (95% CI 0.91-14.68), and reports were too few to judge in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: The evidence only mentions 2 reports of priapism with dexmethylphenidate, but does not provide information about recent years or whether the reports were too few to judge."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

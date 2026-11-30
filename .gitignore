@@ -231,3 +231,6 @@ setup_dsi1.py
 finetune/raw_calls.jsonl
 finetune/done.txt
 finetune/run_log.txt
+finetune/*.gguf
+finetune/dsi-qwen-lora/
+reports/backtest/*_run_log.txt

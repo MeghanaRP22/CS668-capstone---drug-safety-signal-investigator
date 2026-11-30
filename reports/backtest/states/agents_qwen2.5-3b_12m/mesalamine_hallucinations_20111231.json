@@ -1,0 +1,460 @@
+{
+  "drug": "mesalamine",
+  "event": "hallucinations",
+  "event_terms": [
+    "HALLUCINATION",
+    "HALLUCINATION, AUDITORY",
+    "HALLUCINATION, VISUAL",
+    "HALLUCINATION, OLFACTORY",
+    "HALLUCINATION, GUSTATORY",
+    "HALLUCINATION, TACTILE",
+    "SOMATIC HALLUCINATION",
+    "HALLUCINATIONS, MIXED"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 8,
+    "b": 2282,
+    "c": 21140,
+    "d": 2616879,
+    "prr": 0.4359407237257956,
+    "ror": 0.43396330295007535,
+    "ror_low": 0.2167294487148056,
+    "ror_high": 0.8689365908698209,
+    "chi2": 5.883561260985711,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (6 -> 8 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111223): HALLUCINATION NOT on the label; HALLUCINATION, AUDITORY NOT on the label; HALLUCINATION, VISUAL NOT on the label; HALLUCINATION, OLFACTORY NOT on the label; HALLUCINATION, GUSTATORY NOT on the label; HALLUCINATION, TACTILE NOT on the label; SOMATIC HALLUCINATION NOT on the label; HALLUCINATIONS, MIXED NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111223",
+        "terms": [
+          {
+            "term": "HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, AUDITORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, VISUAL",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, OLFACTORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, GUSTATORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, TACTILE",
+            "on_label": false
+          },
+          {
+            "term": "SOMATIC HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATIONS, MIXED",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:mesalamine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "faers",
+      "summary": "8 FAERS reports of mesalamine + HALLUCINATION/HALLUCINATION, AUDITORY/HALLUCINATION, VISUAL/HALLUCINATION, OLFACTORY/HALLUCINATION, GUSTATORY/HALLUCINATION, TACTILE/SOMATIC HALLUCINATION/HALLUCINATIONS, MIXED by 20111231; PRR 0.44, ROR 0.43 (95% CI 0.22-0.87), chi-square 5.9",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 8,
+        "b": 2282,
+        "c": 21140,
+        "d": 2616879,
+        "evidence_id": "FAERS:mesalamine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+        "stats": {
+          "a": 8,
+          "b": 2282,
+          "c": 21140,
+          "d": 2616879,
+          "prr": 0.4359407237257956,
+          "ror": 0.43396330295007535,
+          "ror_low": 0.2167294487148056,
+          "ror_high": 0.8689365908698209,
+          "chi2": 5.883561260985711,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:mesalamine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of mesalamine + event up to 20111231 (last years: 2008: 2, 2009: 4, 2010: 4, 2011: 4)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 3
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 4
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TREND:mesalamine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:mesalamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for mesalamine by 20111231: CROHN'S DISEASE (477), PYREXIA (368), DIARRHOEA (318), NAUSEA (302), ABDOMINAL PAIN (260)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CROHN'S DISEASE",
+            "reports": 477
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 368
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 318
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 302
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 260
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 255
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 251
+          },
+          {
+            "event": "VOMITING",
+            "reports": 245
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 232
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 228
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 210
+          },
+          {
+            "event": "INJECTION SITE PAIN",
+            "reports": 190
+          },
+          {
+            "event": "RASH",
+            "reports": 181
+          },
+          {
+            "event": "COLITIS ULCERATIVE",
+            "reports": 180
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 173
+          },
+          {
+            "event": "INFUSION RELATED REACTION",
+            "reports": 173
+          },
+          {
+            "event": "PAIN",
+            "reports": 165
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 159
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 142
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 137
+          }
+        ],
+        "evidence_id": "FAERS-TOP:mesalamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:mesalamine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for mesalamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:mesalamine|hallucinations|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for mesalamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HALLUCINATION was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 8 reports, ROR 0.43 (95% CI 0.22-0.87) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on mesalamine and hallucinations were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show an association between mesalamine and hallucinations, with 8 reports in 2011, ROR 0.43 (95% CI 0.22-0.87) [E2][E3]. There is no mention of hallucinations on the label in force on 20111231 [E1].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: contradicts"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "mesalamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

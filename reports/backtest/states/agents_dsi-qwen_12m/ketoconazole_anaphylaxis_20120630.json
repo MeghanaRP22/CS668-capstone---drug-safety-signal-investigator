@@ -1,0 +1,395 @@
+{
+  "drug": "ketoconazole",
+  "event": "anaphylaxis",
+  "event_terms": [
+    "ANAPHYLACTIC REACTION",
+    "ANAPHYLACTIC SHOCK",
+    "ANAPHYLACTIC TRANSFUSION REACTION",
+    "KOUNIS SYNDROME"
+  ],
+  "as_of": "20120630",
+  "stats": {
+    "a": 17,
+    "b": 1595,
+    "c": 14943,
+    "d": 2966775,
+    "prr": 2.104324223613005,
+    "ror": 2.1160944504477515,
+    "ror_low": 1.3118068574867285,
+    "ror_high": 3.413502298497532,
+    "chi2": 9.890515517255173,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (2 -> 5 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3",
+      "kind": "label",
+      "summary": "Label in force on 20120630 (published 20110121): ANAPHYLACTIC REACTION NOT on the label; ANAPHYLACTIC SHOCK NOT on the label; ANAPHYLACTIC TRANSFUSION REACTION NOT on the label; KOUNIS SYNDROME NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110121",
+        "terms": [
+          {
+            "term": "ANAPHYLACTIC REACTION",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC SHOCK",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC TRANSFUSION REACTION",
+            "on_label": false
+          },
+          {
+            "term": "KOUNIS SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ketoconazole|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20120630",
+      "kind": "faers",
+      "summary": "17 FAERS reports of ketoconazole + ANAPHYLACTIC REACTION/ANAPHYLACTIC SHOCK/ANAPHYLACTIC TRANSFUSION REACTION/KOUNIS SYNDROME by 20120630; PRR 2.10, ROR 2.12 (95% CI 1.31-3.41), chi-square 9.9",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 17,
+        "b": 1595,
+        "c": 14943,
+        "d": 2966775,
+        "evidence_id": "FAERS:ketoconazole|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20120630",
+        "stats": {
+          "a": 17,
+          "b": 1595,
+          "c": 14943,
+          "d": 2966775,
+          "prr": 2.104324223613005,
+          "ror": 2.1160944504477515,
+          "ror_low": 1.3118068574867285,
+          "ror_high": 3.413502298497532,
+          "chi2": 9.890515517255173,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ketoconazole|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ketoconazole + event up to 20120630 (last years: 2009: 2, 2010: 0, 2011: 3, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 3
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 3
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ketoconazole|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ketoconazole|20120630",
+      "kind": "faers",
+      "summary": "Most reported events for ketoconazole by 20120630: NAUSEA (131), FATIGUE (109), ASTHENIA (108), PAIN (107), DYSPNOEA (97)",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 131
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 109
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 108
+          },
+          {
+            "event": "PAIN",
+            "reports": 107
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 97
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 95
+          },
+          {
+            "event": "VOMITING",
+            "reports": 90
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 89
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 84
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 84
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 80
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 71
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 68
+          },
+          {
+            "event": "FALL",
+            "reports": 66
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 65
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 63
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 63
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 62
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 61
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 60
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ketoconazole|20120630"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:9138407",
+      "kind": "literature",
+      "summary": "[Anaphylactic reaction to ketoconazole]. (Therapie, 1996)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9138407",
+        "title": "[Anaphylactic reaction to ketoconazole].",
+        "abstract": "",
+        "journal": "Therapie",
+        "year": "1996",
+        "evidence_id": "PMID:9138407"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:15701770",
+      "kind": "literature",
+      "summary": "Refractory anaphylactic shock associated with ketoconazole treatment. (The Annals of pharmacotherapy, 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15701770",
+        "title": "Refractory anaphylactic shock associated with ketoconazole treatment.",
+        "abstract": "To report a rare but severe reaction of refractory anaphylactic shock with ketoconazole treatment-associated hypotensive episodes in an elderly patient. A 72-year-old woman received antifungal therapy for her almost completely occluded cornea infected with Candida albicans. She was initially prescribed oral ketoconazole 200 mg twice daily. She developed hypotension over the first 2 days of therapy (BP 136/82 mm Hg at baseline; 90/50 mm Hg on day 2). Severe hypotension (BP 90/49 mm Hg) unresponsive to fluid therapy or high-dose dopamine developed on day 4 of therapy. An invasive Swan-Ganz catheterization study showed a very low level of peripheral vascular resistance with high cardiac output index without clinical signs of infection. When laboratory tests showed a high level of plasma tryptase, anaphylactic redistribution shock was diagnosed. Her vital signs became more stable after treatment with hydrocortisone and epinephrine infusion. She was discharged in good condition after 24 hours of observation. As of December 2004, refractory anaphylactic shock resulting from ketoconazole use had not been reported. The events of hypotension were strongly associated with the intake of ketoconazole. The hemodynamic results obtained with Swan-Ganz catheterization were compatible with anaphylactic shock. The Naranjo probability scale showed a probable association of the adverse event with ketoconazole. Ketoconazole may cause severe anaphylactic shock even when taken orally. Invasive catheterization and elevated tryptase levels can provide important information in the management of anaphylactic shock.",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "2005",
+        "evidence_id": "PMID:15701770"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Anaphylaxis was not on the label in force on 2012-06-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 17 reports, ROR 2.12 (95% CI 1.31-3.41) [E2]. Reports were rising in recent years, with a significant increase from 2 to 5 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-06-30, one study reported this association [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Ketoconazole was not on the label in force on 2012-06-30 [E1]. There were 17 reports, ROR 2.12 (95% CI 1.31-3.41), and reports were rising with a significant increase from 2 to 5 cases over the last two years [E2][E3]. By 2012-06-30, one study reported this association [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: anaphylaxis not explicitly stated",
+        "warning: sentence 3 not supported by its evidence: The sentence states 'anaphylaxis' but the evidence only mentions 'anaphylactic shock', which is not the same."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ketoconazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

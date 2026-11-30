@@ -1,0 +1,513 @@
+{
+  "drug": "ketoconazole",
+  "event": "hematopoietic disorders",
+  "event_terms": [
+    "AGRANULOCYTOSIS",
+    "APLASTIC ANAEMIA",
+    "BONE MARROW FAILURE",
+    "FEBRILE BONE MARROW APLASIA",
+    "FEBRILE NEUTROPENIA",
+    "NEUTROPENIC COLITIS",
+    "NEUTROPENIC INFECTION",
+    "NEUTROPENIC SEPSIS",
+    "PANCYTOPENIA",
+    "PANMYELOPATHY",
+    "PURE WHITE CELL APLASIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 40,
+    "b": 1378,
+    "c": 27484,
+    "d": 2611407,
+    "prr": 2.70847775210257,
+    "ror": 2.758070720233268,
+    "ror_low": 2.0136277469780026,
+    "ror_high": 3.7777360334969403,
+    "chi2": 43.49835636531854,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (9 -> 15 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110121): AGRANULOCYTOSIS NOT on the label; APLASTIC ANAEMIA NOT on the label; BONE MARROW FAILURE NOT on the label; FEBRILE BONE MARROW APLASIA NOT on the label; FEBRILE NEUTROPENIA NOT on the label; NEUTROPENIC COLITIS NOT on the label; NEUTROPENIC INFECTION NOT on the label; NEUTROPENIC SEPSIS NOT on the label; PANCYTOPENIA NOT on the label; PANMYELOPATHY NOT on the label; PURE WHITE CELL APLASIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110121",
+        "terms": [
+          {
+            "term": "AGRANULOCYTOSIS",
+            "on_label": false
+          },
+          {
+            "term": "APLASTIC ANAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "BONE MARROW FAILURE",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE BONE MARROW APLASIA",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE NEUTROPENIA",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC COLITIS",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC INFECTION",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC SEPSIS",
+            "on_label": false
+          },
+          {
+            "term": "PANCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PANMYELOPATHY",
+            "on_label": false
+          },
+          {
+            "term": "PURE WHITE CELL APLASIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ketoconazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+      "kind": "faers",
+      "summary": "40 FAERS reports of ketoconazole + AGRANULOCYTOSIS/APLASTIC ANAEMIA/BONE MARROW FAILURE/FEBRILE BONE MARROW APLASIA/FEBRILE NEUTROPENIA/NEUTROPENIC COLITIS/NEUTROPENIC INFECTION/NEUTROPENIC SEPSIS/PANCYTOPENIA/PANMYELOPATHY/PURE WHITE CELL APLASIA by 20111231; PRR 2.71, ROR 2.76 (95% CI 2.01-3.78), chi-square 43.5",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 40,
+        "b": 1378,
+        "c": 27484,
+        "d": 2611407,
+        "evidence_id": "FAERS:ketoconazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+        "stats": {
+          "a": 40,
+          "b": 1378,
+          "c": 27484,
+          "d": 2611407,
+          "prr": 2.70847775210257,
+          "ror": 2.758070720233268,
+          "ror_low": 2.0136277469780026,
+          "ror_high": 3.7777360334969403,
+          "chi2": 43.49835636531854,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ketoconazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ketoconazole + event up to 20111231 (last years: 2008: 3, 2009: 6, 2010: 4, 2011: 11)",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 8
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 6
+          },
+          {
+            "year": 2008,
+            "reports": 3
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 11
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ketoconazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ketoconazole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for ketoconazole by 20111231: NAUSEA (113), ASTHENIA (93), PAIN (90), FATIGUE (88), DRUG INTERACTION (86)",
+      "added_by": "data",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 113
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 93
+          },
+          {
+            "event": "PAIN",
+            "reports": 90
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 88
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 86
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 86
+          },
+          {
+            "event": "VOMITING",
+            "reports": 81
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 74
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 71
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 70
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 69
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 64
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 59
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 58
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 56
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 55
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 54
+          },
+          {
+            "event": "FALL",
+            "reports": 54
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 53
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 53
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ketoconazole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:7891353",
+      "kind": "literature",
+      "summary": "Metabolism and bioactivation of clozapine by human liver in vitro. (The Journal of pharmacology and experimental therapeutics, 1995)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "7891353",
+        "title": "Metabolism and bioactivation of clozapine by human liver in vitro.",
+        "abstract": "The metabolism of clozapine by human liver has been investigated in vitro. Irreversible protein-binding and conjunction with model nucleophiles have been used as markers for bioactivation of clozapine, while stable metabolite formation has been assessed using radiometric HPLC. In all nine liver microsomal preparations investigated, clozapine was extensively metabolized to the stable products desmethylclozapine (range 19%-27.2%), N-oxide (1.5-20.5%) and three polar metabolites (0-20.8%), and was bioactivated to a protein-reactive metabolite (0.6-2.1%). The CYP2D6 genotype did not influence the capacity of the livers to form these metabolites. All metabolic pathways were inhibited by ketoconazole, indicating the involvement of the cytochrome P450 enzymes. Isozyme-selective inhibitor studies demonstrated that whereas demethylation was performed by CYP1A2, N-oxidation and chemically reactive metabolite formation were dependent upon multiple forms of P450. The N-oxide was readily reduced back to clozapine in the presence of NADPH, this conversion being inhibited by ascorbic acid. Glutathione (1 mM) decreased covalent binding by 70%. The amount of putative adduct formed in the presence of glutathione (13.4 +/- 0.9%) was much greater than the covalent binding (mean 1.1 +/- 0.2%). The bioactivation of clozapine was, like the N-oxidation of clozapine, a reversible process. In summary, our results indicate clozapine undergoes extensive metabolism by human liver to both stable and chemically reactive metabolites, the formation of which is catalyzed by the cytochrome P450 enzymes. The role of the reactive metabolite, which may be a free radical, in the pathogenesis of clozapine agranulocytosis and hepatotoxicity requires further study.",
+        "journal": "The Journal of pharmacology and experimental therapeutics",
+        "year": "1995",
+        "evidence_id": "PMID:7891353"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:15116057",
+      "kind": "literature",
+      "summary": "Effect of cytochrome P450 3A4 inhibition on the pharmacokinetics of docetaxel. (Clinical pharmacology and therapeutics, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15116057",
+        "title": "Effect of cytochrome P450 3A4 inhibition on the pharmacokinetics of docetaxel.",
+        "abstract": "In vitro studies indicate that the anticancer drug docetaxel is primarily eliminated by cytochrome P450 (CYP) 3A4-mediated metabolism. Coadministration of drugs that modulate the activity of CYP3A4 is, therefore, likely to have undesirable clinical consequences. We investigated the effects of the potent CYP3A4 inhibitor ketoconazole on the pharmacokinetics of docetaxel in patients with cancer. Seven patients were treated in a randomized crossover design with docetaxel (100 mg/m(2)), followed 3 weeks later by docetaxel (10 mg/m(2)) given in combination with orally administered ketoconazole (200 mg once daily for 3 days), or the reverse sequence. Plasma concentration-time data were analyzed by noncompartmental analysis. Ketoconazole coadministration resulted in a 49% decrease in clearance of docetaxel (P =.018). The mean (+/-SD) clearance values were 35.0 +/- 11.8 L/h (95% confidence interval, 24.1-45.9 L/h) for docetaxel alone and 18.2 L/h (95% confidence interval, 9.22-27.1 L/h) in the presence of ketoconazole, respectively. The docetaxel clearance ratio in the presence and absence of ketoconazole was weakly related to the area under the curve of ketoconazole (R(2) = 0.529, P =.064). Inhibition of CYP3A4 by ketoconazole in vivo results in docetaxel clearance values that have previously been shown to be associated with a several-fold increase in the odds for febrile neutropenia at standard doses. Caution should be taken and substantial dose reductions are required if docetaxel has to be administered together with potent inhibitors of CYP3A4.",
+        "journal": "Clinical pharmacology and therapeutics",
+        "year": "2004",
+        "evidence_id": "PMID:15116057"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:18761400",
+      "kind": "literature",
+      "summary": "Clozapine-induced hepatotoxicity in rat hepatocytes by gel entrapment and monolayer culture. (Toxicology in vitro : an international journal published in association with BIBRA, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18761400",
+        "title": "Clozapine-induced hepatotoxicity in rat hepatocytes by gel entrapment and monolayer culture.",
+        "abstract": "Clozapine is limitedly used due to its adverse effect including agranulocytosis and hepatotoxicity. However, the mechanism of clozapine toxicity is still not clear. The previous in vitro studies on microsomes proposed a possible mediation of cytochrome P450 (CYP) in producing reactive metabolites. In this paper, clozapine toxicity was, respectively, examined in two cultures of rat hepatocytes. Gel entrapment culture of hepatocytes with higher expression on CYP activities showed higher sensitivity to clozapine treatment than hepatocyte monolayer, indicating the possible involvement of CYP in hepatotoxicity of clozapine. Moreover, in each culture, CYP inhibitors were used to confirm the possible mediation of CYP enzymes. Pretreatment of hepatocytes with CYP 3A inhibitor (ketoconazole), CYP 2E1 inhibitor (diethyldithiocarbamate, DDC) and non-specific inhibitor (cimetidine) significantly reduced the toxicity of clozapine. But the pretreatment with CYP 1A2 inhibitor (fluvoxamine) had no such protective effect indicative of non-function of CYP 1A2 in clozapine toxicity. In addition, glycyrrhizic acid (GA), a scavenger of reactive oxygen species (ROS), also inhibited the adverse response to clozapine, suggesting the positive involvement of oxidant pressure. Thus, it could be concluded that clozapine-induced toxicity was mediated by CYP, particularly CYP 3A and CYP 2E1, and oxidant pressure.",
+        "journal": "Toxicology in vitro : an international journal published in association with BIBRA",
+        "year": "2008",
+        "evidence_id": "PMID:18761400"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:9384460",
+      "kind": "literature",
+      "summary": "The involvement of CYP1A2 and CYP3A4 in the metabolism of clozapine. (British journal of clinical pharmacology, 1997)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9384460",
+        "title": "The involvement of CYP1A2 and CYP3A4 in the metabolism of clozapine.",
+        "abstract": "Clozapine (CLZ), an atypical neuroleptic with a high risk of causing agranulocytosis, is metabolized in the liver to desmethylclozapine (DCLZ) and clozapine N-oxide (CLZ-NO). This study investigated the involvement of different CYP isoforms in the formation of these two metabolites. Human liver microsomal incubations, chemical inhibitors, specific antibodies, and different cytochrome P450 expression systems were used. Km and Vmax values determined in human liver microsomes were lower for the demethylation (61 +/- 21 microM, 159 +/- 42 pmol min(-1) mg protein(-1) mean +/- s.d.; n = 4), than for the N-oxidation of CLZ (308 +/- 1.5 microM, 456 +/- 167 pmol min(-1) mg protein(-1); n = 3). Formation of DCLZ was inhibited by fluvoxamine (53 +/- 28% at 10 microM), triacetyloleandomycin (33 +/- 15% at 10 microM), and ketoconazole (51 +/- 28% at 2 microM) and by antibodies against CYP1A2 and CYP3A4. CLZ-NO formation was inhibited by triacetyloleandomycin (34 +/- 16% at 10 microM) and ketoconazole (51 +/- 13% at 2 microM), and by antibodies against CYP3A4. There was a significant correlation between CYP3A content and DCLZ formation in microsomes from 15 human livers (r=0.67; P=0.04). A high but not significant correlation coefficient was found for CYP3A content and CLZ-NO formation (r=0.59; P=0.09). Using expression systems it was shown that CYP1A2 and CYP3A4 formed DCLZ and CLZ-NO. Km and Vmax values were lower in the CYP1A2 expression system compared to CYP3A4 for both metabolic reactions. It is concluded that CYP1A2 and CYP3A4 are involved in the demethylation of CLZ and CYP3A4 in the N-oxidation of CLZ. Close monitoring of CLZ plasma levels is recommended in patients treated at the same time with other drugs affecting these two enzymes.",
+        "journal": "British journal of clinical pharmacology",
+        "year": "1997",
+        "evidence_id": "PMID:9384460"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:9488745",
+      "kind": "literature",
+      "summary": "[Agranulocytosis after application of silver sulfadiazine in a 2-month old infant]. (Archives de pediatrie : organe officiel de la Societe francaise de pediatrie, 1997)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9488745",
+        "title": "[Agranulocytosis after application of silver sulfadiazine in a 2-month old infant].",
+        "abstract": "A granulocytosis associated with the use of silver sulfadiazine has been described in burn patients. This agranulocytosis may be due to either an allergic reaction or a bone marrow toxicity by silver sulfadiazine. A 1-month old baby was hospitalized in pediatric intensive care unit after a stage one repair of a tracheoesophegeal fistula. Gastroesophageal reflux and tracheomalacia appeared in the post operative period. When she was 2-months old, she developed a perineal erythema. A topical therapy was begun, with daily applications of silver sulfadiazine and ketoconazole. Five days later, agranulocytosis (granulocytes = 0.21 x 10(9).L-1) occurred. Silver sulfadiazine therapy was immediately stopped. Granulocyte count returned to normal over a few days. No other etiology than silver sulfadiazine could be found to explain agranulocytosis. The small surface of administration, the chronology of the events and the rapid correction of the disorders after silver sulfadiazine interruption argued for an immuno-allergic reaction to this drug. Medical problems were easily controlled and the patient recovered well. This event occurred when sulfadiazine was applied in a small cutaneous area in a young baby. This may be an argument for an allergic reaction; alternatively, it could be explained by an increased cutaneous absorption of a cytotoxic drug in younger people.",
+        "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+        "year": "1997",
+        "evidence_id": "PMID:9488745"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hematopoietic disorders were not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 40 reports, ROR 2.76 (95% CI 2.01-3.78) [E2]. Reports were rising in recent years, with a significant increase from 9 to 15 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 1 paper(s) reported hematopoietic disorders as a possible side effect of ketoconazole: \"[Agranulocytosis after application of silver sulfadiazine in a 2-month old infant].\" (1997) [E9].",
+      "evidence_ids": [
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Hematopoietic disorders were not on the label in force on 2011-12-31 [E1]. There were 40 reports, ROR 2.76 (95% CI 2.01-3.78), and reports were rising with a significant increase from 9 to 15 cases over the last two years [E2][E3]. By 2011-12-31, 1 paper(s) reported hematopoietic disorders as a possible side effect of ketoconazole: \"[Agranulocytosis after application of silver sulfadiazine in a 2-month old infant].\" (1997) [E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hematopoietic disorders are not explicitly mentioned or contradicted by the evidence provided.",
+        "warning: sentence 3 not supported by its evidence: The paper(s) reported hematopoietic disorders as a possible side effect of silver sulfadiazine, not ketoconazole"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ketoconazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,410 @@
+{
+  "drug": "mesalamine",
+  "event": "qt prolongation",
+  "event_terms": [
+    "LONG QT SYNDROME",
+    "ELECTROCARDIOGRAM QT PROLONGED",
+    "TORSADE DE POINTES",
+    "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 8,
+    "b": 2282,
+    "c": 6636,
+    "d": 2631383,
+    "prr": 1.3887563139788004,
+    "ror": 1.3901191757280686,
+    "ror_low": 0.6940532036187628,
+    "ror_high": 2.784269725507026,
+    "chi2": 0.8717457310298986,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "falling (8 -> 0 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111223): LONG QT SYNDROME NOT on the label; ELECTROCARDIOGRAM QT PROLONGED NOT on the label; TORSADE DE POINTES NOT on the label; ELECTROCARDIOGRAM QT INTERVAL ABNORMAL NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111223",
+        "terms": [
+          {
+            "term": "LONG QT SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT PROLONGED",
+            "on_label": false
+          },
+          {
+            "term": "TORSADE DE POINTES",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:mesalamine|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "8 FAERS reports of mesalamine + LONG QT SYNDROME/ELECTROCARDIOGRAM QT PROLONGED/TORSADE DE POINTES/ELECTROCARDIOGRAM QT INTERVAL ABNORMAL by 20111231; PRR 1.39, ROR 1.39 (95% CI 0.69-2.78), chi-square 0.9",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 8,
+        "b": 2282,
+        "c": 6636,
+        "d": 2631383,
+        "evidence_id": "FAERS:mesalamine|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+        "stats": {
+          "a": 8,
+          "b": 2282,
+          "c": 6636,
+          "d": 2631383,
+          "prr": 1.3887563139788004,
+          "ror": 1.3901191757280686,
+          "ror_low": 0.6940532036187628,
+          "ror_high": 2.784269725507026,
+          "chi2": 0.8717457310298986,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:mesalamine|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of mesalamine + event up to 20111231 (last years: 2008: 8, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 8
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:mesalamine|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:mesalamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for mesalamine by 20111231: CROHN'S DISEASE (477), PYREXIA (368), DIARRHOEA (318), NAUSEA (302), ABDOMINAL PAIN (260)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CROHN'S DISEASE",
+            "reports": 477
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 368
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 318
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 302
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 260
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 255
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 251
+          },
+          {
+            "event": "VOMITING",
+            "reports": 245
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 232
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 228
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 210
+          },
+          {
+            "event": "INJECTION SITE PAIN",
+            "reports": 190
+          },
+          {
+            "event": "RASH",
+            "reports": 181
+          },
+          {
+            "event": "COLITIS ULCERATIVE",
+            "reports": 180
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 173
+          },
+          {
+            "event": "INFUSION RELATED REACTION",
+            "reports": 173
+          },
+          {
+            "event": "PAIN",
+            "reports": 165
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 159
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 142
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 137
+          }
+        ],
+        "evidence_id": "FAERS-TOP:mesalamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:mesalamine|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for mesalamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:mesalamine|qt prolongation|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for mesalamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Qt prolongation was not on the mesalamine label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 8 reports, ROR 1.39 (95% CI 0.69-2.78) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on mesalamine and qt prolongation were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Label agent (status: not_on_label) found that qt prolongation was not mentioned on the mesalamine label in force on 2011-12-31 [E1]. There were 8 reports of qt prolongation, with a relative odds ratio (ROR) of 1.39 (95% CI 0.69-2.78), and reports were decreasing in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "mesalamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

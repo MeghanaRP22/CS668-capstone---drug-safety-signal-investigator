@@ -1,0 +1,412 @@
+{
+  "drug": "fenofibrate",
+  "event": "anaphylaxis",
+  "event_terms": [
+    "ANAPHYLACTIC REACTION",
+    "ANAPHYLACTIC SHOCK",
+    "ANAPHYLACTIC TRANSFUSION REACTION",
+    "KOUNIS SYNDROME"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 22,
+    "b": 3921,
+    "c": 13700,
+    "d": 2622666,
+    "prr": 1.0736952670444342,
+    "ror": 1.074108757448662,
+    "ror_low": 0.7061772514541274,
+    "ror_high": 1.6337394336227111,
+    "chi2": 0.11168296976506742,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (7 -> 11 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:24790a18-0291-4b88-a724-acac43b616ce:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20101223): ANAPHYLACTIC REACTION NOT on the label; ANAPHYLACTIC SHOCK NOT on the label; ANAPHYLACTIC TRANSFUSION REACTION NOT on the label; KOUNIS SYNDROME NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "fenofibrate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101223",
+        "terms": [
+          {
+            "term": "ANAPHYLACTIC REACTION",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC SHOCK",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC TRANSFUSION REACTION",
+            "on_label": false
+          },
+          {
+            "term": "KOUNIS SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:24790a18-0291-4b88-a724-acac43b616ce:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:fenofibrate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "22 FAERS reports of fenofibrate + ANAPHYLACTIC REACTION/ANAPHYLACTIC SHOCK/ANAPHYLACTIC TRANSFUSION REACTION/KOUNIS SYNDROME by 20111231; PRR 1.07, ROR 1.07 (95% CI 0.71-1.63), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 22,
+        "b": 3921,
+        "c": 13700,
+        "d": 2622666,
+        "evidence_id": "FAERS:fenofibrate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+        "stats": {
+          "a": 22,
+          "b": 3921,
+          "c": 13700,
+          "d": 2622666,
+          "prr": 1.0736952670444342,
+          "ror": 1.074108757448662,
+          "ror_low": 0.7061772514541274,
+          "ror_high": 1.6337394336227111,
+          "chi2": 0.11168296976506742,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:fenofibrate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of fenofibrate + event up to 20111231 (last years: 2008: 1, 2009: 6, 2010: 6, 2011: 5)",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 6
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TREND:fenofibrate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:fenofibrate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for fenofibrate by 20111231: FLUSHING (224), DRUG INTERACTION (216), RENAL FAILURE ACUTE (189), NAUSEA (171), RHABDOMYOLYSIS (141)",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "FLUSHING",
+            "reports": 224
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 216
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 189
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 171
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 141
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 140
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 137
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 137
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 133
+          },
+          {
+            "event": "VOMITING",
+            "reports": 125
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 115
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 114
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 112
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 111
+          },
+          {
+            "event": "FALL",
+            "reports": 111
+          },
+          {
+            "event": "MALAISE",
+            "reports": 111
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 108
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 108
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 103
+          },
+          {
+            "event": "PAIN",
+            "reports": 102
+          }
+        ],
+        "evidence_id": "FAERS-TOP:fenofibrate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:fenofibrate|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fenofibrate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:fenofibrate|anaphylaxis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fenofibrate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Anaphylaxis was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 22 reports, ROR 1.07 (95% CI 0.71-1.63) [E2]. Reports were rising in recent years, with a significant increase from 7 to 11 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on fenofibrate and anaphylaxis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 22 reports, ROR 1.07 (95% CI 0.71-1.63), and reports were rising from 7 to 11 cases over the last two years [E2][E3]. No PubMed papers on fenofibrate and anaphylaxis were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: anaphylaxis not explicitly stated"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "fenofibrate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

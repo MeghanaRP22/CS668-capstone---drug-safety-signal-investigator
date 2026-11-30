@@ -1,0 +1,409 @@
+{
+  "drug": "lisdexamfetamine",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20120531",
+  "stats": {
+    "a": 14,
+    "b": 3422,
+    "c": 3794,
+    "d": 2921057,
+    "prr": 3.1410966583472586,
+    "ror": 3.1498562589366395,
+    "ror_low": 1.8616989045360464,
+    "ror_high": 5.329322817877943,
+    "chi2": 20.38378366090787,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "falling (8 -> 2 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v24",
+      "kind": "label",
+      "summary": "Label in force on 20120531 (published 20120217): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120217",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v24"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisdexamfetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "14 FAERS reports of lisdexamfetamine + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20120531; PRR 3.14, ROR 3.15 (95% CI 1.86-5.33), chi-square 20.4",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 14,
+        "b": 3422,
+        "c": 3794,
+        "d": 2921057,
+        "evidence_id": "FAERS:lisdexamfetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+        "stats": {
+          "a": 14,
+          "b": 3422,
+          "c": 3794,
+          "d": 2921057,
+          "prr": 3.1410966583472586,
+          "ror": 3.1498562589366395,
+          "ror_low": 1.8616989045360464,
+          "ror_high": 5.329322817877943,
+          "chi2": 20.38378366090787,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisdexamfetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisdexamfetamine + event up to 20120531 (last years: 2009: 5, 2010: 3, 2011: 2, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 3
+          },
+          {
+            "year": 2009,
+            "reports": 5
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisdexamfetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lisdexamfetamine|20120531",
+      "kind": "faers",
+      "summary": "Most reported events for lisdexamfetamine by 20120531: OFF LABEL USE (477), INSOMNIA (343), DRUG INEFFECTIVE (295), AGGRESSION (197), DECREASED APPETITE (185)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "OFF LABEL USE",
+            "reports": 477
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 343
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 295
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 197
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 185
+          },
+          {
+            "event": "DRUG EFFECT DECREASED",
+            "reports": 183
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 175
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 153
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 147
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 143
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 140
+          },
+          {
+            "event": "TIC",
+            "reports": 139
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 139
+          },
+          {
+            "event": "DISTURBANCE IN ATTENTION",
+            "reports": 137
+          },
+          {
+            "event": "AGITATION",
+            "reports": 130
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 122
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 118
+          },
+          {
+            "event": "FEELING ABNORMAL",
+            "reports": 116
+          },
+          {
+            "event": "ABDOMINAL PAIN UPPER",
+            "reports": 114
+          },
+          {
+            "event": "ANGER",
+            "reports": 112
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lisdexamfetamine|20120531"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lisdexamfetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lisdexamfetamine + event by 20120531",
+      "added_by": "literature",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": "20120531",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120531",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER was not on the label in force on 2012-05-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 14 reports, ROR 3.15 (95% CI 1.86-5.33) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on lisdexamfetamine and peripheral vascular disorder were found by 2012-05-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 14 reports, ROR 3.15 (95% CI 1.86-5.33), and reports were falling in recent years [E2][E3]. No PubMed papers on lisdexamfetamine and peripheral vascular disorder were found by 2012-05-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,353 @@
+{
+  "drug": "ondansetron",
+  "event": "nocturnal enuresis",
+  "event_terms": [
+    "URINARY INCONTINENCE",
+    "ENURESIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 25,
+    "b": 5569,
+    "c": 6723,
+    "d": 2627992,
+    "prr": 1.7514110255293078,
+    "ror": 1.754784212032851,
+    "ror_low": 1.1838106643405595,
+    "ror_high": 2.60114875085625,
+    "chi2": 8.05019623417671,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (5 -> 14 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20070413): URINARY INCONTINENCE NOT on the label; ENURESIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070413",
+        "terms": [
+          {
+            "term": "URINARY INCONTINENCE",
+            "on_label": false
+          },
+          {
+            "term": "ENURESIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ondansetron|URINARY INCONTINENCE+ENURESIS|20111231",
+      "kind": "faers",
+      "summary": "25 FAERS reports of ondansetron + URINARY INCONTINENCE/ENURESIS by 20111231; PRR 1.75, ROR 1.75 (95% CI 1.18-2.60), chi-square 8.1",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 25,
+        "b": 5569,
+        "c": 6723,
+        "d": 2627992,
+        "evidence_id": "FAERS:ondansetron|URINARY INCONTINENCE+ENURESIS|20111231",
+        "stats": {
+          "a": 25,
+          "b": 5569,
+          "c": 6723,
+          "d": 2627992,
+          "prr": 1.7514110255293078,
+          "ror": 1.754784212032851,
+          "ror_low": 1.1838106643405595,
+          "ror_high": 2.60114875085625,
+          "chi2": 8.05019623417671,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ondansetron|URINARY INCONTINENCE+ENURESIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ondansetron + event up to 20111231 (last years: 2008: 2, 2009: 3, 2010: 5, 2011: 9)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 3
+          },
+          {
+            "year": 2010,
+            "reports": 5
+          },
+          {
+            "year": 2011,
+            "reports": 9
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ondansetron|URINARY INCONTINENCE+ENURESIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ondansetron|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for ondansetron by 20111231: NAUSEA (627), VOMITING (565), DIARRHOEA (380), PYREXIA (312), HYPOTENSION (308)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 627
+          },
+          {
+            "event": "VOMITING",
+            "reports": 565
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 380
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 312
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 308
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 288
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 272
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 262
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 233
+          },
+          {
+            "event": "FEBRILE NEUTROPENIA",
+            "reports": 229
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 228
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 223
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 215
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 214
+          },
+          {
+            "event": "PAIN",
+            "reports": 213
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 208
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 191
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 183
+          },
+          {
+            "event": "SEPSIS",
+            "reports": 167
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 158
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ondansetron|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:12814332",
+      "kind": "literature",
+      "summary": "Treatment of psychosis in Parkinson's disease: safety considerations. (Drug safety, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12814332",
+        "title": "Treatment of psychosis in Parkinson's disease: safety considerations.",
+        "abstract": "Psychosis only rarely occurs in patients with untreated Parkinson's disease. Much more commonly, psychosis is induced by drug therapy for Parkinson's disease and is the strongest known risk factor for nursing home placement. Delusions are less frequent than hallucinations, but are more concerning as they are often paranoid in nature. Treatment begins with a search for correctable infectious, toxic, and metabolic aetiologies. If symptoms persist, anti-Parkinson's disease medications are slowly reduced. However, withdrawal of these drugs usually worsens parkinsonism and is often not tolerated. Certain atypical antipsychotics can be used to treat psychosis without compromising motor function. The choice of atypical antipsychotic is largely based on ease of use and adverse effect profile as most have comparable efficacy in improving psychosis. Currently, there are five marketed atypical drugs - clozapine, risperidone, olanzapine, quetiapine and ziprasidone. Ziprasidone is the only agent whose adverse effect profile has not been reported in Parkinson's disease. The most common adverse effects of clozapine in Parkinson's disease are sedation, orthostatic hypotension and sialorrhoea. Sedation is generally helpful since these patients are frequently awake at night and tend to have worse behavioural problems then. Clozapine does not induce deterioration of motor function, but it has the potential to cause agranulocytosis, which is idiosyncratic and not dose-related. In risperidone-treated Parkinson's disease patients, reported adverse effects include somnolence, sialorrhoea, dizziness, palpitations, constipation, delirium, fatigue, leg cramps, depression, urinary incontinence and hypotension. Although in some Parkinson's disease studies, risperidone has been well tolerated, others have shown that many patients are unable to tolerate the drug due to deterioration of motor function. While an initial study of olanzapine in Parkinson's disease psychosis showed the drug to be effective without deterioration of motor function, succeeding reports demonstrated a deleterious effect of the drug on motor functioning. The most common adverse effects of quetiapine in Parkinson's disease patients are sedation and orthostatic hypotension. There is a lack of double-blind trials; however, cumulative reports involving >200 Parkinson's disease patients strongly suggest that quetiapine is well tolerated and effective. Unlike clozapine, it does not improve tremor and may induce mild deterioration of motor function. Recently, cholinesterase inhibitors have been reported to alleviate psychosis in Parkinson's disease. Although ondansetron, an antiemetic with antiserotonergic properties, has been reported to relieve psychosis in Parkinson's disease, its prohibitive cost has prevented further study in this population. Electroconvulsive treatment is generally reserved for the patient with psychotic depression who is unable to tolerate any pharmacological therapy.",
+        "journal": "Drug safety",
+        "year": "2003",
+        "evidence_id": "PMID:12814332"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nocturnal enuresis was not on the ondansetron label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 25 reports, ROR 1.75 (95% CI 1.18-2.60) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the studies reviewed [E5] studied nocturnal enuresis as a side effect of ondansetron.",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Ondansetron was not mentioned on the label in force on 2011-12-31 [E1]. There were 25 reports of nocturnal enuresis, with a relative odds ratio (ROR) of 1.75 (95% CI 1.18-2.60), and reports have been increasing in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradicts evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ondansetron",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

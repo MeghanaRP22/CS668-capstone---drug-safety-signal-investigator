@@ -1,0 +1,369 @@
+{
+  "drug": "lisdexamfetamine",
+  "event": "dysphonia",
+  "event_terms": [
+    "DYSPHONIA",
+    "SPASMODIC DYSPHONIA",
+    "APHONIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 9,
+    "b": 3233,
+    "c": 8879,
+    "d": 2628188,
+    "prr": 0.8244923055245661,
+    "ror": 0.824003728583558,
+    "ror_low": 0.4282046733289806,
+    "ror_high": 1.5856486092059956,
+    "chi2": 0.337033177448379,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (3 -> 5 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v18",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110808): DYSPHONIA NOT on the label; SPASMODIC DYSPHONIA NOT on the label; APHONIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110808",
+        "terms": [
+          {
+            "term": "DYSPHONIA",
+            "on_label": false
+          },
+          {
+            "term": "SPASMODIC DYSPHONIA",
+            "on_label": false
+          },
+          {
+            "term": "APHONIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v18"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisdexamfetamine|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "faers",
+      "summary": "9 FAERS reports of lisdexamfetamine + DYSPHONIA/SPASMODIC DYSPHONIA/APHONIA by 20111231; PRR 0.82, ROR 0.82 (95% CI 0.43-1.59), chi-square 0.3",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 9,
+        "b": 3233,
+        "c": 8879,
+        "d": 2628188,
+        "evidence_id": "FAERS:lisdexamfetamine|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+        "stats": {
+          "a": 9,
+          "b": 3233,
+          "c": 8879,
+          "d": 2628188,
+          "prr": 0.8244923055245661,
+          "ror": 0.824003728583558,
+          "ror_low": 0.4282046733289806,
+          "ror_high": 1.5856486092059956,
+          "chi2": 0.337033177448379,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisdexamfetamine|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisdexamfetamine + event up to 20111231 (last years: 2008: 2, 2009: 1, 2010: 1, 2011: 4)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisdexamfetamine|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lisdexamfetamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for lisdexamfetamine by 20111231: OFF LABEL USE (470), INSOMNIA (335), DRUG INEFFECTIVE (280), AGGRESSION (186), DECREASED APPETITE (180)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "OFF LABEL USE",
+            "reports": 470
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 335
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 280
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 186
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 180
+          },
+          {
+            "event": "DRUG EFFECT DECREASED",
+            "reports": 175
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 166
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 147
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 138
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 136
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 136
+          },
+          {
+            "event": "TIC",
+            "reports": 135
+          },
+          {
+            "event": "DISTURBANCE IN ATTENTION",
+            "reports": 132
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 131
+          },
+          {
+            "event": "AGITATION",
+            "reports": 124
+          },
+          {
+            "event": "ABDOMINAL PAIN UPPER",
+            "reports": 112
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 111
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 108
+          },
+          {
+            "event": "FEELING ABNORMAL",
+            "reports": 107
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 104
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lisdexamfetamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lisdexamfetamine|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lisdexamfetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Dysphonia was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 9 reports, ROR 0.82 (95% CI 0.43-1.59) [E2]. Reports were rising in recent years, with a significant increase from 3 to 5 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on lisdexamfetamine and dysphonia were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on 2011-12-31 [E1]. There were 9 reports, ROR 0.82 (95% CI 0.43-1.59), and reports were rising from 3 to 5 cases over the last two years [E2][E3]. No PubMed papers on lisdexamfetamine and dysphonia were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The sentence states 'hysphtonicity was not on the label', which is a misspelling of 'dysphonia'. The evidence only mentions 'DYSPHONIA NOT on the label'; it does not mention 'hysphtonicity' or 'aphonia'."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

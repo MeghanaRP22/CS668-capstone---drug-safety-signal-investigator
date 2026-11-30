@@ -1,0 +1,462 @@
+{
+  "drug": "lacosamide",
+  "event": "hallucinations",
+  "event_terms": [
+    "HALLUCINATION",
+    "HALLUCINATION, AUDITORY",
+    "HALLUCINATION, VISUAL",
+    "HALLUCINATION, OLFACTORY",
+    "HALLUCINATION, GUSTATORY",
+    "HALLUCINATION, TACTILE",
+    "SOMATIC HALLUCINATION",
+    "HALLUCINATIONS, MIXED"
+  ],
+  "as_of": "20120131",
+  "stats": {
+    "a": 45,
+    "b": 1847,
+    "c": 21390,
+    "d": 2685617,
+    "prr": 3.0100241216430588,
+    "ror": 3.0589960141573727,
+    "ror_low": 2.275189624900604,
+    "ror_high": 4.112824932137027,
+    "chi2": 60.755070705845554,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (26 -> 19 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v9",
+      "kind": "label",
+      "summary": "Label in force on 20120131 (published 20120111): HALLUCINATION NOT on the label; HALLUCINATION, AUDITORY NOT on the label; HALLUCINATION, VISUAL NOT on the label; HALLUCINATION, OLFACTORY NOT on the label; HALLUCINATION, GUSTATORY NOT on the label; HALLUCINATION, TACTILE NOT on the label; SOMATIC HALLUCINATION NOT on the label; HALLUCINATIONS, MIXED NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lacosamide",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120111",
+        "terms": [
+          {
+            "term": "HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, AUDITORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, VISUAL",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, OLFACTORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, GUSTATORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, TACTILE",
+            "on_label": false
+          },
+          {
+            "term": "SOMATIC HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATIONS, MIXED",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lacosamide|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120131",
+      "kind": "faers",
+      "summary": "45 FAERS reports of lacosamide + HALLUCINATION/HALLUCINATION, AUDITORY/HALLUCINATION, VISUAL/HALLUCINATION, OLFACTORY/HALLUCINATION, GUSTATORY/HALLUCINATION, TACTILE/SOMATIC HALLUCINATION/HALLUCINATIONS, MIXED by 20120131; PRR 3.01, ROR 3.06 (95% CI 2.28-4.11), chi-square 60.8",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "a": 45,
+        "b": 1847,
+        "c": 21390,
+        "d": 2685617,
+        "evidence_id": "FAERS:lacosamide|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120131",
+        "stats": {
+          "a": 45,
+          "b": 1847,
+          "c": 21390,
+          "d": 2685617,
+          "prr": 3.0100241216430588,
+          "ror": 3.0589960141573727,
+          "ror_low": 2.275189624900604,
+          "ror_high": 4.112824932137027,
+          "chi2": 60.755070705845554,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lacosamide|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120131",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lacosamide + event up to 20120131 (last years: 2009: 5, 2010: 21, 2011: 19, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 5
+          },
+          {
+            "year": 2010,
+            "reports": 21
+          },
+          {
+            "year": 2011,
+            "reports": 19
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lacosamide|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120131"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lacosamide|20120131",
+      "kind": "faers",
+      "summary": "Most reported events for lacosamide by 20120131: CONVULSION (361), DIZZINESS (138), DIPLOPIA (95), VOMITING (91), NAUSEA (87)",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 361
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 138
+          },
+          {
+            "event": "DIPLOPIA",
+            "reports": 95
+          },
+          {
+            "event": "VOMITING",
+            "reports": 91
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 87
+          },
+          {
+            "event": "GRAND MAL CONVULSION",
+            "reports": 82
+          },
+          {
+            "event": "STATUS EPILEPTICUS",
+            "reports": 76
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 75
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 68
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 64
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 64
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 62
+          },
+          {
+            "event": "BALANCE DISORDER",
+            "reports": 61
+          },
+          {
+            "event": "FALL",
+            "reports": 58
+          },
+          {
+            "event": "VISION BLURRED",
+            "reports": 58
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 56
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 54
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 54
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 53
+          },
+          {
+            "event": "RASH",
+            "reports": 48
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lacosamide|20120131"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lacosamide|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120131",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lacosamide + event by 20120131",
+      "added_by": "literature",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20120131",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120131",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:lacosamide|hallucinations|20120131",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lacosamide + event by 20120131",
+      "added_by": "literature",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": "20120131",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120131",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HALLUCINATION was not on the label in force on 20120131 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 45 reports, ROR 3.06 (95% CI 2.28-4.11) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on lacosamide and hallucinations were found by 2012-01-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Lacosamide was not on the label in force on 20120131 [E1]. There were 45 reports, ROR 3.06 (95% CI 2.28-4.11), and reports were stable in recent years [E2][E3]. No PubMed papers on lacosamide and hallucinations were found by 2012-01-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lacosamide",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

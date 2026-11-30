@@ -1,0 +1,386 @@
+{
+  "drug": "clopidogrel",
+  "event": "hypercalcemia",
+  "event_terms": [
+    "BLOOD CALCIUM INCREASED",
+    "HYPERCALCAEMIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 91,
+    "b": 44106,
+    "c": 3534,
+    "d": 2592578,
+    "prr": 1.5125351651687495,
+    "ror": 1.5135926335410876,
+    "ror_low": 1.2289755961623896,
+    "ror_high": 1.8641238015332655,
+    "chi2": 15.429023981196037,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (19 -> 38 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:clopidogrel|20111231",
+      "kind": "label",
+      "summary": "No label version for clopidogrel was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "BLOOD CALCIUM INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "HYPERCALCAEMIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "91 FAERS reports of clopidogrel + BLOOD CALCIUM INCREASED/HYPERCALCAEMIA by 20111231; PRR 1.51, ROR 1.51 (95% CI 1.23-1.86), chi-square 15.4",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 91,
+        "b": 44106,
+        "c": 3534,
+        "d": 2592578,
+        "evidence_id": "FAERS:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+        "stats": {
+          "a": 91,
+          "b": 44106,
+          "c": 3534,
+          "d": 2592578,
+          "prr": 1.5125351651687495,
+          "ror": 1.5135926335410876,
+          "ror_low": 1.2289755961623896,
+          "ror_high": 1.8641238015332655,
+          "chi2": 15.429023981196037,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20111231 (last years: 2008: 9, 2009: 10, 2010: 16, 2011: 22)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 9
+          },
+          {
+            "year": 2005,
+            "reports": 8
+          },
+          {
+            "year": 2006,
+            "reports": 7
+          },
+          {
+            "year": 2007,
+            "reports": 9
+          },
+          {
+            "year": 2008,
+            "reports": 9
+          },
+          {
+            "year": 2009,
+            "reports": 10
+          },
+          {
+            "year": 2010,
+            "reports": 16
+          },
+          {
+            "year": 2011,
+            "reports": 22
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clopidogrel|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for clopidogrel by 20111231: MYOCARDIAL INFARCTION (2920), DYSPNOEA (2354), NAUSEA (2305), DIZZINESS (2110), CHEST PAIN (1919)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 2920
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2354
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2305
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 2110
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1919
+          },
+          {
+            "event": "CEREBROVASCULAR ACCIDENT",
+            "reports": 1906
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1898
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1672
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1546
+          },
+          {
+            "event": "PAIN",
+            "reports": 1542
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1495
+          },
+          {
+            "event": "FALL",
+            "reports": 1477
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1459
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1402
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1381
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1340
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1271
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1224
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1214
+          },
+          {
+            "event": "DEATH",
+            "reports": 1193
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:clopidogrel|hypercalcemia|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "hypercalcemia"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No clopidogrel label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 91 reports, ROR 1.51 (95% CI 1.23-1.86) [E2]. Reports were rising in recent years, with a significant increase from 19 to 38 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on clopidogrel and hypercalcemia were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "No clopidogrel label version was found in force on 2011-12-31 [E1]. There were 91 reports, ROR 1.51 (95% CI 1.23-1.86) [E2]. Reports were rising in recent years, with a significant increase from 19 to 38 cases over the last two years [E3]. No PubMed papers on clopidogrel and hypercalcemia were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clopidogrel",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "hypercalcemia"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

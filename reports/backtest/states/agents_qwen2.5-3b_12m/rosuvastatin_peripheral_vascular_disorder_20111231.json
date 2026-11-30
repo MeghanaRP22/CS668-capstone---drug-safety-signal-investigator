@@ -1,0 +1,500 @@
+{
+  "drug": "rosuvastatin",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 7,
+    "b": 2322,
+    "c": 3399,
+    "d": 2634581,
+    "prr": 2.3326462674155546,
+    "ror": 2.336663719556773,
+    "ror_low": 1.1118615892423451,
+    "ror_high": 4.910680781781027,
+    "chi2": 5.325324192803421,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (14 -> 50 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:rosuvastatin|20111231",
+      "kind": "label",
+      "summary": "No label version for rosuvastatin was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "rosuvastatin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": null
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": null
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": null
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": null
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:rosuvastatin|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:rosuvastatin|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of rosuvastatin + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 2.33, ROR 2.34 (95% CI 1.11-4.91), chi-square 5.3",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 2322,
+        "c": 3399,
+        "d": 2634581,
+        "evidence_id": "FAERS:rosuvastatin|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 7,
+          "b": 2322,
+          "c": 3399,
+          "d": 2634581,
+          "prr": 2.3326462674155546,
+          "ror": 2.336663719556773,
+          "ror_low": 1.1118615892423451,
+          "ror_high": 4.910680781781027,
+          "chi2": 5.325324192803421,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:rosuvastatin|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of rosuvastatin + event up to 20111231 (last years: 2008: 5, 2009: 9, 2010: 14, 2011: 36)",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 5
+          },
+          {
+            "year": 2009,
+            "reports": 9
+          },
+          {
+            "year": 2010,
+            "reports": 14
+          },
+          {
+            "year": 2011,
+            "reports": 36
+          }
+        ],
+        "evidence_id": "FAERS-TREND:rosuvastatin|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:rosuvastatin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for rosuvastatin by 20111231: MYALGIA (2971), PAIN IN EXTREMITY (1814), NAUSEA (1751), FATIGUE (1597), ASTHENIA (1499)",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYALGIA",
+            "reports": 2971
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 1814
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 1751
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1597
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1499
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1487
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1436
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1391
+          },
+          {
+            "event": "PAIN",
+            "reports": 1350
+          },
+          {
+            "event": "MUSCLE SPASMS",
+            "reports": 1342
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 1249
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 1234
+          },
+          {
+            "event": "MALAISE",
+            "reports": 1147
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1107
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1048
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1036
+          },
+          {
+            "event": "MUSCULAR WEAKNESS",
+            "reports": 946
+          },
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 944
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 927
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 917
+          }
+        ],
+        "evidence_id": "FAERS-TOP:rosuvastatin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:rosuvastatin|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for rosuvastatin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:17029347",
+      "kind": "literature",
+      "summary": "Evidence-based cerebral vasospasm management. (Neurosurgical focus, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17029347",
+        "title": "Evidence-based cerebral vasospasm management.",
+        "abstract": "Cerebral vasospasm and delayed cerebral ischemia remain common complications of aneurysmal subarachnoid hemorrhage (SAH), and yet therapies for cerebral vasospasm are limited. Despite a large number of clinical trials, only calcium antagonists have strong evidence supporting their effectiveness. The purpose of this work was to perform a systematic review of the literature on the treatment of cerebral vasospasm. A literature search for randomized controlled trials of therapies used for prevention or treatment of cerebral vasospasm and/or delayed cerebral ischemia was conducted, and 41 articles meeting the review criteria were found. Study characteristics and primary results of these articles are reviewed. Key indicators of quality were poor when averaged across all studies, but have improved greatly over time. The only proven therapy for vasospasm is nimodipine. Tirilazad is not effective, and studies of hemodynamic maneuvers, magnesium, statin medications, endothelin antagonists, steroid drugs, anticoagulant/antiplatelet agents, and intrathecal fibrinolytic drugs have yielded inconclusive results. The following conclusions were made: nimodipine is indicated after SAH and tirilazad is not effective. More study of hemodynamic maneuvers, the effectiveness of other calcium channel antagonists such as nicardipine delivered by other routes (for example intrathecally), magnesium, statin drugs, endothelin antagonists, and intrathecal fibrinolytic therapy is warranted. There is less enthusiasm for the study of steroid drugs and anticoagulant/antiplatelet agents because they entail more risks and investigations so far have shown little evidence of efficacy. The study of rescue therapy such as balloon angioplasty and intraarterial vasodilating agents will be difficult. The quality of clinical trials should be improved.",
+        "journal": "Neurosurgical focus",
+        "year": "2006",
+        "evidence_id": "PMID:17029347"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:21885977",
+      "kind": "literature",
+      "summary": "Contemporary management of Raynaud's phenomenon and digital ischaemic complications. (Current opinion in rheumatology, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21885977",
+        "title": "Contemporary management of Raynaud's phenomenon and digital ischaemic complications.",
+        "abstract": "The present review gives an update of the current management of Raynaud's phenomenon and its ischaemic complications (digital ulceration and critical ischaemia) and discusses possible further developments in the next 5-10 years. New approaches to therapy are being driven by increased understanding of pathophysiology and by increased international networking of clinicians and scientists, facilitating clinical trials. Key points include phosphodiesterase inhibitors most likely confer benefit, although clinical trials have given somewhat conflicting results, and have been short-term; a new topical, easy-to-use glyceryl trinitrate preparation has been shown to improve Raynaud's Condition Score; the endothelin-1 receptor antagonist bosentan has now been shown to reduce the number of new systemic sclerosis (SSc)-related digital ulcers in two multinational clinical trials; and although statin therapy is likely to confer benefit in SSc-related Raynaud's phenomenon, further research is required to confirm this. New therapeutic approaches in patients who do not respond to more traditionally used vasodilators include phosphodiesterase inhibitors and (for those with recurrent SSc-related digital ulcers) endothelin-1 receptor antagonism. Several other potential new therapies are being researched. Optimal management of digital ulceration is multidisciplinary including tissue viability and (sometimes) surgical input.",
+        "journal": "Current opinion in rheumatology",
+        "year": "2011",
+        "evidence_id": "PMID:21885977"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:20103971",
+      "kind": "literature",
+      "summary": "Long-term clinical course of patients with isolated myocardial bridge. (Circulation journal : official journal of the Japanese Circulation Society, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20103971",
+        "title": "Long-term clinical course of patients with isolated myocardial bridge.",
+        "abstract": "Myocardial bridge (MB) is regarded as a common benign lesion on coronary angiography (CAG). It is known to be harmless but may cause several cardiac events and recurrent hospitalization, so in the present study the long-term clinical course of patients with isolated MB and predictors of readmission were investigated. Total 684 patients (343 males, 60.5+/-11.2 years) with persistent chest pain without critical stenosis on CAG were enrolled. The patients were divided into 2 groups according to the presence of MB. Clinical follow-up was performed with respect to readmission after baseline CAG. At a mean follow-up of 37 months, 92 patients (13.3%) were re-admitted because of 79 recurrent chest pain refractory to medication (11.5%), 8 myocardial infarctions (1.2%), 1 life-threatening arrhythmia (0.1%) and 4 deaths (0.6%). There was a significant higher incidence of readmission in the MB group (P=0.038). In multivariate analysis, long MB (hazard ratio (HR) 2.780; 95% confidence interval (CI) 1.070-7.218, P=0.036) and spontaneous vasospasm in CAG (HR 2.335; 95%CI 1.055-5.171, P=0.037) were the predictors of readmission. Moreover, additional use of aspirin or statin decreased the readmission rate. This study suggests that MB on non-occlusive CAG is not benign and may cause recurrent chest pain, myocardial infarction or life-threatening arrhythmia. Especially, patients with a long MB and vasospasm on CAG need intensive medical therapy, including antiplatelet treatment.",
+        "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+        "year": "2010",
+        "evidence_id": "PMID:20103971"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:18658043",
+      "kind": "literature",
+      "summary": "A randomized, double-blind, placebo-controlled pilot study of simvastatin in aneurysmal subarachnoid hemorrhage. (Stroke, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18658043",
+        "title": "A randomized, double-blind, placebo-controlled pilot study of simvastatin in aneurysmal subarachnoid hemorrhage.",
+        "abstract": "Studies suggest statins ameliorate aneurysmal subarachnoid hemorrhage (SAH)-induced cerebral vasospasm and ischemic complications. We tested safety and feasibility of simvastatin 80 mg/d for vasospasm prevention in SAH patients. Thirty-nine statin-naïve Fisher grade 3 SAH subjects were double-blind randomized to receive simvastatin 80 mg/d (n=19) or placebo (n=20), stratified by Hunt and Hess grade. Primary end points were death and drug morbidity. Mortality was 3/20 in the placebo and 0/19 in the simvastatin group. Study drug was withdrawn in 1 subject in each treatment group for reversible liver enzyme or creatine phosphokinase elevation. Angiographically-confirmed vasospasm occurred in 8/20 placebo and 5/19 simvastatin-treated subjects. Vasospasm-related ischemic infarcts developed in 5/20 placebo and 2/19 simvastatin-treated subjects. Simvastatin for the prevention of delayed cerebral ischemia is safe and feasible after SAH. A larger study is needed to test its efficacy.",
+        "journal": "Stroke",
+        "year": "2008",
+        "evidence_id": "PMID:18658043"
+      }
+    },
+    {
+      "id": "E10",
+      "source_id": "PMID:19458605",
+      "kind": "literature",
+      "summary": "Biologic effects of simvastatin in patients with aneurysmal subarachnoid hemorrhage: a double-blind, placebo-controlled randomized trial. (Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19458605",
+        "title": "Biologic effects of simvastatin in patients with aneurysmal subarachnoid hemorrhage: a double-blind, placebo-controlled randomized trial.",
+        "abstract": "Recently, two randomized controlled phase II studies showed that acute initiation of statin treatment directly after aneurysmal subarachnoid hemorrhage (SAH) decreases the incidence of radiologic vasospasm and clinical signs of delayed cerebral ischemia (DCI), and even reduces mortality. It was hypothesized that the beneficial effect resulted from pleiotropic effects of statins. The purpose of this study was to investigate the biologic effects of acute statin treatment in patients with SAH. We performed an exploratory single-center, prospective, randomized, double-blind, placebo-controlled trial. Patients were randomized to simvastatin 80 mg or placebo once daily. A total of 32 patients were included. There were no statistically significant differences in clinical baseline characteristics. With regard to primary outcomes, there were significant differences by treatment group for total cholesterol and low-density lipoprotein (LDL) cholesterol (P<0.0001), but not for parameters of coagulation, fibrinolysis, endothelium function, and inflammation. With regard to secondary outcomes, no differences were observed in the incidence of transcranial Doppler vasospasm, clinical signs of DCI, and poor outcome. We conclude that both the primary and secondary outcome results of this study do not support a beneficial effect of simvastatin in patients with SAH.",
+        "journal": "Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism",
+        "year": "2009",
+        "evidence_id": "PMID:19458605"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No rosuvastatin label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 7 reports, ROR 2.34 (95% CI 1.11-4.91) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 5 paper(s) checked by 2011-12-31 studied peripheral vascular disorder as a side effect of rosuvastatin or its class (statin); they concerned treatment or other topics [E6][E7][E8][E9][E10].",
+      "evidence_ids": [
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ]
+    }
+  ],
+  "draft": "Rosuvastatin was not mentioned on the label in force on 2011-12-31 [E1]. There were 7 reports of peripheral vascular disorder, with a relative risk of 2.34 (95% CI 1.11-4.91), and reports were rising in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "statin",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

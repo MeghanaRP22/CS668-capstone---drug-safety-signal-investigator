@@ -1,0 +1,397 @@
+{
+  "drug": "tenofovir disoproxil",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 8,
+    "b": 9462,
+    "c": 3398,
+    "d": 2627441,
+    "prr": 0.6540499318500914,
+    "ror": 0.653757435491478,
+    "ror_low": 0.32657606641101544,
+    "ror_high": 1.308726598239098,
+    "chi2": 1.4623295494389559,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (2 -> 4 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:33fd6418-fbdc-42ca-a50d-ce2a476a5418:v13",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111209): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "tenofovir disoproxil",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111209",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:33fd6418-fbdc-42ca-a50d-ce2a476a5418:v13"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:tenofovir disoproxil|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "8 FAERS reports of tenofovir disoproxil + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 0.65, ROR 0.65 (95% CI 0.33-1.31), chi-square 1.5",
+      "added_by": "data",
+      "data": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 8,
+        "b": 9462,
+        "c": 3398,
+        "d": 2627441,
+        "evidence_id": "FAERS:tenofovir disoproxil|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 8,
+          "b": 9462,
+          "c": 3398,
+          "d": 2627441,
+          "prr": 0.6540499318500914,
+          "ror": 0.653757435491478,
+          "ror_low": 0.32657606641101544,
+          "ror_high": 1.308726598239098,
+          "chi2": 1.4623295494389559,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:tenofovir disoproxil|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of tenofovir disoproxil + event up to 20111231 (last years: 2008: 1, 2009: 1, 2010: 3, 2011: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:tenofovir disoproxil|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:tenofovir disoproxil|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for tenofovir disoproxil by 20111231: DRUG EXPOSURE DURING PREGNANCY (509), RENAL FAILURE ACUTE (498), PYREXIA (488), DIARRHOEA (429), ABORTION SPONTANEOUS (416)",
+      "added_by": "data",
+      "data": {
+        "drug": "tenofovir disoproxil",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 509
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 498
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 488
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 429
+          },
+          {
+            "event": "ABORTION SPONTANEOUS",
+            "reports": 416
+          },
+          {
+            "event": "VOMITING",
+            "reports": 388
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 359
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 359
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 316
+          },
+          {
+            "event": "RASH",
+            "reports": 266
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 261
+          },
+          {
+            "event": "IMMUNE RECONSTITUTION SYNDROME",
+            "reports": 250
+          },
+          {
+            "event": "BLOOD CREATININE INCREASED",
+            "reports": 246
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 221
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 217
+          },
+          {
+            "event": "ALANINE AMINOTRANSFERASE INCREASED",
+            "reports": 213
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 213
+          },
+          {
+            "event": "ASPARTATE AMINOTRANSFERASE INCREASED",
+            "reports": 209
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 203
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 195
+          }
+        ],
+        "evidence_id": "FAERS-TOP:tenofovir disoproxil|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:18563054",
+      "kind": "literature",
+      "summary": "Rosiglitazone reverses tenofovir-induced nephrotoxicity. (Kidney international, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18563054",
+        "title": "Rosiglitazone reverses tenofovir-induced nephrotoxicity.",
+        "abstract": "Tenofovir disoproxil fumarate (TDF) is a first-line drug used in patients with highly active retroviral disease; however, it can cause renal failure associated with many tubular anomalies that may be due to down regulation of a variety of ion transporters. Because rosiglitazone, a peroxisome proliferator-activated receptor-gamma agonist induces the expression of many of these same transporters, we tested if the nephrotoxicity can be ameliorated by its use. High doses of TDF caused severe renal failure in rats accompanied by a reduction in endothelial nitric-oxide synthase and intense renal vasoconstriction; all of which were significantly improved by rosiglitazone treatment. Low-dose TDF did not alter glomerular filtration rate but produced significant phosphaturia, proximal tubular acidosis, polyuria and a reduced urinary concentrating ability. These alterations were caused by specific downregulation of the sodium-phosphorus cotransporter, sodium/hydrogen exchanger 3 and aquaporin 2. A Fanconi's-like syndrome was ruled out as there was no proteinuria or glycosuria. Rosiglitazone reversed TDF-induced tubular nephrotoxicity, normalized urinary biochemical parameters and membrane transporter protein expression. These studies suggest that rosiglitazone treatment might be useful in patients presenting with TFV-induced nephrotoxicity especially in those with hypophosphatemia or reduced glomerular filtration rate.",
+        "journal": "Kidney international",
+        "year": "2008",
+        "evidence_id": "PMID:18563054"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER is NOT on the label in force on 20111231 [E1]",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 8 reports, ROR 0.65 (95% CI 0.33-1.31) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, PubMed listed 1 paper(s) mentioning tenofovir disoproxil and peripheral vascular disorder; the 1 most recent are cited here without assessment [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Tenofovir disoproxil was not mentioned on the label in force on 20111231 [E1]. There were 8 reports of peripheral vascular disorder, with a relative occurrence ratio (ROR) of 0.65 (95% CI 0.33-1.31), and reports were rising in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: E1 does not mention Tenofovir disoproxil at all"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "tenofovir disoproxil",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "tenofovir disoproxil",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

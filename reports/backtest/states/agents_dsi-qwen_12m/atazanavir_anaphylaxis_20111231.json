@@ -1,0 +1,410 @@
+{
+  "drug": "atazanavir",
+  "event": "anaphylaxis",
+  "event_terms": [
+    "ANAPHYLACTIC REACTION",
+    "ANAPHYLACTIC SHOCK",
+    "ANAPHYLACTIC TRANSFUSION REACTION",
+    "KOUNIS SYNDROME"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 8,
+    "b": 4824,
+    "c": 13714,
+    "d": 2621763,
+    "prr": 0.3181692078573933,
+    "ror": 0.31703847685881514,
+    "ror_low": 0.15842497879249684,
+    "ror_high": 0.6344542165955326,
+    "chi2": 11.743424421163551,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (new reports in the last 2 years)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111021): ANAPHYLACTIC REACTION NOT on the label; ANAPHYLACTIC SHOCK NOT on the label; ANAPHYLACTIC TRANSFUSION REACTION NOT on the label; KOUNIS SYNDROME NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "atazanavir",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111021",
+        "terms": [
+          {
+            "term": "ANAPHYLACTIC REACTION",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC SHOCK",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC TRANSFUSION REACTION",
+            "on_label": false
+          },
+          {
+            "term": "KOUNIS SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:atazanavir|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "8 FAERS reports of atazanavir + ANAPHYLACTIC REACTION/ANAPHYLACTIC SHOCK/ANAPHYLACTIC TRANSFUSION REACTION/KOUNIS SYNDROME by 20111231; PRR 0.32, ROR 0.32 (95% CI 0.16-0.63), chi-square 11.7",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 8,
+        "b": 4824,
+        "c": 13714,
+        "d": 2621763,
+        "evidence_id": "FAERS:atazanavir|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+        "stats": {
+          "a": 8,
+          "b": 4824,
+          "c": 13714,
+          "d": 2621763,
+          "prr": 0.3181692078573933,
+          "ror": 0.31703847685881514,
+          "ror_low": 0.15842497879249684,
+          "ror_high": 0.6344542165955326,
+          "chi2": 11.743424421163551,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:atazanavir|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of atazanavir + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 3, 2011: 3)",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:atazanavir|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:atazanavir|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for atazanavir by 20111231: DRUG EXPOSURE DURING PREGNANCY (259), DRUG INTERACTION (242), BLOOD BILIRUBIN INCREASED (233), NEPHROLITHIASIS (224), JAUNDICE (202)",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 259
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 242
+          },
+          {
+            "event": "BLOOD BILIRUBIN INCREASED",
+            "reports": 233
+          },
+          {
+            "event": "NEPHROLITHIASIS",
+            "reports": 224
+          },
+          {
+            "event": "JAUNDICE",
+            "reports": 202
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 187
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 187
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 179
+          },
+          {
+            "event": "ABORTION SPONTANEOUS",
+            "reports": 175
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 170
+          },
+          {
+            "event": "HYPERBILIRUBINAEMIA",
+            "reports": 169
+          },
+          {
+            "event": "RASH",
+            "reports": 156
+          },
+          {
+            "event": "VOMITING",
+            "reports": 150
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 124
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 105
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 103
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 102
+          },
+          {
+            "event": "MATERNAL EXPOSURE DURING PREGNANCY",
+            "reports": 102
+          },
+          {
+            "event": "ALANINE AMINOTRANSFERASE INCREASED",
+            "reports": 94
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 94
+          }
+        ],
+        "evidence_id": "FAERS-TOP:atazanavir|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:atazanavir|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for atazanavir + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:atazanavir|anaphylaxis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for atazanavir + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Anaphylaxis was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 8 reports, ROR 0.32 (95% CI 0.16-0.63) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on atazanavir and anaphylaxis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Anaphylaxis was not on the label in force on 2011-12-31 [E1]. There were 8 reports, ROR 0.32 (95% CI 0.16-0.63) [E2]. Reports were rising in recent years [E3]. No PubMed papers on atazanavir and anaphylaxis were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "atazanavir",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "anaphylaxis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

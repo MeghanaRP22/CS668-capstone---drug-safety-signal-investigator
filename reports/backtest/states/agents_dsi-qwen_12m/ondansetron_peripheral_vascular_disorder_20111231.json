@@ -1,0 +1,460 @@
+{
+  "drug": "ondansetron",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 12,
+    "b": 5582,
+    "c": 3394,
+    "d": 2631321,
+    "prr": 1.6652544006553027,
+    "ror": 1.6666845426846584,
+    "ror_low": 0.9449962351701733,
+    "ror_high": 2.939522149867339,
+    "chi2": 3.1820277617271544,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (4 -> 3 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20070413): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070413",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ondansetron|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "12 FAERS reports of ondansetron + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 1.67, ROR 1.67 (95% CI 0.94-2.94), chi-square 3.2",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 12,
+        "b": 5582,
+        "c": 3394,
+        "d": 2631321,
+        "evidence_id": "FAERS:ondansetron|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 12,
+          "b": 5582,
+          "c": 3394,
+          "d": 2631321,
+          "prr": 1.6652544006553027,
+          "ror": 1.6666845426846584,
+          "ror_low": 0.9449962351701733,
+          "ror_high": 2.939522149867339,
+          "chi2": 3.1820277617271544,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ondansetron|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ondansetron + event up to 20111231 (last years: 2008: 0, 2009: 4, 2010: 1, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 4
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ondansetron|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ondansetron|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for ondansetron by 20111231: NAUSEA (627), VOMITING (565), DIARRHOEA (380), PYREXIA (312), HYPOTENSION (308)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 627
+          },
+          {
+            "event": "VOMITING",
+            "reports": 565
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 380
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 312
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 308
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 288
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 272
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 262
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 233
+          },
+          {
+            "event": "FEBRILE NEUTROPENIA",
+            "reports": 229
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 228
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 223
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 215
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 214
+          },
+          {
+            "event": "PAIN",
+            "reports": 213
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 208
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 191
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 183
+          },
+          {
+            "event": "SEPSIS",
+            "reports": 167
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 158
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ondansetron|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:16675509",
+      "kind": "literature",
+      "summary": "Ondansetron does not reduce the shivering threshold in healthy volunteers. (British journal of anaesthesia, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16675509",
+        "title": "Ondansetron does not reduce the shivering threshold in healthy volunteers.",
+        "abstract": "Ondansetron, a serotonin-3 receptor antagonist, reduces postoperative shivering. Drugs that reduce shivering usually impair central thermoregulatory control, and may thus be useful for preventing shivering during induction of therapeutic hypothermia. We determined, therefore, whether ondansetron reduces the major autonomic thermoregulatory response thresholds (triggering core temperatures) in humans. Control (placebo) and ondansetron infusions at the target plasma concentration of 250 ng ml(-1) were studied in healthy volunteers on two different days. Each day, skin and core temperatures were increased to provoke sweating; then reduced to elicit peripheral vasoconstriction and shivering. We determined the core-temperature sweating, vasoconstriction and shivering thresholds after compensating for changes in mean-skin temperature. Data were analysed using t-tests and presented as means (sds); P<0.05 was taken as significant. Ondensetron plasma concentrations were 278 (57), 234 (55) and 243 (58) ng ml(-1) at the sweating, vasoconstriction and shivering thresholds, respectively; these corresponded to approximately 50 mg of ondansetron which is approximately 10 times the dose used for postoperative nausea and vomiting. Ondansetron did not change the sweating (control 37.4 (0.4) degrees C, ondansetron 37.6 (0.3) degrees C, P=0.16), vasoconstriction (37.0 (0.5) degrees C vs 37.1 (0.3) degrees C; P=0.70), or shivering threshold (36.3 (0.5) degrees C vs 36.3 (0.6) degrees C; P=0.76). No sedation was observed on either study day. /b>. Ondansetron appears to have little potential for facilitating induction of therapeutic hypothermia.",
+        "journal": "British journal of anaesthesia",
+        "year": "2006",
+        "evidence_id": "PMID:16675509"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:1314843",
+      "kind": "literature",
+      "summary": "Effect of sumatriptan, a selective 5-HT1-like receptor agonist, on pial vessel diameter in anaesthetised cats. (Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism, 1992)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1314843",
+        "title": "Effect of sumatriptan, a selective 5-HT1-like receptor agonist, on pial vessel diameter in anaesthetised cats.",
+        "abstract": "The action of sumatriptan, a selective 5-HT1-like receptor agonist that is effective for the acute treatment of migraine, was compared on pial vessel diameter following perivascular or intravenous administration to anaesthetised cats. Sumatriptan (0.01-10 microM), when microinjected perivascularly, caused a decrease in pial artery diameter (maximum change of -19 +/- 9%; mean +/- SD) but had no effect on the diameter of pial veins. Sumatriptan (1 microM)-induced pial artery vasoconstriction was unaffected by coadministration of ketanserin (1 microM) or ondansetron (1 microM) but was significantly (p less than 0.01) attenuated by methiothepin (1 microM). Intravenous infusion of a clinically effective dose of sumatriptan (64 micrograms/kg/10 min) caused selective carotid vasoconstriction (22 +/- 6% increase in carotid vascular resistance with little or no change in blood pressure or heart rate) and no change in pial artery diameter, although sumatriptan (1 microM) administered perivascularly in these animals before and after the infusion caused pial artery vasoconstriction. These results demonstrate that perivascularly administered sumatriptan causes pial artery vasoconstriction via activation of 5-HT1-like receptors. However, intravenously administered sumatriptan does not cause pial artery vasoconstriction, which suggests that sumatriptan does not readily penetrate the cerebrovascular intima.",
+        "journal": "Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism",
+        "year": "1992",
+        "evidence_id": "PMID:1314843"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:12620943",
+      "kind": "literature",
+      "summary": "Atrial fibrillation after ondansetron for the prevention and treatment of postoperative nausea and vomiting: a case report. (Canadian journal of anaesthesia = Journal canadien d'anesthesie, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12620943",
+        "title": "Atrial fibrillation after ondansetron for the prevention and treatment of postoperative nausea and vomiting: a case report.",
+        "abstract": "Even though clinical safety has been established in large studies, ondansetron has been reported to cause adverse cardiovascular events. We present a case of atrial fibrillation in association with ondansetron in the postoperative period. A 47-yr-old, 81 kg female presented with a benign lump in her left breast for lumpectomy. Her past medical history was unremarkable. Physically she was very active, non-smoker and had no allergies. She underwent the procedure under general anesthesia. She received 4 mg of ondansetron intravenously for postoperative nausea and vomiting prophylaxis at the end of the procedure and an additional 4 mg in the recovery room for nausea. Within 15 min after the second dose she was noted to be in atrial fibrillation that required admission to the hospital and procainamide infusion for conversion to normal sinus rhythm. She did not have any evidence of myocardial ischemia, valvular abnormality or pulmonary embolism. The 5-hydroxytryptamine 3 receptor (5-HT(3)) antagonist ondansetron has been reported to cause myocardial ischemia, supraventricular and ventricular tachycardia. Postulated mechanism includes inhibition of Bezold-Zarisch cardiac reflex and coronary vasoconstriction. Inhibition of 5-HT(3) receptors in the heart could lead to unopposed action of other serotonin receptors leading to atrial fibrillation or other tachyarrhythmias described in the literature.",
+        "journal": "Canadian journal of anaesthesia = Journal canadien d'anesthesie",
+        "year": "2003",
+        "evidence_id": "PMID:12620943"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:19261954",
+      "kind": "literature",
+      "summary": "Coronary vasospasm and atrial fibrillation associated with ondansetron therapy. (The Annals of pharmacotherapy, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19261954",
+        "title": "Coronary vasospasm and atrial fibrillation associated with ondansetron therapy.",
+        "abstract": "To provide further evidence of cardiovascular adverse effects of ondansetron, including new-onset atrial fibrillation, ST segment elevation, and chest pain subsequent to ondansetron administration, and to review cardiovascular adverse events related to several 5-hydroxytryptamine type 3 (5-HT(3)) receptor antagonists. A 51-year-old male with an uncomplicated past medical history was admitted for an elective inguinal hernia repair and septoplasty. His maintenance medications were discontinued prior to surgery. After a second 4-mg dose of intravenous ondansetron was administered, he developed nausea and diaphoresis. His electrocardiograph revealed new-onset atrial fibrillation and inferolateral ST segment elevation with ST segment alternans. During emergent cardiac catheterization, no obstructive coronary artery disease was evident. The patient's heart rhythm was electrically converted to normal sinus rhythm. During 3 years of follow-up, he has had no return of chest pain or hypotension. Although considered a safe class of medications by many clinicians, several of the 5-HT(3) receptor antagonists have been associated with serious cardiovascular effects. Three case reports described cardiac dysrhythmias and 9 documented coronary vasospasm and chest pain, possibly resulting from ondansetron. This is the first reported case of a combination of hypotension, atrial fibrillation, ST segment elevation, and chest pain following ondansetron administration after elective surgery in a healthy adult male with a nonconfounding medication profile. The Naranjo probability scale indicated that ondansetron was the probable cause of these cardiovascular events. This case report supports the concern regarding cardiovascular adverse effects of ondansetron. Clinicians should be aware of cardiovascular adverse reactions that may be associated with intravenous ondansetron and monitor for electrocardiographic changes as indicated. Further investigation is needed to delineate the actual incidence of cardiovascular effects associated with ondansetron and whether the intravenous rate of administration is a contributing factor.",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "2009",
+        "evidence_id": "PMID:19261954"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:20640142",
+      "kind": "literature",
+      "summary": "Prophylactic granisetron vs pethidine for the prevention of postoperative shivering: a randomized control trial. (Indian journal of anaesthesia, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20640142",
+        "title": "Prophylactic granisetron vs pethidine for the prevention of postoperative shivering: a randomized control trial.",
+        "abstract": "Shivering-the \"Big Little Problem\" has an incidence of 60% in early recovery phase following general anaesthesia. A number of techniques have been tried to prevent postoperative shivering. Previous study showed that, ondansetron in higher doses reduces postoperative shivering. Therefore, this study was done to compare the efficacy of prophylactic granisetron, pethidine and placebo in preventing postoperative shivering. Ninety patients aged 20-60yrs, ASA physical status I and II, scheduled for laparoscopic surgery under general anaesthesia were randomly allocated to receive either normal saline (Group S, n=30) as negative control, pethidine 25mg (Group P, n=30) as positive control or granisetron 40mcg.kg(-1) (Group G, n=30) intravenously before induction. The anaesthesia was induced with fentanyl 2mcg.kg(-1), propofol 2mg.kg(-1) and atracurium 0.5mg.kg(-1) and maintained with sevoflurane 1 - 1.5%. Nasopharyngeal temperature was measured throughout the procedure. An investigator, blinded to the treatment group, graded postoperative shivering in a scale of 0 to 4. (0= no shivering, 1= piloerection or peripheral vasoconstriction but no visible shivering, 2= muscle activity in only one muscle group 3= muscle activity in more than one muscle group, 4= shivering involving the whole body). Prophylaxis was regarded as ineffective if shivering was greater than grade 3 and intravenous pethidine 25 mg was administered as rescue medication. The three groups did not differ significantly regarding patient characteristics. The numbers of patients shivering on arrival in the recovery room at 15 minutes after operation were significantly less in Group P (7%) and Group G (17%) than in Group S (60%). Groups P and G differ significantly than in Group S (p<0.05). However, the difference between Groups P and G was not statistically significant (p>0.05). The prophylactic use of granisetron (40mcg.kg(-1)) and pethidine(25mg) intravenous were found to be effective in preventing postoperative shivering.",
+        "journal": "Indian journal of anaesthesia",
+        "year": "2009",
+        "evidence_id": "PMID:20640142"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 12 reports, ROR 1.67 (95% CI 0.94-2.94) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 3 paper(s) reported peripheral vascular disorder as a possible side effect of ondansetron: \"Atrial fibrillation after ondansetron for the prevention and treatment of postoperative nausea and vomiting: a case report.\" (2003) [E7]; \"Coronary vasospasm and atrial fibrillation associated with ondansetron therapy.\" (2009) [E8]; \"Prophylactic granisetron vs pethidine for the prevention of postoperative shivering: a randomized control trial.\" (2009) [E9].",
+      "evidence_ids": [
+        "E7",
+        "E8",
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 12 reports, ROR 1.67 (95% CI 0.94-2.94), and reports were stable in recent years [E2][E3]. By 2011-12-31, 3 paper(s) reported peripheral vascular disorder as a possible side effect of ondansetron: \"Atrial fibrillation after ondansetron for the prevention and treatment of postoperative nausea and vomiting: a case report.\" (2003) [E7]; \"Coronary vasospasm and atrial fibrillation associated with ondansetron therapy.\" (2009) [E8]; \"Prophylactic granisetron vs pethidine for the prevention of postoperative shivering: a randomized control trial.\" (2009) [E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned",
+        "warning: sentence 3 not supported by its evidence: Peripheral vascular disorder not mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ondansetron",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

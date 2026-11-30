@@ -1,0 +1,45 @@
+{
+  "file": "reports/backtest/agents_dsi-qwen_12m.csv",
+  "rows": 137,
+  "errors": 0,
+  "all_scored": {
+    "scored": 137,
+    "tp": 20,
+    "fn": 42,
+    "fp": 10,
+    "tn": 65,
+    "sensitivity": 0.323,
+    "specificity": 0.867
+  },
+  "same_pairs_as_baselines": {
+    "scored": 133,
+    "tp": 20,
+    "fn": 40,
+    "fp": 10,
+    "tn": 63,
+    "sensitivity": 0.333,
+    "specificity": 0.863
+  },
+  "model_rates": {
+    "label_model_ok": {
+      "n": 137,
+      "model_accepted": 0.993
+    },
+    "data_model_ok": {
+      "n": 137,
+      "model_accepted": 0.993
+    },
+    "literature_model_labels": {
+      "n": 137,
+      "model_accepted": 0.445
+    },
+    "literature_model_text": {
+      "n": 137,
+      "model_accepted": 0.277
+    },
+    "supervisor_report_by_model": {
+      "n": 137,
+      "share": 0.927
+    }
+  }
+}

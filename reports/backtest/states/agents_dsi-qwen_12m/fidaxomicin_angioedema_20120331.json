@@ -1,0 +1,637 @@
+{
+  "drug": "fidaxomicin",
+  "event": "angioedema",
+  "event_terms": [
+    "ANGIOEDEMA",
+    "CIRCUMORAL OEDEMA",
+    "CONJUNCTIVAL OEDEMA",
+    "CORNEAL OEDEMA",
+    "EPIGLOTTIC OEDEMA",
+    "EYE OEDEMA",
+    "EYE SWELLING",
+    "EYELID OEDEMA",
+    "FACE OEDEMA",
+    "GINGIVAL OEDEMA",
+    "GINGIVAL SWELLING",
+    "OEDEMA MOUTH",
+    "OROPHARYNGEAL SWELLING",
+    "PALATAL OEDEMA",
+    "PERIORBITAL OEDEMA",
+    "PHARYNGEAL OEDEMA",
+    "SCLERAL OEDEMA",
+    "SWELLING FACE",
+    "SWOLLEN TONGUE",
+    "TONGUE OEDEMA",
+    "TRACHEAL OEDEMA",
+    "LARYNGEAL OEDEMA",
+    "LARYNGOTRACHEAL OEDEMA",
+    "LIP OEDEMA",
+    "LIP SWELLING"
+  ],
+  "as_of": "20120331",
+  "stats": {
+    "a": 0,
+    "b": 1,
+    "c": 47895,
+    "d": 2768089,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.017302550498092276,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1",
+      "kind": "label",
+      "summary": "Label in force on 20120331 (published 20110615): ANGIOEDEMA NOT on the label; CIRCUMORAL OEDEMA NOT on the label; CONJUNCTIVAL OEDEMA NOT on the label; CORNEAL OEDEMA NOT on the label; EPIGLOTTIC OEDEMA NOT on the label; EYE OEDEMA NOT on the label; EYE SWELLING NOT on the label; EYELID OEDEMA NOT on the label; FACE OEDEMA NOT on the label; GINGIVAL OEDEMA NOT on the label; GINGIVAL SWELLING NOT on the label; OEDEMA MOUTH NOT on the label; OROPHARYNGEAL SWELLING NOT on the label; PALATAL OEDEMA NOT on the label; PERIORBITAL OEDEMA NOT on the label; PHARYNGEAL OEDEMA NOT on the label; SCLERAL OEDEMA NOT on the label; SWELLING FACE NOT on the label; SWOLLEN TONGUE NOT on the label; TONGUE OEDEMA NOT on the label; TRACHEAL OEDEMA NOT on the label; LARYNGEAL OEDEMA NOT on the label; LARYNGOTRACHEAL OEDEMA NOT on the label; LIP OEDEMA NOT on the label; LIP SWELLING NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "fidaxomicin",
+        "as_of_used": "20120331",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110615",
+        "terms": [
+          {
+            "term": "ANGIOEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "CIRCUMORAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "CONJUNCTIVAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "CORNEAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "EPIGLOTTIC OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "EYE OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "EYE SWELLING",
+            "on_label": false
+          },
+          {
+            "term": "EYELID OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "FACE OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "GINGIVAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "GINGIVAL SWELLING",
+            "on_label": false
+          },
+          {
+            "term": "OEDEMA MOUTH",
+            "on_label": false
+          },
+          {
+            "term": "OROPHARYNGEAL SWELLING",
+            "on_label": false
+          },
+          {
+            "term": "PALATAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "PERIORBITAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "PHARYNGEAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "SCLERAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "SWELLING FACE",
+            "on_label": false
+          },
+          {
+            "term": "SWOLLEN TONGUE",
+            "on_label": false
+          },
+          {
+            "term": "TONGUE OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "TRACHEAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "LARYNGEAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "LARYNGOTRACHEAL OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "LIP OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "LIP SWELLING",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:fidaxomicin|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20120331",
+      "kind": "faers",
+      "summary": "0 FAERS reports of fidaxomicin + ANGIOEDEMA/CIRCUMORAL OEDEMA/CONJUNCTIVAL OEDEMA/CORNEAL OEDEMA/EPIGLOTTIC OEDEMA/EYE OEDEMA/EYE SWELLING/EYELID OEDEMA/FACE OEDEMA/GINGIVAL OEDEMA/GINGIVAL SWELLING/OEDEMA MOUTH/OROPHARYNGEAL SWELLING/PALATAL OEDEMA/PERIORBITAL OEDEMA/PHARYNGEAL OEDEMA/SCLERAL OEDEMA/SWELLING FACE/SWOLLEN TONGUE/TONGUE OEDEMA/TRACHEAL OEDEMA/LARYNGEAL OEDEMA/LARYNGOTRACHEAL OEDEMA/LIP OEDEMA/LIP SWELLING by 20120331; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of_used": "20120331",
+        "clamped": false,
+        "a": 0,
+        "b": 1,
+        "c": 47895,
+        "d": 2768089,
+        "evidence_id": "FAERS:fidaxomicin|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20120331",
+        "stats": {
+          "a": 0,
+          "b": 1,
+          "c": 47895,
+          "d": 2768089,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.017302550498092276,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:fidaxomicin|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20120331",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of fidaxomicin + event up to 20120331 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of_used": "20120331",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:fidaxomicin|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20120331"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:fidaxomicin|20120331",
+      "kind": "faers",
+      "summary": "Most reported events for fidaxomicin by 20120331: DIARRHOEA (15), DISEASE RECURRENCE (8), CLOSTRIDIAL INFECTION (7), ABDOMINAL PAIN (5), CLOSTRIDIUM DIFFICILE COLITIS (4)",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "as_of_used": "20120331",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DIARRHOEA",
+            "reports": 15
+          },
+          {
+            "event": "DISEASE RECURRENCE",
+            "reports": 8
+          },
+          {
+            "event": "CLOSTRIDIAL INFECTION",
+            "reports": 7
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 5
+          },
+          {
+            "event": "CLOSTRIDIUM DIFFICILE COLITIS",
+            "reports": 4
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 4
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 4
+          },
+          {
+            "event": "VOMITING",
+            "reports": 4
+          },
+          {
+            "event": "DEATH",
+            "reports": 3
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 3
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 3
+          },
+          {
+            "event": "WHITE BLOOD CELL COUNT INCREASED",
+            "reports": 3
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2
+          },
+          {
+            "event": "CARDIAC DISORDER",
+            "reports": 2
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 2
+          },
+          {
+            "event": "INFECTION",
+            "reports": 2
+          },
+          {
+            "event": "RESPIRATORY FAILURE",
+            "reports": 2
+          },
+          {
+            "event": "SHOCK",
+            "reports": 2
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 2
+          },
+          {
+            "event": "ACIDOSIS",
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TOP:fidaxomicin|20120331"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:fidaxomicin|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20120331",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fidaxomicin + event by 20120331",
+      "added_by": "literature",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": "20120331",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120331",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Angioedema was not on the label in force on 2012-03-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on fidaxomicin and angioedema were found by 2012-03-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2][E3]. No PubMed papers on fidaxomicin and angioedema were found by 2012-03-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Angioedema is listed but hepatotoxicity is not."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

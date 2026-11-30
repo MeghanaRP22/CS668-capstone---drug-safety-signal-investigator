@@ -1,0 +1,553 @@
+{
+  "drug": "exemestane",
+  "event": "urticaria",
+  "event_terms": [
+    "URTICARIA",
+    "URTICARIA PIGMENTOSA",
+    "URTICARIA CHOLINERGIC",
+    "IDIOPATHIC URTICARIA",
+    "URTICARIA VIBRATORY",
+    "COLD URTICARIA",
+    "URTICARIA VESICULOSA",
+    "URTICARIA THERMAL",
+    "URTICARIA CONTACT",
+    "URTICARIA AQUAGENIC",
+    "URTICARIA CHRONIC",
+    "URTICARIA PAPULAR",
+    "SOLAR URTICARIA",
+    "URTICARIA PHYSICAL",
+    "INJECTION SITE URTICARIA",
+    "CHRONIC SPONTANEOUS URTICARIA",
+    "HAEMORRHAGIC URTICARIA",
+    "URTICARIA PRESSURE"
+  ],
+  "as_of": "20120131",
+  "stats": {
+    "a": 13,
+    "b": 2702,
+    "c": 28640,
+    "d": 2677544,
+    "prr": 0.4524367007212156,
+    "ror": 0.44980223629093286,
+    "ror_low": 0.26080455472525255,
+    "ror_high": 0.7757611901581344,
+    "chi2": 8.703125757327873,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "falling (5 -> 3 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7",
+      "kind": "label",
+      "summary": "Label in force on 20120131 (published 20110425): URTICARIA NOT on the label; URTICARIA PIGMENTOSA NOT on the label; URTICARIA CHOLINERGIC NOT on the label; IDIOPATHIC URTICARIA NOT on the label; URTICARIA VIBRATORY NOT on the label; COLD URTICARIA NOT on the label; URTICARIA VESICULOSA NOT on the label; URTICARIA THERMAL NOT on the label; URTICARIA CONTACT NOT on the label; URTICARIA AQUAGENIC NOT on the label; URTICARIA CHRONIC NOT on the label; URTICARIA PAPULAR NOT on the label; SOLAR URTICARIA NOT on the label; URTICARIA PHYSICAL NOT on the label; INJECTION SITE URTICARIA NOT on the label; CHRONIC SPONTANEOUS URTICARIA NOT on the label; HAEMORRHAGIC URTICARIA NOT on the label; URTICARIA PRESSURE NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110425",
+        "terms": [
+          {
+            "term": "URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PIGMENTOSA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CHOLINERGIC",
+            "on_label": false
+          },
+          {
+            "term": "IDIOPATHIC URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA VIBRATORY",
+            "on_label": false
+          },
+          {
+            "term": "COLD URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA VESICULOSA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA THERMAL",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CONTACT",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA AQUAGENIC",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CHRONIC",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PAPULAR",
+            "on_label": false
+          },
+          {
+            "term": "SOLAR URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PHYSICAL",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "CHRONIC SPONTANEOUS URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "HAEMORRHAGIC URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PRESSURE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:exemestane|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20120131",
+      "kind": "faers",
+      "summary": "13 FAERS reports of exemestane + URTICARIA/URTICARIA PIGMENTOSA/URTICARIA CHOLINERGIC/IDIOPATHIC URTICARIA/URTICARIA VIBRATORY/COLD URTICARIA/URTICARIA VESICULOSA/URTICARIA THERMAL/URTICARIA CONTACT/URTICARIA AQUAGENIC/URTICARIA CHRONIC/URTICARIA PAPULAR/SOLAR URTICARIA/URTICARIA PHYSICAL/INJECTION SITE URTICARIA/CHRONIC SPONTANEOUS URTICARIA/HAEMORRHAGIC URTICARIA/URTICARIA PRESSURE by 20120131; PRR 0.45, ROR 0.45 (95% CI 0.26-0.78), chi-square 8.7",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "a": 13,
+        "b": 2702,
+        "c": 28640,
+        "d": 2677544,
+        "evidence_id": "FAERS:exemestane|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20120131",
+        "stats": {
+          "a": 13,
+          "b": 2702,
+          "c": 28640,
+          "d": 2677544,
+          "prr": 0.4524367007212156,
+          "ror": 0.44980223629093286,
+          "ror_low": 0.26080455472525255,
+          "ror_high": 0.7757611901581344,
+          "chi2": 8.703125757327873,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:exemestane|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20120131",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of exemestane + event up to 20120131 (last years: 2009: 3, 2010: 2, 2011: 2, 2012: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 3
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:exemestane|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20120131"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:exemestane|20120131",
+      "kind": "faers",
+      "summary": "Most reported events for exemestane by 20120131: ARTHRALGIA (289), OSTEONECROSIS (176), FATIGUE (172), PAIN (151), DYSPNOEA (140)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 289
+          },
+          {
+            "event": "OSTEONECROSIS",
+            "reports": 176
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 172
+          },
+          {
+            "event": "PAIN",
+            "reports": 151
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 140
+          },
+          {
+            "event": "BONE DISORDER",
+            "reports": 130
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 130
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 109
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 109
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 109
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 108
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 108
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 105
+          },
+          {
+            "event": "OSTEONECROSIS OF JAW",
+            "reports": 104
+          },
+          {
+            "event": "DEATH",
+            "reports": 103
+          },
+          {
+            "event": "METASTASES TO BONE",
+            "reports": 102
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 101
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 96
+          },
+          {
+            "event": "PAIN IN JAW",
+            "reports": 92
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 91
+          }
+        ],
+        "evidence_id": "FAERS-TOP:exemestane|20120131"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:exemestane|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20120131",
+      "kind": "literature",
+      "summary": "No PubMed papers found for exemestane + event by 20120131",
+      "added_by": "literature",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": "20120131",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120131",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect urticaria was not on the label in force on 2012-01-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 13 reports, ROR 0.45 (95% CI 0.26-0.78) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on exemestane and urticaria were found by 2012-01-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 13 reports, ROR 0.45 (95% CI 0.26-0.78), and reports were falling in recent years [E2][E3]. No PubMed papers on exemestane and urticaria were found by 2012-01-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned in the provided evidence."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "exemestane",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

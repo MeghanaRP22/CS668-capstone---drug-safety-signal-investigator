@@ -1,0 +1,463 @@
+{
+  "drug": "methylphenidate",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20120531",
+  "stats": {
+    "a": 46,
+    "b": 12015,
+    "c": 3762,
+    "d": 2912464,
+    "prr": 2.956493310343694,
+    "ror": 2.963983838206849,
+    "ror_low": 2.214961454169382,
+    "ror_high": 3.9662993577673276,
+    "chi2": 58.9148327927603,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "falling (12 -> 6 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14",
+      "kind": "label",
+      "summary": "Label in force on 20120531 (published 20110713): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110713",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methylphenidate|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "46 FAERS reports of methylphenidate + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20120531; PRR 2.96, ROR 2.96 (95% CI 2.21-3.97), chi-square 58.9",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 46,
+        "b": 12015,
+        "c": 3762,
+        "d": 2912464,
+        "evidence_id": "FAERS:methylphenidate|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+        "stats": {
+          "a": 46,
+          "b": 12015,
+          "c": 3762,
+          "d": 2912464,
+          "prr": 2.956493310343694,
+          "ror": 2.963983838206849,
+          "ror_low": 2.214961454169382,
+          "ror_high": 3.9662993577673276,
+          "chi2": 58.9148327927603,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methylphenidate|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methylphenidate + event up to 20120531 (last years: 2009: 2, 2010: 10, 2011: 2, 2012: 4)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 7
+          },
+          {
+            "year": 2006,
+            "reports": 8
+          },
+          {
+            "year": 2007,
+            "reports": 5
+          },
+          {
+            "year": 2008,
+            "reports": 6
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 10
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methylphenidate|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methylphenidate|20120531",
+      "kind": "faers",
+      "summary": "Most reported events for methylphenidate by 20120531: PRODUCT QUALITY ISSUE (1073), DRUG INEFFECTIVE (856), HEADACHE (560), WRONG TECHNIQUE IN DRUG USAGE PROCESS (551), DEPRESSION (530)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 1073
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 856
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 560
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 551
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 530
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 530
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 514
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 499
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 484
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 466
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 460
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 432
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 416
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 404
+          },
+          {
+            "event": "VOMITING",
+            "reports": 386
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 385
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 354
+          },
+          {
+            "event": "APPLICATION SITE ERYTHEMA",
+            "reports": 350
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 330
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 325
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methylphenidate|20120531"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:17093073",
+      "kind": "literature",
+      "summary": "Cocaine increases the intracellular calcium concentration in brain independently of its cerebrovascular effects. (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17093073",
+        "title": "Cocaine increases the intracellular calcium concentration in brain independently of its cerebrovascular effects.",
+        "abstract": "Cocaine abuse increases the risk of life-threatening neurological complications such as strokes and seizures. Although the vasoconstricting properties of cocaine underlie its cerebrovascular effects, the mechanisms underlying its neurotoxicity remain incompletely understood. Here, we use optical techniques to measure cerebral blood volume, hemoglobin oxygenation (S(t)O(2)), and intracellular calcium ([Ca(2+)](i)) to test the hypothesis that cocaine increases [Ca(2+)](i) in the brain. The effects of cocaine were compared with those of methylphenidate, which has similar catecholaminergic effects as cocaine (except for serotonin increases) but no local anesthetic properties, and of lidocaine, which has similar local anesthetic effects as cocaine but is devoid of catecholaminergic actions. To control for the hemodynamic effects of cocaine, we assessed the effects of cocaine in animals in which normal blood pressure was maintained by infusion of phenylephrine, and we also measured the effects of transient hypotension (mimicking that induced by cocaine). We show that cocaine induced significant increases ( approximately 10-15%) in [Ca(2+)](i) that were independent of its hemodynamic effects and of the anesthetic used (isofluorance or alpha-chloralose). Lidocaine but not methylphenidate also induced significant [Ca(2+)](i) increases ( approximately 10-13%). This indicates that cocaine at a dose within the range used by drug users significantly increases the [Ca(2+)](i) in the brain and its local anesthetic, but neither its catecholaminergic nor its hemodynamic actions, underlies this effect. Cocaine-induced [Ca(2+)](i) increases are likely to accentuate the neurotoxic effects from cocaine-induced vasoconstriction and to facilitate the occurrence of seizures from the catecholaminergic effects of cocaine. These findings support the use of calcium channel blockers as a strategy to minimize the neurotoxic effects of cocaine.",
+        "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+        "year": "2006",
+        "evidence_id": "PMID:17093073"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:4621204",
+      "kind": "literature",
+      "summary": "The effects of methylphenidate on postoperative pain and vasoconstriction. (British journal of anaesthesia, 1974)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "4621204",
+        "title": "The effects of methylphenidate on postoperative pain and vasoconstriction.",
+        "abstract": "",
+        "journal": "British journal of anaesthesia",
+        "year": "1974",
+        "evidence_id": "PMID:4621204"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:11823926",
+      "kind": "literature",
+      "summary": "[Syncope - a systematic overview of classification, pathogenesis, diagnosis and management]. (Fortschritte der Neurologie-Psychiatrie, 2002)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "11823926",
+        "title": "[Syncope - a systematic overview of classification, pathogenesis, diagnosis and management].",
+        "abstract": "Syncope is defined as a temporary interruption of cerebral perfusion with a sudden and transient loss of consciousness and spontaneous recovery. Approximately one third of the population experiences syncope at least once during a lifetime. Presyncopal signs and symptoms, including weakness, headache, blurred vision, diaphoresis, nausea, and vomiting are sometimes present for seconds or minutes prior to loss of consciousness. After syncope, the patients may present with persisting drowsiness, headache, dizziness, nausea, but not usually confusion. Causes of syncope have been categorized as cardiovascular, non-cardiovascular, and unexplained. Cardiovascular causes can be subdivided into structural heart disease, coronary heart disease, and arrhythmia. Non-cardiovascular causes include neurological, metabolic, psychiatric and other disorders.Orthostatic hypotension - one of the most frequent causes of syncope - has manifold etiologies comprising various neurological and internal diseases. Orthostatic hypotension usually can be attributed to an impairment of peripheral vasoconstriction or to a reduction of the intravascular volume. Signs and symptoms, including the above prodromi are often present just after rising from a supine or sitting position. Frequently, blood pressure decreases significantly without an increase in heart rate. Autonomic cardiovascular modulation is often reduced. Many of the patients with \"unexplained\" syncope experience neurally mediated (i. e. neurocardiogenic or vasovagal) syncope. In these patients, cardiovascular control may be stable for an extended period of time during orthostatic stress, then there is a sudden decrease in blood pressure and heart rate. Neurocardiogenic or neurally mediated syncope can be associated with painful or emotionally stressful situations such as anxiety or fear, with prolonged standing or specific trigger situations such as micturition, defecation, coughing or sneezing, visceral or carotid sinus stimulation, or with trigeminal or glossopharyngeal neuralgia. So far, the mechanisms of neurocardiogenic syncope are not completely understood. The passive 60 degrees to 70 degrees head-up tilt test is useful for the diagnosis of orthostatic and neurally mediated syncope. The sensitivity of the test can be improved by additional pharmacological provocation, e. g. by isoproterenol, or by increased orthostatic stress using lower body negative pressure stimulation. For the treatment of syncope one should first consider non-pharmacological options. Patients with orthostatic hypotension should avoid rapid changes of the body position from supine to standing, as well as high room temperature or other situations inducing peripheral vasodilatation. An increased intake of sodium and fluids, mild physical exercise or so-called postural counter-maneuvers can improve orthostatic tolerance. Among the drugs recommended for pharmacologic treatment are mineralocorticoids (e. g. fludrocortisone), vasoconstrictor agents (e. g. ephedrine, midodrine), adenosine receptor blockers (theophylline) and beta2-blockers (propanolol), anticholinergic agents, e. g. scopolamine or disopyramide, and negative cardiac inotropes, e. g. beta1-adrenergic blockers or disopyramide. Serotonin reuptake inhibitors (e. g. fluoxetine, sertraline), alpha2-adrenergic agonists (clonidine), central nervous system stimulants such as methylphenidate or phentermine are thought to be beneficial in specific cases. Cardiac pacemakers often seem to be recommended without adequate indication. The antidiuretic, V2-receptor specific, vasopressin analogue desmopressin increases the intravascular volume. Erythropoietin improves anemia and red blood cell decrease and augments blood pressure and cerebral oxygenation. In postprandial hypotension, octreotide, a somatostatin analogue, prostaglandin inhibitors such as indomethacin or ibuprofen, as well as metoclopramide or two cups of coffee per day might be beneficial.",
+        "journal": "Fortschritte der Neurologie-Psychiatrie",
+        "year": "2002",
+        "evidence_id": "PMID:11823926"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:1018375",
+      "kind": "literature",
+      "summary": "Abscess formation as a complication of parenteral methylphenidate abuse. (JACEP, 1976)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1018375",
+        "title": "Abscess formation as a complication of parenteral methylphenidate abuse.",
+        "abstract": "Case reports of five patients suffering from either skin abscesses or cellulitis following parenteral methylphenidate abuse are presented. Four patients had similar lesions consisting of abscesses or cellulitis which demonstrated typical signs and symptoms of an infective process and were treated with local symptomatic therapy, incision and drainage if indicated, and systemic antibiotics. The fifth patient suffered from a circular, necrotic, nonpurulent ulcer on the dorsum of the right foot which produced no local or systemic toxic effects. Attempts to culture a responsible organism yielded Streptococcus viridans, an organism which is normal flora of the skin and, although opportunistic, is generally considered nonpathogenic. These cases further substantiate the belief that local vasospasm, chemical irritation, or both, produced by the methylphenidate solution may primarily cause a necrotic ulcer susceptibble to secondary bacterial infection.",
+        "journal": "JACEP",
+        "year": "1976",
+        "evidence_id": "PMID:1018375"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:18024065",
+      "kind": "literature",
+      "summary": "Acute myocardial infarction related to methylphenidate for adult attention deficit disorder. (The Journal of emergency medicine, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18024065",
+        "title": "Acute myocardial infarction related to methylphenidate for adult attention deficit disorder.",
+        "abstract": "Adult Attention Deficit Disorder is increasingly diagnosed and treated. Psychostimulant medications, such as methylphenidate, are commonly prescribed for this condition, but the long-term safety of such medications in an adult population is unknown at present. Because these medications are closely related to amphetamines, it is expected that toxic side effects would be similar. We present the case of a 27-year-old man who suffered an acute myocardial infarction due to coronary vasospasm related to use of methylphenidate complicated by concomitant use of pseudoephedrine.",
+        "journal": "The Journal of emergency medicine",
+        "year": "2010",
+        "evidence_id": "PMID:18024065"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER is NOT on the label in force on 20120531 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 46 reports, ROR 2.96 (95% CI 2.21-3.97) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 5 paper(s) checked by 2012-05-31 studied peripheral vascular disorder as a side effect of methylphenidate; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Methylphenidate was not mentioned on the label in force on 20120531 [E1]. There were 46 reports of peripheral vascular disorder, with a relative odds ratio (ROR) of 2.96 (95% CI 2.21-3.97), and reports were falling in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

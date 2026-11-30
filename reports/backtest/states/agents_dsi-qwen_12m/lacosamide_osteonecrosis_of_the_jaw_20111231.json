@@ -1,0 +1,397 @@
+{
+  "drug": "lacosamide",
+  "event": "osteonecrosis of the jaw",
+  "event_terms": [
+    "OSTEONECROSIS OF JAW"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 1831,
+    "c": 3569,
+    "d": 2634909,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 2.4800981216760913,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v7",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20101015): OSTEONECROSIS OF JAW NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lacosamide",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101015",
+        "terms": [
+          {
+            "term": "OSTEONECROSIS OF JAW",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lacosamide|OSTEONECROSIS OF JAW|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of lacosamide + OSTEONECROSIS OF JAW by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 2.5",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 1831,
+        "c": 3569,
+        "d": 2634909,
+        "evidence_id": "FAERS:lacosamide|OSTEONECROSIS OF JAW|20111231",
+        "stats": {
+          "a": 0,
+          "b": 1831,
+          "c": 3569,
+          "d": 2634909,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 2.4800981216760913,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lacosamide|OSTEONECROSIS OF JAW|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lacosamide + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lacosamide|OSTEONECROSIS OF JAW|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lacosamide|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for lacosamide by 20111231: CONVULSION (350), DIZZINESS (137), DIPLOPIA (93), VOMITING (88), NAUSEA (86)",
+      "added_by": "data",
+      "data": {
+        "drug": "lacosamide",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 350
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 137
+          },
+          {
+            "event": "DIPLOPIA",
+            "reports": 93
+          },
+          {
+            "event": "VOMITING",
+            "reports": 88
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 86
+          },
+          {
+            "event": "GRAND MAL CONVULSION",
+            "reports": 79
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 74
+          },
+          {
+            "event": "STATUS EPILEPTICUS",
+            "reports": 74
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 67
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 63
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 62
+          },
+          {
+            "event": "BALANCE DISORDER",
+            "reports": 61
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 61
+          },
+          {
+            "event": "VISION BLURRED",
+            "reports": 58
+          },
+          {
+            "event": "FALL",
+            "reports": 57
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 54
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 53
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 52
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 51
+          },
+          {
+            "event": "RASH",
+            "reports": 47
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lacosamide|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lacosamide|OSTEONECROSIS OF JAW|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lacosamide + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:lacosamide|osteonecrosis of the jaw|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lacosamide + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "osteonecrosis of the jaw"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect osteonecrosis of the jaw was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by the statistical baselines (B1 no, B2 no). Reports in recent years were too few reports to judge [E2][E3][E4].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on lacosamide and osteonecrosis of the jaw were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "The side effect osteonecrosis of the jaw was not on the label in force on 2011-12-31 [E1]. There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by the statistical baselines (B1 no, B2 no). Reports in recent years were too few reports to judge [E2][E3][E4]. No PubMed papers on lacosamide and osteonecrosis of the jaw were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": false,
+      "problems": [
+        "sentence 2 cites no evidence: 'There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by t'",
+        "warning: sentence 3 not supported by its evidence: The sentence states 'too few' reports, but the evidence only provides yearly FAERS reports up to 20111231 and does not specify 'recent years'."
+      ]
+    },
+    {
+      "passed": false,
+      "problems": [
+        "sentence 2 cites no evidence: 'There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by t'",
+        "warning: sentence 3 not supported by its evidence: The sentence states 'too few' reports, but the evidence only provides yearly FAERS reports up to 20111231 and does not specify 'recent years'."
+      ]
+    },
+    {
+      "passed": false,
+      "problems": [
+        "sentence 2 cites no evidence: 'There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by t'",
+        "warning: sentence 3 not supported by its evidence: The sentence states 'too few' reports, but the evidence only provides yearly FAERS reports up to 20111231 and does not specify 'recent years'."
+      ]
+    },
+    {
+      "passed": false,
+      "problems": [
+        "sentence 2 cites no evidence: 'There were 0 reports with ROR n/a (95% CI n/a-n/a); the pair is not flagged by t'"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lacosamide",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "osteonecrosis of the jaw"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 4
+}

@@ -1,0 +1,373 @@
+{
+  "drug": "lisdexamfetamine",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 4,
+    "b": 3623,
+    "c": 2691,
+    "d": 3281943,
+    "prr": 1.3461260292633688,
+    "ror": 1.3465081722711119,
+    "ror_low": 0.504718508097468,
+    "ror_high": 3.59226822259262,
+    "chi2": 0.3557572864685439,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "falling (3 -> 1 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v24",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120217): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120217",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v24"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisdexamfetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "4 FAERS reports of lisdexamfetamine + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20121130; PRR 1.35, ROR 1.35 (95% CI 0.50-3.59), chi-square 0.4",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 4,
+        "b": 3623,
+        "c": 2691,
+        "d": 3281943,
+        "evidence_id": "FAERS:lisdexamfetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+        "stats": {
+          "a": 4,
+          "b": 3623,
+          "c": 2691,
+          "d": 3281943,
+          "prr": 1.3461260292633688,
+          "ror": 1.3465081722711119,
+          "ror_low": 0.504718508097468,
+          "ror_high": 3.59226822259262,
+          "chi2": 0.3557572864685439,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisdexamfetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisdexamfetamine + event up to 20121130 (last years: 2009: 0, 2010: 3, 2011: 1, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisdexamfetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lisdexamfetamine|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for lisdexamfetamine by 20121130: OFF LABEL USE (486), INSOMNIA (357), DRUG INEFFECTIVE (306), AGGRESSION (205), DECREASED APPETITE (190)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "OFF LABEL USE",
+            "reports": 486
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 357
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 306
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 205
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 190
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 188
+          },
+          {
+            "event": "DRUG EFFECT DECREASED",
+            "reports": 186
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 159
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 159
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 152
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 149
+          },
+          {
+            "event": "DISTURBANCE IN ATTENTION",
+            "reports": 147
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 146
+          },
+          {
+            "event": "TIC",
+            "reports": 141
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 135
+          },
+          {
+            "event": "AGITATION",
+            "reports": 131
+          },
+          {
+            "event": "FEELING ABNORMAL",
+            "reports": 126
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 121
+          },
+          {
+            "event": "ABDOMINAL PAIN UPPER",
+            "reports": 118
+          },
+          {
+            "event": "ANGER",
+            "reports": 117
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lisdexamfetamine|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:lisdexamfetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lisdexamfetamine + event by 20121130",
+      "added_by": "literature",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 4 reports, ROR 1.35 (95% CI 0.50-3.59) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on lisdexamfetamine and priapism were found by 2012-11-30 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 4 reports, ROR 1.35 (95% CI 0.50-3.59), and reports were falling in recent years [E2][E3]. No PubMed papers on lisdexamfetamine and priapism were found by 2012-11-30 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned in the evidence provided."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

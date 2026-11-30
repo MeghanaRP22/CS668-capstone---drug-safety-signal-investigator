@@ -1,0 +1,357 @@
+{
+  "drug": "ondansetron",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 44,
+    "b": 7656,
+    "c": 11724,
+    "d": 3268837,
+    "prr": 1.5989477019057368,
+    "ror": 1.6023899300776088,
+    "ror_low": 1.1907851625743548,
+    "ror_high": 2.156269299210213,
+    "chi2": 9.870210397331379,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (5 -> 20 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v6",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120312): STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120312",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:162f2088-9fb1-47e7-b88c-45104be7e7bb:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ondansetron|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+      "kind": "faers",
+      "summary": "44 FAERS reports of ondansetron + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20121130; PRR 1.60, ROR 1.60 (95% CI 1.19-2.16), chi-square 9.9",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 44,
+        "b": 7656,
+        "c": 11724,
+        "d": 3268837,
+        "evidence_id": "FAERS:ondansetron|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+        "stats": {
+          "a": 44,
+          "b": 7656,
+          "c": 11724,
+          "d": 3268837,
+          "prr": 1.5989477019057368,
+          "ror": 1.6023899300776088,
+          "ror_low": 1.1907851625743548,
+          "ror_high": 2.156269299210213,
+          "chi2": 9.870210397331379,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ondansetron|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ondansetron + event up to 20121130 (last years: 2009: 1, 2010: 4, 2011: 5, 2012: 15)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 9
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 6
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          },
+          {
+            "year": 2012,
+            "reports": 15
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ondansetron|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:ondansetron|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for ondansetron by 20121130: NAUSEA (835), VOMITING (739), DIARRHOEA (515), PYREXIA (413), DYSPNOEA (401)",
+      "added_by": "data",
+      "data": {
+        "drug": "ondansetron",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 835
+          },
+          {
+            "event": "VOMITING",
+            "reports": 739
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 515
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 413
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 401
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 368
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 355
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 354
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 345
+          },
+          {
+            "event": "FEBRILE NEUTROPENIA",
+            "reports": 344
+          },
+          {
+            "event": "PAIN",
+            "reports": 326
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 310
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 308
+          },
+          {
+            "event": "DEATH",
+            "reports": 297
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 294
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 291
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 275
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 259
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 232
+          },
+          {
+            "event": "SEPSIS",
+            "reports": 216
+          }
+        ],
+        "evidence_id": "FAERS-TOP:ondansetron|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:8218517",
+      "kind": "literature",
+      "summary": "Ondansetron usage in HIV positive patients: a pilot study on the control of nausea and vomiting in patients on high dose co-trimoxazole for Pneumocystis carinii pneumonia. (International journal of STD & AIDS, 1993)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8218517",
+        "title": "Ondansetron usage in HIV positive patients: a pilot study on the control of nausea and vomiting in patients on high dose co-trimoxazole for Pneumocystis carinii pneumonia.",
+        "abstract": "This was an open, single centre study, to evaluate the safety and efficacy of ondansetron in the treatment of co-trimoxazole associated nausea and vomiting in AIDS patients. Sixteen patients presenting with their first episode of HIV-associated Pneumocystis carinii pneumonia (PCP) on high dose co-trimoxazole were given ondansetron 8 mg orally, every 8 h. Measurements were made from data recorded by each patient on diary cards. In this study 11 out of 16 (69%) patients on ondansetron experienced good control of emesis (2 or less emetic episodes) on their 'worst day' of therapy and 8 out of 16 (50%) of patients demonstrated good control of emesis throughout their treatment with co-trimoxazole. Good control of nausea (mild or none) was achieved in 7 out of 16 (47%) patients. A total of 7 patients were able to complete the full course of co-trimoxazole whilst on ondansetron. One serious adverse event (Stevens-Johnson syndrome) was reported and felt to be unrelated to ondansetron. If conventional anti-emetics fail to achieve control of symptoms or have unacceptable side effects, ondansetron may represent a possible alternative.",
+        "journal": "International journal of STD & AIDS",
+        "year": "1993",
+        "evidence_id": "PMID:8218517"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severe bullous dermatitis was not on the ondansetron label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 44 reports, ROR 1.60 (95% CI 1.19-2.16) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-11-30, PubMed listed 1 paper(s) mentioning ondansetron and severe bullous dermatitis; the 1 most recent are cited here without assessment [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Ondansetron was not mentioned on the label in force on 2012-11-30 [E1]. There were 44 reports of severe bullous dermatitis, with a relative odds ratio (ROR) of 1.60 (95% CI 1.19-2.16), and reports were rising in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: no mention of severe bullous dermatitis"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "ondansetron",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ondansetron",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,431 @@
+{
+  "drug": "methylphenidate",
+  "event": "nightmares",
+  "event_terms": [
+    "NIGHTMARE"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 57,
+    "b": 11206,
+    "c": 7904,
+    "d": 2621142,
+    "prr": 1.683340703733805,
+    "ror": 1.6868165577506555,
+    "ror_low": 1.2990593749801744,
+    "ror_high": 2.1903156655523883,
+    "chi2": 15.745924786160192,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (12 -> 18 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110713): NIGHTMARE NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110713",
+        "terms": [
+          {
+            "term": "NIGHTMARE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methylphenidate|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "57 FAERS reports of methylphenidate + NIGHTMARE by 20111231; PRR 1.68, ROR 1.69 (95% CI 1.30-2.19), chi-square 15.7",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 57,
+        "b": 11206,
+        "c": 7904,
+        "d": 2621142,
+        "evidence_id": "FAERS:methylphenidate|NIGHTMARE|20111231",
+        "stats": {
+          "a": 57,
+          "b": 11206,
+          "c": 7904,
+          "d": 2621142,
+          "prr": 1.683340703733805,
+          "ror": 1.6868165577506555,
+          "ror_low": 1.2990593749801744,
+          "ror_high": 2.1903156655523883,
+          "chi2": 15.745924786160192,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methylphenidate|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methylphenidate + event up to 20111231 (last years: 2008: 5, 2009: 7, 2010: 8, 2011: 10)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 7
+          },
+          {
+            "year": 2005,
+            "reports": 12
+          },
+          {
+            "year": 2006,
+            "reports": 5
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 5
+          },
+          {
+            "year": 2009,
+            "reports": 7
+          },
+          {
+            "year": 2010,
+            "reports": 8
+          },
+          {
+            "year": 2011,
+            "reports": 10
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methylphenidate|NIGHTMARE|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methylphenidate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for methylphenidate by 20111231: PRODUCT QUALITY ISSUE (1061), DRUG INEFFECTIVE (789), WRONG TECHNIQUE IN DRUG USAGE PROCESS (542), NO ADVERSE EVENT (529), HEADACHE (517)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 1061
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 789
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 542
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 529
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 517
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 495
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 474
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 467
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 451
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 443
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 419
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 396
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 387
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 375
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 358
+          },
+          {
+            "event": "VOMITING",
+            "reports": 357
+          },
+          {
+            "event": "APPLICATION SITE ERYTHEMA",
+            "reports": 350
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 320
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 311
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 291
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methylphenidate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:methylphenidate|NIGHTMARE|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for methylphenidate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:3332464",
+      "kind": "literature",
+      "summary": "Clinical neuropharmacology of sleep disorders. (Seminars in neurology, 1987)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "3332464",
+        "title": "Clinical neuropharmacology of sleep disorders.",
+        "abstract": "Within the context of the comprehensive treatment of sleep disorders, which includes medical, neurologic, psychiatric, and social interventions, use of medication is often indicated. Among the three benzodiazepine hypnotics that are available in the United States for the treatment of insomnia, flurazepam is effective for both sleep induction and maintenance, and it retains most of its efficacy over a 4-week period of nightly administration; temazepam is effective only for sleep maintenance, and triazolam improves both sleep induction and maintenance with initial but not with continued administration. Rebound phenomena are more frequent and intense with the more rapidly eliminated drug, triazolam, and to a lesser degree with temazepam. Also, with triazolam, certain behavioral side effects, such as amnesia and psychotic-like symptoms, have been reported. With flurazepam, which is a slowly eliminated benzodiazepine, daytime sedation is more frequent than with the other two drugs. When insomnia is secondary to major depression, antidepressant medication should be administered. Methylphenidate, amphetamines, or other stimulant medications are used for the symptomatic treatment of the sleepiness and sleep attacks of narcolepsy and hypersomnia. For cataplexy and the other two auxiliary symptoms of narcolepsy, imipramine or other tricyclics are the drugs of choice. Protriptyline and medroxyprogesterone have been used in treating mild cases of obstructive sleep apnea, but their efficacy is limited. Similarly, for the treatment of central sleep apnea, medroxyprogesterone and acetazolamide have shown only limited effects. Medication for patients with sleepwalking, night terrors, or nightmares should be prescribed judiciously, and primarily when treatment of an underlying psychiatric condition is desired. The neuropharmacology of sleep should also consider drugs that may cause sleep disorders. Medications with sleep disturbing effects include various antihypertensives, bronchodilators, and the energizing antidepressants. Withdrawal of REM-suppressant drugs, such as the barbiturates, may cause nightmares in association with a REM rebound. Occasionally, a drug or a combination of drugs may produce somnambulistic-like activity in some patients.",
+        "journal": "Seminars in neurology",
+        "year": "1987",
+        "evidence_id": "PMID:3332464"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:21909798",
+      "kind": "literature",
+      "summary": "A hidden Markov model to assess drug-induced sleep fragmentation in the telemetered rat. (Journal of pharmacokinetics and pharmacodynamics, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21909798",
+        "title": "A hidden Markov model to assess drug-induced sleep fragmentation in the telemetered rat.",
+        "abstract": "Drug-induced sleep fragmentation can cause sleep disturbances either via their intended pharmacological action or as a side effect. Examples of disturbances include excessive daytime sleepiness, insomnia and nightmares. Developing drugs without these side effects requires insight into the mechanisms leading to sleep disturbance. The characterization of the circadian sleep pattern by EEG following drug exposure has improved our understanding of these mechanisms and their translatability across species. The EEG shows frequent transitions between specific sleep states leading to multiple correlated sojourns in these states. We have developed a Markov model to consider the high correlation in the data and quantitatively compared sleep disturbance in telemetered rats induced by methylphenidate, which is known to disturb sleep, and of a new chemical entity (NCE). It was assumed that these drugs could either accelerate or decelerate the transitions between the sleep states. The difference in sleep disturbance of methylphenidate and the NCE were quantitated and different mechanisms of action on rebound sleep were identified. The estimated effect showed that both compounds induce sleep fragmentation with methylphenidate being fivefold more potent compared to the NCE.",
+        "journal": "Journal of pharmacokinetics and pharmacodynamics",
+        "year": "2011",
+        "evidence_id": "PMID:21909798"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:8807439",
+      "kind": "literature",
+      "summary": "Pindolol and methylphenidate in children with attention-deficit hyperactivity disorder. Clinical efficacy and side-effects. (Journal of child psychology and psychiatry, and allied disciplines, 1996)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "8807439",
+        "title": "Pindolol and methylphenidate in children with attention-deficit hyperactivity disorder. Clinical efficacy and side-effects.",
+        "abstract": "The purpose of this study was to examine the efficacy and side-effects of pindolol, a beta-blocker, in children with attention-deficit hyperactivity disorder (ADHD). Fifty-two ADHD children, 7-13 years old, participated in a prospective double-blind placebo-controlled comparison of pindolol and methylphenidate (MPH). Active treatment was pindolol and MPH: pindolol 20 mg b.i.d. or MPH 10 mg b.i.d. for 4 weeks. The outcome was assessed on the basis of the Abbreviated Conners Rating Scales (ACRS) completed by parents, teachers, and by a psychologist during psychological testing. Pindolol treatment was associated with a higher incidence of paraesthesias and with more intense nightmares and hallucinations than MPH or placebo treatment. These side-effects led to an interim change in design by ending pindolol treatment after 32 participants. Pindolol proved to be just as effective as MPH in decreasing hyperactivity and conduct problems at home, and hyperactivity problems at school. Pindolol, however, had less therapeutic effects than MPH during psychological testing, and failed to affect conduct problems in school. In sum, pindolol was modestly effective in the treatment of ADHD. Safety concerns on troubling side-effects clearly limit the use of it.",
+        "journal": "Journal of child psychology and psychiatry, and allied disciplines",
+        "year": "1996",
+        "evidence_id": "PMID:8807439"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:9310521",
+      "kind": "literature",
+      "summary": "Side effects of methylphenidate and dexamphetamine in children with attention deficit hyperactivity disorder: a double-blind, crossover trial. (Pediatrics, 1997)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9310521",
+        "title": "Side effects of methylphenidate and dexamphetamine in children with attention deficit hyperactivity disorder: a double-blind, crossover trial.",
+        "abstract": "To compare the side effect profiles of methylphenidate (MPH) and dexamphetamine (DEX) in children with attention deficit hyperactivity disorder (ADHD), as well as to determine which symptoms are genuine adverse effects of stimulant medication, as opposed to aspects of the child's underlying behavioral phenotype. Double-blind, crossover study. Pediatric teaching hospital ambulatory behavior clinic. A total of 125 children with ADHD with a mean age of 104.8 months. Subjects received DEX (0.15 mg/kg/dose) and MPH (0.3 mg/kg/dose) twice a day for 2 weeks each in a randomized order. The Barkley Side Effects Rating Scale (17 symptoms; 0 = absent, severity rated from 1 to 9) was completed by parents at baseline and at the completion of each trial fortnight. Subjects' parents reported a significantly greater mean number (8.19) and mean severity (4.08) of \"side effects\" before commencing the trial than during the MPH period (number 7.19; severity 3.24), but not the DEX period (number 7.64, severity 3.73). The mean severity (but not mean number) was greater on DEX than on MPH. DEX caused more severe insomnia and appetite suppression compared with the baseline rating. Appetite suppression was the only item rated more severe on MPH than at baseline. Six side effects were significantly more severe on DEX than MPH: insomnia, irritability, proneness to crying, anxiousness, sadness/unhappiness, and nightmares. None were more severe on MPH than DEX. Overall, both MPH and DEX were well tolerated by most subjects, with only four subjects discontinuing the trial period because of severe adverse effects (2 -1.6%- on each stimulant). Many symptoms commonly attributed to stimulant medication are actually preexisting characteristics of children with ADHD and improve with stimulant treatment. At the doses investigated, both DEX and MPH caused appetite suppression, and DEX caused insomnia. Negative emotional symptoms were more severe on DEX than MPH.",
+        "journal": "Pediatrics",
+        "year": "1997",
+        "evidence_id": "PMID:9310521"
+      }
+    },
+    {
+      "id": "E10",
+      "source_id": "PMID:19480234",
+      "kind": "literature",
+      "summary": "Sleep problems and disorders among adolescents with persistent and subthreshold attention-deficit/hyperactivity disorders. (Sleep, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19480234",
+        "title": "Sleep problems and disorders among adolescents with persistent and subthreshold attention-deficit/hyperactivity disorders.",
+        "abstract": "To investigate the sleep schedules, problems, and disorders among adolescents with persistent attention-deficit/hyperactivity disorder (ADHD) and those with partially remitted ADHD symptoms. A case-control study. National Taiwan University and schools in Taipei Patients or Participants: The sample included 281 adolescents (male, 85.4%; 145 with persistent ADHD, 136 with subthreshold ADHD), aged 11 to 17, who were diagnosed with ADHD, according to DSM-IV criteria, at the mean age of 6.7 years (SD = 3.0) and 185 unaffected control subjects. N/A. We conducted psychiatric interviews of participants and their mothers using the Chinese Kiddie-Schedule for Affective Disorders and Schizophrenia-Epidemiology version for making the diagnoses of ADHD, other psychiatric disorders, and sleep problems or disorders. We also collected the medication treatment data and parent and teacher reports of ADHD-related symptoms. Our results showed that adolescents with a childhood diagnosis of ADHD according to DSM-IV criteria, regardless of persistent ADHD, were more likely to have current and lifetime sleep problems and sleep disorders according to DSM-IV (insomnia, sleep terrors, nightmares, bruxism, and snoring). The presence of at least 1 psychiatric comorbid condition increased the risks for insomnia and nightmares. The use of methylphenidate was not associated with further increased risk of sleep problems, except bruxism. Our findings support a relationship between ADHD and sleep problems, which can be partially explained by the psychiatric comorbidities, but did not support a disturbed sleep schedule. Our study suggests that mental health professionals should screen for sleep problems and psychiatric comorbidities among adolescents with a childhood diagnosis of ADHD regardless of the severity of current ADHD symptoms.",
+        "journal": "Sleep",
+        "year": "2009",
+        "evidence_id": "PMID:19480234"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nightmares was not on the methylphenidate label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 57 reports, ROR 1.69 (95% CI 1.30-2.19) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 1 paper(s) reported nightmares as a possible side effect of methylphenidate: \"Side effects of methylphenidate and dexamphetamine in children with attention deficit hyperactivity disorder: a double-blind, crossover trial.\" (1997) [E9].",
+      "evidence_ids": [
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Methylphenidate was not mentioned on the label in force on 2011-12-31 [E1]. There were 57 reports of nightmares, with a relative odds ratio (ROR) of 1.69 (95% CI 1.30-2.19) [E2][E3]. One paper from 1997 suggested nightmares as a possible side effect of methylphenidate [E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "nightmares"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}
