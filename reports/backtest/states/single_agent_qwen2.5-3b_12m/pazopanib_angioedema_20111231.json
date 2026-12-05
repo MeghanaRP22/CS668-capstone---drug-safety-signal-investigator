@@ -1,0 +1,479 @@
+{
+  "drug": "pazopanib",
+  "event": "angioedema",
+  "event_terms": [
+    "ANGIOEDEMA",
+    "CIRCUMORAL OEDEMA",
+    "CONJUNCTIVAL OEDEMA",
+    "CORNEAL OEDEMA",
+    "EPIGLOTTIC OEDEMA",
+    "EYE OEDEMA",
+    "EYE SWELLING",
+    "EYELID OEDEMA",
+    "FACE OEDEMA",
+    "GINGIVAL OEDEMA",
+    "GINGIVAL SWELLING",
+    "OEDEMA MOUTH",
+    "OROPHARYNGEAL SWELLING",
+    "PALATAL OEDEMA",
+    "PERIORBITAL OEDEMA",
+    "PHARYNGEAL OEDEMA",
+    "SCLERAL OEDEMA",
+    "SWELLING FACE",
+    "SWOLLEN TONGUE",
+    "TONGUE OEDEMA",
+    "TRACHEAL OEDEMA",
+    "LARYNGEAL OEDEMA",
+    "LARYNGOTRACHEAL OEDEMA",
+    "LIP OEDEMA",
+    "LIP SWELLING"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:pazopanib|20111231",
+      "kind": "label",
+      "summary": "No label version for pazopanib was found in force on 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "ANGIOEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "CIRCUMORAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "CONJUNCTIVAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "CORNEAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "EPIGLOTTIC OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "EYE OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "EYE SWELLING",
+            "on_label": null
+          },
+          {
+            "term": "EYELID OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "FACE OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "GINGIVAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "GINGIVAL SWELLING",
+            "on_label": null
+          },
+          {
+            "term": "OEDEMA MOUTH",
+            "on_label": null
+          },
+          {
+            "term": "OROPHARYNGEAL SWELLING",
+            "on_label": null
+          },
+          {
+            "term": "PALATAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "PERIORBITAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "PHARYNGEAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "SCLERAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "SWELLING FACE",
+            "on_label": null
+          },
+          {
+            "term": "SWOLLEN TONGUE",
+            "on_label": null
+          },
+          {
+            "term": "TONGUE OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "TRACHEAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "LARYNGEAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "LARYNGOTRACHEAL OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "LIP OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "LIP SWELLING",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:pazopanib|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pazopanib|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of pazopanib + ANGIOEDEMA/CIRCUMORAL OEDEMA/CONJUNCTIVAL OEDEMA/CORNEAL OEDEMA/EPIGLOTTIC OEDEMA/EYE OEDEMA/EYE SWELLING/EYELID OEDEMA/FACE OEDEMA/GINGIVAL OEDEMA/GINGIVAL SWELLING/OEDEMA MOUTH/OROPHARYNGEAL SWELLING/PALATAL OEDEMA/PERIORBITAL OEDEMA/PHARYNGEAL OEDEMA/SCLERAL OEDEMA/SWELLING FACE/SWOLLEN TONGUE/TONGUE OEDEMA/TRACHEAL OEDEMA/LARYNGEAL OEDEMA/LARYNGOTRACHEAL OEDEMA/LIP OEDEMA/LIP SWELLING by 20111231; PRR 0.29, ROR 0.29 (95% CI 0.14-0.60), chi-square 12.3",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 1407,
+        "c": 44859,
+        "d": 2594036,
+        "evidence_id": "FAERS:pazopanib|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20111231",
+        "stats": {
+          "a": 7,
+          "b": 1407,
+          "c": 44859,
+          "d": 2594036,
+          "prr": 0.29121996998736854,
+          "ror": 0.2876937011813356,
+          "ror_low": 0.136891252444137,
+          "ror_high": 0.6046234819364495,
+          "chi2": 12.282176364538246,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pazopanib|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pazopanib + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 1, 2011: 6)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 6
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pazopanib|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:pazopanib|ANGIOEDEMA+CIRCUMORAL OEDEMA+CONJUNCTIVAL OEDEMA+CORNEAL OEDEMA+EPIGLOTTIC OEDEMA+EYE OEDEMA+EYE SWELLING+EYELID OEDEMA+FACE OEDEMA+GINGIVAL OEDEMA+GINGIVAL SWELLING+OEDEMA MOUTH+OROPHARYNGEAL SWELLING+PALATAL OEDEMA+PERIORBITAL OEDEMA+PHARYNGEAL OEDEMA+SCLERAL OEDEMA+SWELLING FACE+SWOLLEN TONGUE+TONGUE OEDEMA+TRACHEAL OEDEMA+LARYNGEAL OEDEMA+LARYNGOTRACHEAL OEDEMA+LIP OEDEMA+LIP SWELLING|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pazopanib + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Pazopanib reports of angioedema/circumoral oedema/conjunctival oedema/corneal oedema/epiglottic oedema/eye oedema/eyelid oedema/facial oedema/gingival oedema/gingival swelling/ophthalmic oedema/mouth/oropharyngeal swelling/palatal oedema/periorbital oedema/pharyngeal oedema/scleral oedema/swollen tongue/tongue oedema/tracheal oedema/laryngeal oedema/laryngotracheal oedema/lip oedema/lip swelling by 20111231 indicate a statistical signal with PRR 0.29, ROR 0.29 (95% CI 0.14-0.60), chi-square 12.3 [E2]. No relevant PubMed papers were found by 20111231 [E4]. Therefore, based on the evidence, pazopanib's angioedema side effect is a new signal not yet on the label [E1].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "ANGIOEDEMA",
+          "CIRCUMORAL OEDEMA",
+          "CONJUNCTIVAL OEDEMA",
+          "CORNEAL OEDEMA",
+          "EPIGLOTTIC OEDEMA",
+          "EYE OEDEMA",
+          "EYE SWELLING",
+          "EYELID OEDEMA",
+          "FACE OEDEMA",
+          "GINGIVAL OEDEMA",
+          "GINGIVAL SWELLING",
+          "OEDEMA MOUTH",
+          "OROPHARYNGEAL SWELLING",
+          "PALATAL OEDEMA",
+          "PERIORBITAL OEDEMA",
+          "PHARYNGEAL OEDEMA",
+          "SCLERAL OEDEMA",
+          "SWELLING FACE",
+          "SWOLLEN TONGUE",
+          "TONGUE OEDEMA",
+          "TRACHEAL OEDEMA",
+          "LARYNGEAL OEDEMA",
+          "LARYNGOTRACHEAL OEDEMA",
+          "LIP OEDEMA",
+          "LIP SWELLING"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

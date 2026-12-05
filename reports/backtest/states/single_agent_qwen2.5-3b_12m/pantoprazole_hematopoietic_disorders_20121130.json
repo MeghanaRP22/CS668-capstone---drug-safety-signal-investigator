@@ -1,0 +1,317 @@
+{
+  "drug": "pantoprazole",
+  "event": "hematopoietic disorders",
+  "event_terms": [
+    "AGRANULOCYTOSIS",
+    "APLASTIC ANAEMIA",
+    "BONE MARROW FAILURE",
+    "FEBRILE BONE MARROW APLASIA",
+    "FEBRILE NEUTROPENIA",
+    "NEUTROPENIC COLITIS",
+    "NEUTROPENIC INFECTION",
+    "NEUTROPENIC SEPSIS",
+    "PANCYTOPENIA",
+    "PANMYELOPATHY",
+    "PURE WHITE CELL APLASIA"
+  ],
+  "as_of": "20121130",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20121012): AGRANULOCYTOSIS NOT on the label; APLASTIC ANAEMIA NOT on the label; BONE MARROW FAILURE NOT on the label; FEBRILE BONE MARROW APLASIA NOT on the label; FEBRILE NEUTROPENIA NOT on the label; NEUTROPENIC COLITIS NOT on the label; NEUTROPENIC INFECTION NOT on the label; NEUTROPENIC SEPSIS NOT on the label; PANCYTOPENIA NOT on the label; PANMYELOPATHY NOT on the label; PURE WHITE CELL APLASIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20121012",
+        "terms": [
+          {
+            "term": "AGRANULOCYTOSIS",
+            "on_label": false
+          },
+          {
+            "term": "APLASTIC ANAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "BONE MARROW FAILURE",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE BONE MARROW APLASIA",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE NEUTROPENIA",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC COLITIS",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC INFECTION",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC SEPSIS",
+            "on_label": false
+          },
+          {
+            "term": "PANCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PANMYELOPATHY",
+            "on_label": false
+          },
+          {
+            "term": "PURE WHITE CELL APLASIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pantoprazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20121130",
+      "kind": "faers",
+      "summary": "946 FAERS reports of pantoprazole + AGRANULOCYTOSIS/APLASTIC ANAEMIA/BONE MARROW FAILURE/FEBRILE BONE MARROW APLASIA/FEBRILE NEUTROPENIA/NEUTROPENIC COLITIS/NEUTROPENIC INFECTION/NEUTROPENIC SEPSIS/PANCYTOPENIA/PANMYELOPATHY/PURE WHITE CELL APLASIA by 20121130; PRR 2.53, ROR 2.57 (95% CI 2.41-2.74), chi-square 858.5",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 946,
+        "b": 36165,
+        "c": 32774,
+        "d": 3218376,
+        "evidence_id": "FAERS:pantoprazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20121130",
+        "stats": {
+          "a": 946,
+          "b": 36165,
+          "c": 32774,
+          "d": 3218376,
+          "prr": 2.5286925972949916,
+          "ror": 2.568679966216354,
+          "ror_low": 2.405910087010357,
+          "ror_high": 2.742461908474822,
+          "chi2": 858.5267712513885,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pantoprazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pantoprazole + event up to 20121130 (last years: 2009: 130, 2010: 102, 2011: 137, 2012: 171)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 48
+          },
+          {
+            "year": 2005,
+            "reports": 103
+          },
+          {
+            "year": 2006,
+            "reports": 114
+          },
+          {
+            "year": 2007,
+            "reports": 67
+          },
+          {
+            "year": 2008,
+            "reports": 76
+          },
+          {
+            "year": 2009,
+            "reports": 130
+          },
+          {
+            "year": 2010,
+            "reports": 102
+          },
+          {
+            "year": 2011,
+            "reports": 137
+          },
+          {
+            "year": 2012,
+            "reports": 171
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pantoprazole|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:20586518",
+      "kind": "literature",
+      "summary": "Proton pump inhibitor-induced neutropenia: possible cross-reactivity between omeprazole and pantoprazole. (Clinical drug investigation, 2010)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "20586518",
+        "title": "Proton pump inhibitor-induced neutropenia: possible cross-reactivity between omeprazole and pantoprazole.",
+        "abstract": "Proton pump inhibitors (PPIs) are widely used drugs in the treatment or prophylaxis of peptic ulcer and gastro-oesophageal reflux disease. In addition to their well documented efficacy, these drugs are generally well tolerated with only rare serious adverse effects having been reported. Neutropenia and agranulocytosis are rare adverse events associated with PPI treatment. All previously published cases of isolated neutropenia have involved omeprazole, but leukopenia is labelled as a possible adverse effect in the summary of product characteristics of the other PPIs. In this report, we describe a case of omeprazole-induced neutropenia with further recurrence upon pantoprazole treatment. A 60-year-old man with chronic alcoholism and a medical history of pulmonary tuberculosis, untreated chronic C hepatitis, peripheral artery disease, chronic obstructive pulmonary disease and stable stage 3 chronic kidney disease was admitted with dehydration and malnutrition. Omeprazole 20 mg/day and sucralfate 3 g/day were started for diffuse gastritis on gastric endoscopy. While the patient's blood cell count had been within the normal range before this treatment, routine laboratory examination revealed moderate neutropenia (0.9 x 109/L) after 9 days of treatment. His blood cell count returned to the normal range after discontinuation of omeprazole and no further episodes of neutropenia were noted in the following months. One year later, oesophago-gastroscopy revealed a hiatal hernia with an extensive zone of Barrett's oesophagus. As the lesions did not improve with ranitidine and sucralfate therapy, the patient was started on pantoprazole 40 mg/day. His initial white blood cell count was normal, but moderate neutropenia (0.8 x 109/L) was again noted after only 2 days of pantoprazole treatment. Complete and further stable normalization was obtained within 3 days after replacement of pantoprazole with ranitidine. Toxic and immune-mediated mechanisms are the two commonly proposed mechanisms to explain the pathogenesis of drug-induced neutropenia. This report suggests that PPI-induced neutropenia is immune mediated and argues for a possible cross-reactivity between the two PPIs, as has already been described for PPI-induced hypersensitivity reactions. The report also indicates that patients with a history of neutropenia induced by one PPI may be at risk of recurrence of neutropenia if given another member of this drug class. In these patients, close haematological monitoring is proposed.",
+        "journal": "Clinical drug investigation",
+        "year": "2010",
+        "evidence_id": "PMID:20586518"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:19308886",
+      "kind": "literature",
+      "summary": "Cardiac left bundle branch block and pancytopenia in anorexia nervosa: higher risk with mirtazapine and pantoprazole? Case report. (Pharmacopsychiatry, 2009)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "19308886",
+        "title": "Cardiac left bundle branch block and pancytopenia in anorexia nervosa: higher risk with mirtazapine and pantoprazole? Case report.",
+        "abstract": "",
+        "journal": "Pharmacopsychiatry",
+        "year": "2009",
+        "evidence_id": "PMID:19308886"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The evidence [E1] shows that hematopoietic disorders such as agranulocytosis, aplastic anemia, bone marrow failure, febrile bone marrow aplasia, febrile neutropenia, neutropenic colitis, neutropenic infection, neutropenic sepsis, pancytopenia, panmyelopathy, and pure white cell aplasia are not listed on the label in force on 20121130. [E2] indicates 946 FAERS reports of pantoprazole associated with these hematopoietic disorders, with a PRR of 2.53 and ROR of 2.57, suggesting a statistical signal. [E4] provides information about possible cross-reactivity between omeprazole and pantoprazole, but does not directly address the specific hematopoietic disorders associated with pantoprazole. [E5] is about a different side effect and drug, and thus is not relevant to the current investigation.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

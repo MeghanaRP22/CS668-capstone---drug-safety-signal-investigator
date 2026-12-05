@@ -1,0 +1,671 @@
+{
+  "drug": "dalfampridine",
+  "event": "liver damage",
+  "event_terms": [
+    "BILIARY TRACT DISORDER",
+    "HEPATIC PAIN",
+    "HEPATORENAL SYNDROME",
+    "COMA HEPATIC",
+    "HEPATIC CONGESTION",
+    "HEPATIC NECROSIS",
+    "JAUNDICE",
+    "BILIRUBIN EXCRETION DISORDER",
+    "LIVER DISORDER",
+    "HEPATIC INFARCTION",
+    "LIVER FUNCTION TEST ABNORMAL",
+    "HEPATIC ENZYME INCREASED",
+    "HEPATITIS",
+    "HEPATOMEGALY",
+    "HEPATOTOXICITY",
+    "HEPATIC CIRRHOSIS",
+    "HEPATIC FIBROSIS",
+    "HEPATIC STEATOSIS",
+    "HEPATIC FAILURE",
+    "LIVER INJURY",
+    "HYPERBILIRUBINAEMIA",
+    "ICTERUS INDEX INCREASED",
+    "JAUNDICE HEPATOCELLULAR",
+    "MIXED LIVER INJURY",
+    "OCULAR ICTERUS",
+    "YELLOW SKIN",
+    "ALANINE AMINOTRANSFERASE ABNORMAL",
+    "ALANINE AMINOTRANSFERASE INCREASED",
+    "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+    "ASPARTATE AMINOTRANSFERASE INCREASED",
+    "BILIRUBIN CONJUGATED ABNORMAL",
+    "BILIRUBIN CONJUGATED INCREASED",
+    "BIOPSY LIVER ABNORMAL",
+    "BLOOD BILIRUBIN ABNORMAL",
+    "BLOOD BILIRUBIN INCREASED",
+    "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+    "HEPATIC ENZYME ABNORMAL",
+    "HEPATIC ENZYME DECREASED",
+    "HEPATIC FUNCTION ABNORMAL",
+    "HYPERTRANSAMINASAEMIA",
+    "TRANSAMINASES ABNORMAL"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:550eb76a-e4a6-4fa1-ad65-c0fd8b0ce783:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20100301): BILIARY TRACT DISORDER NOT on the label; HEPATIC PAIN NOT on the label; HEPATORENAL SYNDROME NOT on the label; COMA HEPATIC NOT on the label; HEPATIC CONGESTION NOT on the label; HEPATIC NECROSIS NOT on the label; JAUNDICE NOT on the label; BILIRUBIN EXCRETION DISORDER NOT on the label; LIVER DISORDER NOT on the label; HEPATIC INFARCTION NOT on the label; LIVER FUNCTION TEST ABNORMAL NOT on the label; HEPATIC ENZYME INCREASED NOT on the label; HEPATITIS NOT on the label; HEPATOMEGALY NOT on the label; HEPATOTOXICITY NOT on the label; HEPATIC CIRRHOSIS NOT on the label; HEPATIC FIBROSIS NOT on the label; HEPATIC STEATOSIS NOT on the label; HEPATIC FAILURE NOT on the label; LIVER INJURY NOT on the label; HYPERBILIRUBINAEMIA NOT on the label; ICTERUS INDEX INCREASED NOT on the label; JAUNDICE HEPATOCELLULAR NOT on the label; MIXED LIVER INJURY NOT on the label; OCULAR ICTERUS NOT on the label; YELLOW SKIN NOT on the label; ALANINE AMINOTRANSFERASE ABNORMAL NOT on the label; ALANINE AMINOTRANSFERASE INCREASED NOT on the label; ASPARTATE AMINOTRANSFERASE ABNORMAL NOT on the label; ASPARTATE AMINOTRANSFERASE INCREASED NOT on the label; BILIRUBIN CONJUGATED ABNORMAL NOT on the label; BILIRUBIN CONJUGATED INCREASED NOT on the label; BIOPSY LIVER ABNORMAL NOT on the label; BLOOD BILIRUBIN ABNORMAL NOT on the label; BLOOD BILIRUBIN INCREASED NOT on the label; BLOOD BILIRUBIN UNCONJUGATED INCREASED NOT on the label; HEPATIC ENZYME ABNORMAL NOT on the label; HEPATIC ENZYME DECREASED NOT on the label; HEPATIC FUNCTION ABNORMAL NOT on the label; HYPERTRANSAMINASAEMIA NOT on the label; TRANSAMINASES ABNORMAL NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dalfampridine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100301",
+        "terms": [
+          {
+            "term": "BILIARY TRACT DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC PAIN",
+            "on_label": false
+          },
+          {
+            "term": "HEPATORENAL SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "COMA HEPATIC",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC CONGESTION",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC NECROSIS",
+            "on_label": false
+          },
+          {
+            "term": "JAUNDICE",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN EXCRETION DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "LIVER DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC INFARCTION",
+            "on_label": false
+          },
+          {
+            "term": "LIVER FUNCTION TEST ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATITIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATOMEGALY",
+            "on_label": false
+          },
+          {
+            "term": "HEPATOTOXICITY",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC CIRRHOSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FIBROSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC STEATOSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FAILURE",
+            "on_label": false
+          },
+          {
+            "term": "LIVER INJURY",
+            "on_label": false
+          },
+          {
+            "term": "HYPERBILIRUBINAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "ICTERUS INDEX INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "JAUNDICE HEPATOCELLULAR",
+            "on_label": false
+          },
+          {
+            "term": "MIXED LIVER INJURY",
+            "on_label": false
+          },
+          {
+            "term": "OCULAR ICTERUS",
+            "on_label": false
+          },
+          {
+            "term": "YELLOW SKIN",
+            "on_label": false
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BIOPSY LIVER ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FUNCTION ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HYPERTRANSAMINASAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "TRANSAMINASES ABNORMAL",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:550eb76a-e4a6-4fa1-ad65-c0fd8b0ce783:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dalfampridine|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "21 FAERS reports of dalfampridine + BILIARY TRACT DISORDER/HEPATIC PAIN/HEPATORENAL SYNDROME/COMA HEPATIC/HEPATIC CONGESTION/HEPATIC NECROSIS/JAUNDICE/BILIRUBIN EXCRETION DISORDER/LIVER DISORDER/HEPATIC INFARCTION/LIVER FUNCTION TEST ABNORMAL/HEPATIC ENZYME INCREASED/HEPATITIS/HEPATOMEGALY/HEPATOTOXICITY/HEPATIC CIRRHOSIS/HEPATIC FIBROSIS/HEPATIC STEATOSIS/HEPATIC FAILURE/LIVER INJURY/HYPERBILIRUBINAEMIA/ICTERUS INDEX INCREASED/JAUNDICE HEPATOCELLULAR/MIXED LIVER INJURY/OCULAR ICTERUS/YELLOW SKIN/ALANINE AMINOTRANSFERASE ABNORMAL/ALANINE AMINOTRANSFERASE INCREASED/ASPARTATE AMINOTRANSFERASE ABNORMAL/ASPARTATE AMINOTRANSFERASE INCREASED/BILIRUBIN CONJUGATED ABNORMAL/BILIRUBIN CONJUGATED INCREASED/BIOPSY LIVER ABNORMAL/BLOOD BILIRUBIN ABNORMAL/BLOOD BILIRUBIN INCREASED/BLOOD BILIRUBIN UNCONJUGATED INCREASED/HEPATIC ENZYME ABNORMAL/HEPATIC ENZYME DECREASED/HEPATIC FUNCTION ABNORMAL/HYPERTRANSAMINASAEMIA/TRANSAMINASES ABNORMAL by 20111231; PRR 0.42, ROR 0.42 (95% CI 0.27-0.64), chi-square 16.9",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 21,
+        "b": 1513,
+        "c": 85122,
+        "d": 2553653,
+        "evidence_id": "FAERS:dalfampridine|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20111231",
+        "stats": {
+          "a": 21,
+          "b": 1513,
+          "c": 85122,
+          "d": 2553653,
+          "prr": 0.42437957827046424,
+          "ror": 0.4163901342147338,
+          "ror_low": 0.27067083264434505,
+          "ror_high": 0.6405593915587577,
+          "chi2": 16.938139735987026,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dalfampridine|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dalfampridine + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 3, 2011: 18)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 18
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dalfampridine|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:dalfampridine|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dalfampridine + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Dalfampridine's label in force on 20111231 does not list liver damage. However, 18 FAERS reports of liver damage associated with dalfampridine were found by 20111231, which meets the statistical signal criteria with a PRR of 0.42 and a chi-square value of 16.9. No relevant PubMed papers were found by 20111231, indicating insufficient evidence to confirm a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dalfampridine",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

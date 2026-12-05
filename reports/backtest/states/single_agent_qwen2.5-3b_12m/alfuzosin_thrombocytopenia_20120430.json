@@ -1,0 +1,269 @@
+{
+  "drug": "alfuzosin",
+  "event": "thrombocytopenia",
+  "event_terms": [
+    "THROMBOCYTOPENIA",
+    "PLATELET COUNT DECREASED",
+    "PLATELET PRODUCTION DECREASED",
+    "PLATELET DESTRUCTION INCREASED",
+    "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+    "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+    "AUTOIMMUNE THROMBOCYTOPENIA",
+    "THROMBOCYTOPENIC PURPURA"
+  ],
+  "as_of": "20120430",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:d2af616e-673a-4fdd-ace8-db2d0f154604:v6",
+      "kind": "label",
+      "summary": "Label in force on 20120430 (published 20111125): THROMBOCYTOPENIA NOT on the label; PLATELET COUNT DECREASED NOT on the label; PLATELET PRODUCTION DECREASED NOT on the label; PLATELET DESTRUCTION INCREASED NOT on the label; THROMBOTIC THROMBOCYTOPENIC PURPURA NOT on the label; IDIOPATHIC THROMBOCYTOPENIC PURPURA NOT on the label; AUTOIMMUNE THROMBOCYTOPENIA NOT on the label; THROMBOCYTOPENIC PURPURA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "alfuzosin",
+        "as_of_used": "20120430",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111125",
+        "terms": [
+          {
+            "term": "THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET COUNT DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET PRODUCTION DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET DESTRUCTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "AUTOIMMUNE THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:d2af616e-673a-4fdd-ace8-db2d0f154604:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:alfuzosin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120430",
+      "kind": "faers",
+      "summary": "36 FAERS reports of alfuzosin + THROMBOCYTOPENIA/PLATELET COUNT DECREASED/PLATELET PRODUCTION DECREASED/PLATELET DESTRUCTION INCREASED/THROMBOTIC THROMBOCYTOPENIC PURPURA/IDIOPATHIC THROMBOCYTOPENIC PURPURA/AUTOIMMUNE THROMBOCYTOPENIA/THROMBOCYTOPENIC PURPURA by 20120430; PRR 1.18, ROR 1.18 (95% CI 0.85-1.64), chi-square 1.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120430",
+        "clamped": false,
+        "a": 36,
+        "b": 2079,
+        "c": 41490,
+        "d": 2830704,
+        "evidence_id": "FAERS:alfuzosin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120430",
+        "stats": {
+          "a": 36,
+          "b": 2079,
+          "c": 41490,
+          "d": 2830704,
+          "prr": 1.178317872032738,
+          "ror": 1.1814056273926121,
+          "ror_low": 0.8496588102945788,
+          "ror_high": 1.6426820266255253,
+          "chi2": 0.9848571994739291,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:alfuzosin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120430",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of alfuzosin + event up to 20120430 (last years: 2009: 2, 2010: 6, 2011: 12, 2012: 6)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120430",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 6
+          },
+          {
+            "year": 2011,
+            "reports": 12
+          },
+          {
+            "year": 2012,
+            "reports": 6
+          }
+        ],
+        "evidence_id": "FAERS-TREND:alfuzosin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120430"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:21341561",
+      "kind": "literature",
+      "summary": "Alfuzosin induced thrombocytopenia after treatment for benign prostatic hyperplasia. (Archivio italiano di urologia, andrologia : organo ufficiale [di] Societa italiana di ecografia urologica e nefrologica, 2010)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "21341561",
+        "title": "Alfuzosin induced thrombocytopenia after treatment for benign prostatic hyperplasia.",
+        "abstract": "We report on 1 case of alfuzosin induced thrombocytopenia after treatment for benign prostatic hyperplasia. This side effect has been recognized 3 months after the alfuzosin treatment. The diagnosis was made by complete blood count (CBC). Peripheral blood smear of the patient was referred to an hematologist to exclude pseudothrombocytopenia and review of the peripheral smear confirmed the decreased platelets with no clumping. Manual count of platelets was similar to the result of complete blood count. After cessation of alfuzosin treatment thrombocytopenia improved and thrombocyte count reached to normal on week 2 following the discontinuation of treatment. Recovery of thrombocytopenia after discontinuation of alfuzosin treatment and recurrent depletion of platelet count after initiation of alfuzosin, supports our thoughts about drug-induced thrombocytopenia (DITP) caused by alfuzosin. The patient was prescribed different alfa blocker and he faced no problem.",
+        "journal": "Archivio italiano di urologia, andrologia : organo ufficiale [di] Societa italiana di ecografia urologica e nefrologica",
+        "year": "2010",
+        "evidence_id": "PMID:21341561"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The evidence from [E1] shows that thrombocytopenia is not listed on the label in force on 20120430. [E2] indicates 36 FAERS reports of alfuzosin associated with thrombocytopenia, [E2] also shows a PRR of 1.18 and ROR of 1.18, both of which are below the threshold for a statistical signal. [E4] provides a case study of alfuzosin-induced thrombocytopenia, suggesting this side effect may be possible but not yet confirmed by the label. Therefore, based on the evidence, this is a new signal of thrombocytopenia for alfuzosin.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "alfuzosin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,240 @@
+{
+  "drug": "lacosamide",
+  "event": "bradycardia",
+  "event_terms": [
+    "BRADYARRHYTHMIA",
+    "HEART RATE DECREASED",
+    "SINUS BRADYCARDIA",
+    "BRADYCARDIA"
+  ],
+  "as_of": "20120131",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v9",
+      "kind": "label",
+      "summary": "Label in force on 20120131 (published 20120111): BRADYARRHYTHMIA NOT on the label; HEART RATE DECREASED NOT on the label; SINUS BRADYCARDIA NOT on the label; BRADYCARDIA ON the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lacosamide",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120111",
+        "terms": [
+          {
+            "term": "BRADYARRHYTHMIA",
+            "on_label": false
+          },
+          {
+            "term": "HEART RATE DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "SINUS BRADYCARDIA",
+            "on_label": false
+          },
+          {
+            "term": "BRADYCARDIA",
+            "on_label": true
+          }
+        ],
+        "evidence_id": "LABEL:9e79b42c-38a3-4b2c-a196-a5a1948250e2:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lacosamide|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20120131",
+      "kind": "faers",
+      "summary": "32 FAERS reports of lacosamide + BRADYARRHYTHMIA/HEART RATE DECREASED/SINUS BRADYCARDIA/BRADYCARDIA by 20120131; PRR 2.37, ROR 2.39 (95% CI 1.69-3.40), chi-square 25.5",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "a": 32,
+        "b": 1860,
+        "c": 19320,
+        "d": 2687687,
+        "evidence_id": "FAERS:lacosamide|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20120131",
+        "stats": {
+          "a": 32,
+          "b": 1860,
+          "c": 19320,
+          "d": 2687687,
+          "prr": 2.3697967687856467,
+          "ror": 2.393363164807765,
+          "ror_low": 1.6870189228562853,
+          "ror_high": 3.3954493106457098,
+          "chi2": 25.476871216753953,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lacosamide|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20120131",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lacosamide + event up to 20120131 (last years: 2009: 5, 2010: 11, 2011: 16, 2012: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 5
+          },
+          {
+            "year": 2010,
+            "reports": 11
+          },
+          {
+            "year": 2011,
+            "reports": 16
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lacosamide|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20120131"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:21801173",
+      "kind": "literature",
+      "summary": "Lacosamide-induced second-degree atrioventricular block in a patient with partial epilepsy. (Epilepsia, 2011)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "21801173",
+        "title": "Lacosamide-induced second-degree atrioventricular block in a patient with partial epilepsy.",
+        "abstract": "Dose-dependent PR interval prolongation has been reported in preclinical studies of lacosamide (LCM), a recently U.S. Food and Drug Administration (FDA)-approved antiepileptic drug (AED). Here we report a case of second-degree atrioventricular block (AV) block caused by the addition of LCM to other AEDs known to prolong the PR interval, resulting in hypotension and bradycardia, with consequent seizure exacerbation. The patient recovered completely after withdrawal of LCM. This case demonstrates the need for caution and interval cardiac testing when adding LCM to other AEDs known to prolong the PR interval.",
+        "journal": "Epilepsia",
+        "year": "2011",
+        "evidence_id": "PMID:21801173"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21093380",
+      "kind": "literature",
+      "summary": "Lacosamide in the treatment of acute recurrent seizures and periodic epileptiform patterns in critically ill patients. (Epilepsy & behavior : E&B, 2011)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "21093380",
+        "title": "Lacosamide in the treatment of acute recurrent seizures and periodic epileptiform patterns in critically ill patients.",
+        "abstract": "We investigated the safety, tolerability, and effectiveness of lacosamide (LCM) in patients with acute recurrent seizures or with periodic epileptiform activity captured during continuous EEG monitoring. A total of 17 patients received LCM; 12 patients received LCM as a second or third antiepileptic drug (AED), one patient as a fourth AED, and one patient as a fifth AED. No additional AEDs were introduced after LCM in 15 patients. Twelve patients responded to LCM with improvement in the seizures or periodic epileptiform activity. Two patients required further AED management or burst suppression. No adverse effects, including symptomatic bradycardia and allergic reactions, were seen for intravenous infusion dosages up to 300 mg. Eleven patients were eventually discharged on LCM. LCM is an important new AED in the add-on treatment of acute recurrent seizures and periodic epileptiform activity in critically ill patients.",
+        "journal": "Epilepsy & behavior : E&B",
+        "year": "2011",
+        "evidence_id": "PMID:21093380"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Lacosamide's label in force on 20120131 lists bradycardia, indicating it is already known to be a side effect of the drug [E1].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lacosamide",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "known",
+  "revisions": 0
+}

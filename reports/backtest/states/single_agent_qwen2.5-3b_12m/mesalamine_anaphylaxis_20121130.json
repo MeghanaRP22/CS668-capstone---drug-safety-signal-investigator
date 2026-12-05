@@ -1,0 +1,240 @@
+{
+  "drug": "mesalamine",
+  "event": "anaphylaxis",
+  "event_terms": [
+    "ANAPHYLACTIC REACTION",
+    "ANAPHYLACTIC SHOCK",
+    "ANAPHYLACTIC TRANSFUSION REACTION",
+    "KOUNIS SYNDROME"
+  ],
+  "as_of": "20121130",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v14",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120522): ANAPHYLACTIC REACTION NOT on the label; ANAPHYLACTIC SHOCK NOT on the label; ANAPHYLACTIC TRANSFUSION REACTION NOT on the label; KOUNIS SYNDROME NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120522",
+        "terms": [
+          {
+            "term": "ANAPHYLACTIC REACTION",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC SHOCK",
+            "on_label": false
+          },
+          {
+            "term": "ANAPHYLACTIC TRANSFUSION REACTION",
+            "on_label": false
+          },
+          {
+            "term": "KOUNIS SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:mesalamine|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20121130",
+      "kind": "faers",
+      "summary": "13 FAERS reports of mesalamine + ANAPHYLACTIC REACTION/ANAPHYLACTIC SHOCK/ANAPHYLACTIC TRANSFUSION REACTION/KOUNIS SYNDROME by 20121130; PRR 0.92, ROR 0.92 (95% CI 0.53-1.58), chi-square 0.1",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 13,
+        "b": 2894,
+        "c": 16031,
+        "d": 3269323,
+        "evidence_id": "FAERS:mesalamine|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20121130",
+        "stats": {
+          "a": 13,
+          "b": 2894,
+          "c": 16031,
+          "d": 3269323,
+          "prr": 0.9164734297371083,
+          "ror": 0.9160982239964665,
+          "ror_low": 0.5311672052845091,
+          "ror_high": 1.579984508945653,
+          "chi2": 0.09936762676506024,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:mesalamine|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of mesalamine + event up to 20121130 (last years: 2009: 11, 2010: 6, 2011: 7, 2012: 6)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 12
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 5
+          },
+          {
+            "year": 2009,
+            "reports": 11
+          },
+          {
+            "year": 2010,
+            "reports": 6
+          },
+          {
+            "year": 2011,
+            "reports": 7
+          },
+          {
+            "year": 2012,
+            "reports": 6
+          }
+        ],
+        "evidence_id": "FAERS-TREND:mesalamine|ANAPHYLACTIC REACTION+ANAPHYLACTIC SHOCK+ANAPHYLACTIC TRANSFUSION REACTION+KOUNIS SYNDROME|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:19084925",
+      "kind": "literature",
+      "summary": "Mesalamine hypersensitivity and Kounis syndrome in a pediatric ulcerative colitis patient. (World journal of gastroenterology, 2008)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "19084925",
+        "title": "Mesalamine hypersensitivity and Kounis syndrome in a pediatric ulcerative colitis patient.",
+        "abstract": "5-aminosalicylic acid (mesalamine) rarely induces hypersensitivity reactions. If chest pain associated with atypical electrocardiographic changes are seen during its administration, one should always bear in mind type I variant of Kounis syndrome. This variant includes patients, of any age, with normal coronary arteries, without predisposing factors for coronary artery disease, in whom the acute release of inflammatory mediators from mast cells can induce either sudden coronary artery narrowing, without increase of cardiac enzymes and troponins, or coronary artery spasm that progresses to acute myocardial infarction, with elevated cardiac enzymes and troponins.",
+        "journal": "World journal of gastroenterology",
+        "year": "2008",
+        "evidence_id": "PMID:19084925"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:19141654",
+      "kind": "literature",
+      "summary": "Comment: Mesalamine-associated hypersensitivity myocarditis in ulcerative colitis and the Kounis syndrome. (The Annals of pharmacotherapy, 2009)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "19141654",
+        "title": "Comment: Mesalamine-associated hypersensitivity myocarditis in ulcerative colitis and the Kounis syndrome.",
+        "abstract": "",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "2009",
+        "evidence_id": "PMID:19141654"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Mesalamine is not listed on the label for anaphylaxis. While there are FAERS reports of anaphylaxis associated with mesalamine, the statistical signal is not strong enough (PRR 0.92, ROR 0.92, chi-square 0.1) and there is no relevant paper specifically discussing mesalamine and anaphylaxis. Therefore, there is insufficient evidence to classify this as a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "ANAPHYLACTIC REACTION",
+          "ANAPHYLACTIC SHOCK",
+          "ANAPHYLACTIC TRANSFUSION REACTION",
+          "KOUNIS SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

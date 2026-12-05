@@ -7,9 +7,12 @@ label change, the SAME cut-off dates as the B1/B2 baselines), we run one system 
                   (all data time-locked to the cut-off through the MCP servers)
     qwen_alone  - B3: the same model with NO tools and NO data, answering from memory only
                   (measures what the model already "knows" - a leakage check)
+    single_agent- B4: the same model and the SAME time-locked tools, but one agent and one model
+                  call does everything (no code rule, no Critic) - see dsi.single_agent
 
 How an answer becomes a flag (so it is scored exactly like the baselines):
     agents      category == "new_signal"  -> flagged;  "known" / "insufficient_evidence" -> not flagged
+    single_agent  same as agents
     qwen_alone  {"signal": true}          -> flagged;  false -> not flagged
 
 Outputs (one file per system + model + window, so base and fine-tuned runs never mix):
@@ -19,6 +22,7 @@ Outputs (one file per system + model + window, so base and fine-tuned runs never
 
 Run:  python scripts/backtest_agents.py --system agents --months 12
       python scripts/backtest_agents.py --system qwen_alone --months 12
+      python scripts/backtest_agents.py --system single_agent --months 12
       python scripts/backtest_agents.py --system agents --limit 2      (quick test)
 """
 from __future__ import annotations
@@ -33,12 +37,13 @@ from dsi import llm
 from dsi.baselines import event_terms
 from dsi.reference import DEFAULT_PATH, ReferencePair, load_harpaz
 
-SYSTEMS = ("agents", "qwen_alone")
+SYSTEMS = ("agents", "qwen_alone", "single_agent")
 OUT_DIR = Path("reports/backtest")
 BASELINE_CSV = Path("reports/baselines_harpaz.csv")
 FIELDS = ["drug", "event", "positive", "label_change", "months_before", "cutoff", "system", "model",
           "flag", "category", "finalized_by", "revisions", "label_status", "data_status", "literature_status",
           "label_model_ok", "data_model_ok", "literature_model_labels", "literature_model_text",
+          "said_label_status", "label_correct", "reports_signal", "relevant_papers", "report_ok", "report_problems",
           "reason", "seconds", "note", "error"]
 
 B3_SYSTEM = (
@@ -138,6 +143,32 @@ def run_agents(pair: ReferencePair, months: int, definition: str = "narrow", ask
             "literature_model_text": "" if "used_model_text" not in lit else int(bool(lit["used_model_text"]))}
 
 
+def run_single_agent(pair: ReferencePair, months: int, definition: str = "narrow", ask_json=llm.ask_json,
+                     make_box=None, save_dir: Path | None = None) -> dict:
+    """B4: one agent, the same time-locked tools, one model call (dsi.single_agent)."""
+    from dsi import single_agent
+    from dsi.state import InvestigationState
+
+    row = base_row(pair, months, "single_agent")
+    terms = event_terms(pair, definition)
+    if not terms:
+        return {**row, "note": "no MedDRA terms for this event"}
+    if make_box is None:
+        from dsi.agents.tools import ToolBox
+        make_box = ToolBox
+
+    inv = InvestigationState(drug=pair.drug, event=pair.event, event_terms=terms, as_of=row["cutoff"])
+    with make_box(inv) as box:
+        try:
+            result = single_agent.investigate(inv, box, ask_json)
+        except llm.LLMError as exc:
+            return {**row, "error": f"LLMError: {exc}"}
+    if save_dir:
+        save_dir.mkdir(parents=True, exist_ok=True)
+        inv.save(save_dir / f"{pair.drug}_{pair.event}_{row['cutoff']}.json".replace(" ", "_").replace("/", "-"))
+    return {**row, **result}
+
+
 def _agent_of(system: str | None) -> str:
     """Which agent sent this question, from the start of its system prompt ("You are the Label agent...")."""
     m = re.search(r"you are (?:the |a )?(label|data|literature|supervisor|critic)\b", (system or "").lower())
@@ -179,6 +210,16 @@ def model_rates(rows: list[dict]) -> dict:
     return out
 
 
+def single_agent_rates(rows: list[dict]) -> dict:
+    """B4 only: how often the one model read the label right, and how often its report would pass
+    the Critic's code checks (citations, numbers, causal words)."""
+    out = {}
+    for col in ("label_correct", "report_ok"):
+        vals = [int(r[col]) for r in rows if str(r.get(col, "")) in ("0", "1")]
+        out[col] = {"n": len(vals), "share": round(sum(vals) / len(vals), 3) if vals else None}
+    return out
+
+
 def read_rows(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -192,7 +233,8 @@ def summarise(path: Path, months: int) -> dict:
                "errors": sum(bool(r.get("error")) for r in rows),
                "all_scored": confusion(rows),
                "same_pairs_as_baselines": confusion(rows, comparable_keys(months)),
-               "model_rates": model_rates(rows)}
+               "model_rates": model_rates(rows),
+               "single_agent_checks": single_agent_rates(rows)}
     path.with_name(path.stem + "_summary.json").write_text(json.dumps(summary, indent=2))
     return summary
 
@@ -218,6 +260,9 @@ def main(system: str, months: int = 12, limit: int | None = None, definition: st
                 if system == "agents":
                     row = run_agents(pair, months, definition,
                                      save_dir=OUT_DIR / "states" / f"agents_{llm.model_name().replace(':', '-')}_{months}m")
+                elif system == "single_agent":
+                    row = run_single_agent(pair, months, definition,
+                                           save_dir=OUT_DIR / "states" / f"single_agent_{llm.model_name().replace(':', '-')}_{months}m")
                 else:
                     row = run_qwen_alone(pair, months)
             except Exception as exc:  # noqa: BLE001 - one failing pair must not stop the run
@@ -235,6 +280,9 @@ def main(system: str, months: int = 12, limit: int | None = None, definition: st
         m = s[name]
         print(f"  {name:25} scored={m['scored']:3}  TP={m['tp']} FN={m['fn']} FP={m['fp']} TN={m['tn']}  "
               f"sensitivity={m['sensitivity']}  specificity={m['specificity']}")
+    if system == "single_agent":
+        print("  single agent:", {k: v["share"] for k, v in s["single_agent_checks"].items()},
+              "(label read correctly, report passes the Critic's code checks)")
     if system == "agents":
         print("  model accepted (no code correction):",
               {k: v.get("model_accepted", v.get("share")) for k, v in s["model_rates"].items()})

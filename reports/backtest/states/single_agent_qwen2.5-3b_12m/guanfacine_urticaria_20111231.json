@@ -1,0 +1,395 @@
+{
+  "drug": "guanfacine",
+  "event": "urticaria",
+  "event_terms": [
+    "URTICARIA",
+    "URTICARIA PIGMENTOSA",
+    "URTICARIA CHOLINERGIC",
+    "IDIOPATHIC URTICARIA",
+    "URTICARIA VIBRATORY",
+    "COLD URTICARIA",
+    "URTICARIA VESICULOSA",
+    "URTICARIA THERMAL",
+    "URTICARIA CONTACT",
+    "URTICARIA AQUAGENIC",
+    "URTICARIA CHRONIC",
+    "URTICARIA PAPULAR",
+    "SOLAR URTICARIA",
+    "URTICARIA PHYSICAL",
+    "INJECTION SITE URTICARIA",
+    "CHRONIC SPONTANEOUS URTICARIA",
+    "HAEMORRHAGIC URTICARIA",
+    "URTICARIA PRESSURE"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:a81b956b-f004-4426-ba20-375ccf21eb71:v6",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20101004): URTICARIA NOT on the label; URTICARIA PIGMENTOSA NOT on the label; URTICARIA CHOLINERGIC NOT on the label; IDIOPATHIC URTICARIA NOT on the label; URTICARIA VIBRATORY NOT on the label; COLD URTICARIA NOT on the label; URTICARIA VESICULOSA NOT on the label; URTICARIA THERMAL NOT on the label; URTICARIA CONTACT NOT on the label; URTICARIA AQUAGENIC NOT on the label; URTICARIA CHRONIC NOT on the label; URTICARIA PAPULAR NOT on the label; SOLAR URTICARIA NOT on the label; URTICARIA PHYSICAL NOT on the label; INJECTION SITE URTICARIA NOT on the label; CHRONIC SPONTANEOUS URTICARIA NOT on the label; HAEMORRHAGIC URTICARIA NOT on the label; URTICARIA PRESSURE NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "guanfacine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101004",
+        "terms": [
+          {
+            "term": "URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PIGMENTOSA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CHOLINERGIC",
+            "on_label": false
+          },
+          {
+            "term": "IDIOPATHIC URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA VIBRATORY",
+            "on_label": false
+          },
+          {
+            "term": "COLD URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA VESICULOSA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA THERMAL",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CONTACT",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA AQUAGENIC",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA CHRONIC",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PAPULAR",
+            "on_label": false
+          },
+          {
+            "term": "SOLAR URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PHYSICAL",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "CHRONIC SPONTANEOUS URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "HAEMORRHAGIC URTICARIA",
+            "on_label": false
+          },
+          {
+            "term": "URTICARIA PRESSURE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:a81b956b-f004-4426-ba20-375ccf21eb71:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:guanfacine|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20111231",
+      "kind": "faers",
+      "summary": "3 FAERS reports of guanfacine + URTICARIA/URTICARIA PIGMENTOSA/URTICARIA CHOLINERGIC/IDIOPATHIC URTICARIA/URTICARIA VIBRATORY/COLD URTICARIA/URTICARIA VESICULOSA/URTICARIA THERMAL/URTICARIA CONTACT/URTICARIA AQUAGENIC/URTICARIA CHRONIC/URTICARIA PAPULAR/SOLAR URTICARIA/URTICARIA PHYSICAL/INJECTION SITE URTICARIA/CHRONIC SPONTANEOUS URTICARIA/HAEMORRHAGIC URTICARIA/URTICARIA PRESSURE by 20111231; PRR 0.60, ROR 0.60 (95% CI 0.19-1.86), chi-square 0.8",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 3,
+        "b": 473,
+        "c": 27759,
+        "d": 2612074,
+        "evidence_id": "FAERS:guanfacine|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20111231",
+        "stats": {
+          "a": 3,
+          "b": 473,
+          "c": 27759,
+          "d": 2612074,
+          "prr": 0.5993588724801496,
+          "ror": 0.5968178082464084,
+          "ror_low": 0.19178229091280802,
+          "ror_high": 1.8572700041527075,
+          "chi2": 0.8118748455086848,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:guanfacine|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of guanfacine + event up to 20111231 (last years: 2008: 0, 2009: 1, 2010: 1, 2011: 1)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:guanfacine|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:guanfacine|URTICARIA+URTICARIA PIGMENTOSA+URTICARIA CHOLINERGIC+IDIOPATHIC URTICARIA+URTICARIA VIBRATORY+COLD URTICARIA+URTICARIA VESICULOSA+URTICARIA THERMAL+URTICARIA CONTACT+URTICARIA AQUAGENIC+URTICARIA CHRONIC+URTICARIA PAPULAR+SOLAR URTICARIA+URTICARIA PHYSICAL+INJECTION SITE URTICARIA+CHRONIC SPONTANEOUS URTICARIA+HAEMORRHAGIC URTICARIA+URTICARIA PRESSURE|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for guanfacine + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Guanfacine is not listed on the label for any type of urticaria. However, there are 3 FAERS reports of guanfacine associated with urticaria by 20111231, which meets the criteria for a statistical signal (PRR 0.60, ROR 0.60, chi-square 0.8). No relevant PubMed papers were found by 20111231, indicating insufficient evidence to confirm this as a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "URTICARIA",
+          "URTICARIA PIGMENTOSA",
+          "URTICARIA CHOLINERGIC",
+          "IDIOPATHIC URTICARIA",
+          "URTICARIA VIBRATORY",
+          "COLD URTICARIA",
+          "URTICARIA VESICULOSA",
+          "URTICARIA THERMAL",
+          "URTICARIA CONTACT",
+          "URTICARIA AQUAGENIC",
+          "URTICARIA CHRONIC",
+          "URTICARIA PAPULAR",
+          "SOLAR URTICARIA",
+          "URTICARIA PHYSICAL",
+          "INJECTION SITE URTICARIA",
+          "CHRONIC SPONTANEOUS URTICARIA",
+          "HAEMORRHAGIC URTICARIA",
+          "URTICARIA PRESSURE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

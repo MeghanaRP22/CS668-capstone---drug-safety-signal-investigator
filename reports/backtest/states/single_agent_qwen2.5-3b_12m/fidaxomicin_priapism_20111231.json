@@ -1,0 +1,215 @@
+{
+  "drug": "fidaxomicin",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110615): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "fidaxomicin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110615",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:fidaxomicin|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of fidaxomicin + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 1,
+        "c": 2364,
+        "d": 2637944,
+        "evidence_id": "FAERS:fidaxomicin|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+        "stats": {
+          "a": 0,
+          "b": 1,
+          "c": 2364,
+          "d": 2637944,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.0008961524578223154,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:fidaxomicin|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of fidaxomicin + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:fidaxomicin|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:fidaxomicin|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fidaxomicin + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Fidaxomicin's label does not list priapism or erection increased as side effects [E1]. There are no FAERS reports of priapism with fidaxomicin [E2], and no relevant PubMed papers found [E4]. Therefore, there is insufficient evidence to determine if this is a new signal or already known.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,284 @@
+{
+  "drug": "rosuvastatin",
+  "event": "thrombocytopenia",
+  "event_terms": [
+    "THROMBOCYTOPENIA",
+    "PLATELET COUNT DECREASED",
+    "PLATELET PRODUCTION DECREASED",
+    "PLATELET DESTRUCTION INCREASED",
+    "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+    "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+    "AUTOIMMUNE THROMBOCYTOPENIA",
+    "THROMBOCYTOPENIC PURPURA"
+  ],
+  "as_of": "20120731",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:rosuvastatin|20120731",
+      "kind": "label",
+      "summary": "No label version for rosuvastatin was found in force on 20120731",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "rosuvastatin",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "THROMBOCYTOPENIA",
+            "on_label": null
+          },
+          {
+            "term": "PLATELET COUNT DECREASED",
+            "on_label": null
+          },
+          {
+            "term": "PLATELET PRODUCTION DECREASED",
+            "on_label": null
+          },
+          {
+            "term": "PLATELET DESTRUCTION INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+            "on_label": null
+          },
+          {
+            "term": "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+            "on_label": null
+          },
+          {
+            "term": "AUTOIMMUNE THROMBOCYTOPENIA",
+            "on_label": null
+          },
+          {
+            "term": "THROMBOCYTOPENIC PURPURA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:rosuvastatin|20120731"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:rosuvastatin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120731",
+      "kind": "faers",
+      "summary": "50 FAERS reports of rosuvastatin + THROMBOCYTOPENIA/PLATELET COUNT DECREASED/PLATELET PRODUCTION DECREASED/PLATELET DESTRUCTION INCREASED/THROMBOTIC THROMBOCYTOPENIC PURPURA/IDIOPATHIC THROMBOCYTOPENIC PURPURA/AUTOIMMUNE THROMBOCYTOPENIA/THROMBOCYTOPENIC PURPURA by 20120731; PRR 1.26, ROR 1.27 (95% CI 0.96-1.68), chi-square 2.8",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "a": 50,
+        "b": 2706,
+        "c": 43712,
+        "d": 2996716,
+        "evidence_id": "FAERS:rosuvastatin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120731",
+        "stats": {
+          "a": 50,
+          "b": 2706,
+          "c": 43712,
+          "d": 2996716,
+          "prr": 1.2618996992054603,
+          "ror": 1.266738939767276,
+          "ror_low": 0.9574818836669426,
+          "ror_high": 1.6758829267634345,
+          "chi2": 2.7542878223254266,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:rosuvastatin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120731",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of rosuvastatin + event up to 20120731 (last years: 2009: 49, 2010: 63, 2011: 85, 2012: 61)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 22
+          },
+          {
+            "year": 2005,
+            "reports": 18
+          },
+          {
+            "year": 2006,
+            "reports": 25
+          },
+          {
+            "year": 2007,
+            "reports": 19
+          },
+          {
+            "year": 2008,
+            "reports": 37
+          },
+          {
+            "year": 2009,
+            "reports": 49
+          },
+          {
+            "year": 2010,
+            "reports": 63
+          },
+          {
+            "year": 2011,
+            "reports": 85
+          },
+          {
+            "year": 2012,
+            "reports": 61
+          }
+        ],
+        "evidence_id": "FAERS-TREND:rosuvastatin|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20120731"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:20531065",
+      "kind": "literature",
+      "summary": "Rosuvastatin-induced thrombocytopenia. (Southern medical journal, 2010)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "20531065",
+        "title": "Rosuvastatin-induced thrombocytopenia.",
+        "abstract": "Rosuvastatin, a statin indicated for patients with primary hypercholesterolemia, mixed dyslipidemia and familial hypercholesterolemia, is well tolerated by most patients. Its most common adverse effects are gastrointestinal derangement, muscle aches and hepatitis. One rare complication of statin treatment is severe thrombocytopenia. The case of a 65-year-old patient who developed severe thrombocytopenia while on rosuvastatin is presented, in addition to a review of the literature.",
+        "journal": "Southern medical journal",
+        "year": "2010",
+        "evidence_id": "PMID:20531065"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:19411774",
+      "kind": "literature",
+      "summary": "[A case of a Korean adult affected by type B Niemann-Pick disease: secondary sea-blue histiocytosis and molecular characterization]. (The Korean journal of laboratory medicine, 2009)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "19411774",
+        "title": "[A case of a Korean adult affected by type B Niemann-Pick disease: secondary sea-blue histiocytosis and molecular characterization].",
+        "abstract": "Niemann-Pick disease (NPD) is an inherited metabolic disorder caused by a deficiency of the enzyme acid sphingomyelinase coded by SMPD1 gene. In contrast with type A NPD, a severe neurodegenerative disease of infancy, type B NPD patients have little or no neurodegeneration, and frequently survive into adulthood. Although over 100 mutations have been found within the SMPD1 gene causing NPD, there was only one report about SMPD1 mutation status of a Korean NPD patient. We report a case of a 32-yr-old female, who presented with thrombocytopenia without any neurologic involvement. Hepatosplenomegaly was detected by both physical examination and imaging studies, and a thoracic radiograph examination showed a pattern of interstitial lung disease. Biochemical tests revealed increased liver enzymes, cholesterol, triglyceride, and LDL-cholesterol, and decreased HDL-cholesterol. Sea-blue or foamy vacuolated histiocytes occurred in bone marrow and liver. Sequencing analysis of SMPD1 using genomic DNA from peripheral leukocytes identified a compound heterozygote of two mutations at exon 2: p.E246K and p.A357V. The former is a known mutation in an Italian patient, and the latter has not been reported yet. She has received oral rosuvastatin to treat hyperlipidemia at a dose of 10 mg per day for 4 months. This is the second report in which the mutation of SMPD1 gene was detected in a Korean NPD patient. The active genetic analysis of SMPD1 gene in patients with typical findings of type B NPD would enable us to facilitate diagnosis as well as to accumulate data on molecular characteristics of Korean NPD patients.",
+        "journal": "The Korean journal of laboratory medicine",
+        "year": "2009",
+        "evidence_id": "PMID:19411774"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "No label version for rosuvastatin was found [E1]. The statistical signal from FAERS reports is not strong enough [E2], and there is a relevant paper about rosuvastatin-induced thrombocytopenia [E4]. There is not enough evidence to determine if the side effect is already on the label or if it is a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

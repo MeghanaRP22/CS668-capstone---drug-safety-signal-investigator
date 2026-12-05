@@ -1,0 +1,195 @@
+{
+  "drug": "solifenacin",
+  "event": "atrial fibrillation",
+  "event_terms": [
+    "ATRIAL FIBRILLATION"
+  ],
+  "as_of": "20120930",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:solifenacin|20120930",
+      "kind": "label",
+      "summary": "No label version for solifenacin was found in force on 20120930",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "ATRIAL FIBRILLATION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:solifenacin|20120930"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:solifenacin|ATRIAL FIBRILLATION|20120930",
+      "kind": "faers",
+      "summary": "9 FAERS reports of solifenacin + ATRIAL FIBRILLATION by 20120930; PRR 7.70, ROR 8.05 (95% CI 4.12-15.73), chi-square 52.8",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 9,
+        "b": 174,
+        "c": 20172,
+        "d": 3139011,
+        "evidence_id": "FAERS:solifenacin|ATRIAL FIBRILLATION|20120930",
+        "stats": {
+          "a": 9,
+          "b": 174,
+          "c": 20172,
+          "d": 3139011,
+          "prr": 7.702243492846764,
+          "ror": 8.048911259718148,
+          "ror_low": 4.118038468459107,
+          "ror_high": 15.73199788273442,
+          "chi2": 52.80255962216369,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:solifenacin|ATRIAL FIBRILLATION|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of solifenacin + event up to 20120930 (last years: 2009: 6, 2010: 0, 2011: 3, 2012: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:solifenacin|ATRIAL FIBRILLATION|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:solifenacin|ATRIAL FIBRILLATION|20120930",
+      "kind": "literature",
+      "summary": "No PubMed papers found for solifenacin + event by 20120930",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": "20120930",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120930",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Solifenacin reports of atrial fibrillation have been observed, with a PRR of 7.70 and ROR of 8.05 (95% CI 4.12-15.73), indicating a statistical signal [E2]. No relevant PubMed papers were found, suggesting this is a new signal not yet reflected on the label [E1], [E2].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

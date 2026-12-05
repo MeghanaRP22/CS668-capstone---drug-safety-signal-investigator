@@ -1,0 +1,221 @@
+{
+  "drug": "mesalamine",
+  "event": "taste disorders",
+  "event_terms": [
+    "AGEUSIA",
+    "DYSGEUSIA",
+    "HYPOGEUSIA",
+    "HYPERGEUSIA"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111223): AGEUSIA NOT on the label; DYSGEUSIA NOT on the label; HYPOGEUSIA NOT on the label; HYPERGEUSIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111223",
+        "terms": [
+          {
+            "term": "AGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "DYSGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPOGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPERGEUSIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v10"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:mesalamine|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of mesalamine + AGEUSIA/DYSGEUSIA/HYPOGEUSIA/HYPERGEUSIA by 20111231; PRR 0.38, ROR 0.38 (95% CI 0.18-0.79), chi-square 7.2",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 2283,
+        "c": 21291,
+        "d": 2616728,
+        "evidence_id": "FAERS:mesalamine|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20111231",
+        "stats": {
+          "a": 7,
+          "b": 2283,
+          "c": 21291,
+          "d": 2616728,
+          "prr": 0.3787428273504252,
+          "ror": 0.37683796523542434,
+          "ror_low": 0.17942324435033832,
+          "ror_high": 0.7914629598687619,
+          "chi2": 7.189043735256552,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:mesalamine|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of mesalamine + event up to 20111231 (last years: 2008: 4, 2009: 3, 2010: 4, 2011: 6)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 3
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 6
+          }
+        ],
+        "evidence_id": "FAERS-TREND:mesalamine|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:17279300",
+      "kind": "literature",
+      "summary": "Combined ciprofloxacin and tinidazole therapy in the treatment of chronic refractory pouchitis. (Diseases of the colon and rectum, 2007)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "17279300",
+        "title": "Combined ciprofloxacin and tinidazole therapy in the treatment of chronic refractory pouchitis.",
+        "abstract": "Management of chronic refractory pouchitis, a common cause for pouch failure with pouch resection or diversion, is often challenging. The aim of this study was to assess the efficacy and safety of a combination therapy of ciprofloxacin and tinidazole in patients with chronic refractory pouchitis compared with mesalamine therapy. Sixteen consecutive ulcerative colitis patients with chronic refractory pouchitis (disease>4 weeks and failure to respond to>4 weeks of single-antibiotic therapy) were treated with a four-week course of ciprofloxacin 1 g/day and tinidazole 15 mg/kg/day. A historic cohort of ten consecutive patients with chronic refractory pouchitis treated with oral (4 g/day), enema (8 g/day), or suppository (1 g/day) mesalamine served as controls. The Pouchitis Disease Activity Index, clinical remission, clinical response, the Cleveland Global Quality of Life, the Irritable Bowel Syndrome-Quality of Life, and the Short Inflammatory Bowel Disease Questionnaires scores were calculated before and after therapy and compared between the two treatment groups. Patients taking ciprofloxacin and tinidazole had a significant reduction in the total Pouchitis Disease Activity Index scores and subscores and a significant improvement in quality-of-life scores (P < 0.002). For patients in the mesalamine group, there was a significant reduction in the total Pouchitis Disease Activity Index scores only. Patients in the antibiotic group had a greater reduction in the total Pouchitis Disease Activity Index scores and a greater improvement in the quality-of-life scores than those in the mesalamine group (P <or= 0.03). The rate of clinical remission and clinical response for the antibiotic group was 87.5 percent and 87.5 percent, respectively, and for the mesalamine group it was 50 percent and 50 percent, respectively (P = 0.069). Two patients in the antibiotic group (peripheral neuropathy and dysgeusia) developed adverse effects. Combination therapy with ciprofloxacin and tinidazole was generally well tolerated and was effective in treating patients with chronic refractory pouchitis.",
+        "journal": "Diseases of the colon and rectum",
+        "year": "2007",
+        "evidence_id": "PMID:17279300"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The mesalamine label does not list ageusia, dysgeusia, hypogeusia, or hypergeusia. There are 7 FAERS reports of these symptoms, but the PRR and ROR do not meet the criteria for a statistical signal. No relevant papers were found that discuss these symptoms specifically with mesalamine. Therefore, there is insufficient evidence to categorize this as a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}
