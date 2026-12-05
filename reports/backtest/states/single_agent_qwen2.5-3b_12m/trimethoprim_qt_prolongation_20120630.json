@@ -1,0 +1,270 @@
+{
+  "drug": "trimethoprim",
+  "event": "qt prolongation",
+  "event_terms": [
+    "LONG QT SYNDROME",
+    "ELECTROCARDIOGRAM QT PROLONGED",
+    "TORSADE DE POINTES",
+    "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+  ],
+  "as_of": "20120630",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5",
+      "kind": "label",
+      "summary": "Label in force on 20120630 (published 20100930): LONG QT SYNDROME NOT on the label; ELECTROCARDIOGRAM QT PROLONGED NOT on the label; TORSADE DE POINTES NOT on the label; ELECTROCARDIOGRAM QT INTERVAL ABNORMAL NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "trimethoprim",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100930",
+        "terms": [
+          {
+            "term": "LONG QT SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT PROLONGED",
+            "on_label": false
+          },
+          {
+            "term": "TORSADE DE POINTES",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:trimethoprim|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20120630",
+      "kind": "faers",
+      "summary": "76 FAERS reports of trimethoprim + LONG QT SYNDROME/ELECTROCARDIOGRAM QT PROLONGED/TORSADE DE POINTES/ELECTROCARDIOGRAM QT INTERVAL ABNORMAL by 20120630; PRR 1.97, ROR 1.97 (95% CI 1.57-2.47), chi-square 35.9",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 76,
+        "b": 15503,
+        "c": 7360,
+        "d": 2960391,
+        "evidence_id": "FAERS:trimethoprim|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20120630",
+        "stats": {
+          "a": 76,
+          "b": 15503,
+          "c": 7360,
+          "d": 2960391,
+          "prr": 1.9670874184032574,
+          "ror": 1.971828348790837,
+          "ror_low": 1.5721207688685022,
+          "ror_high": 2.4731605319949908,
+          "chi2": 35.85449987069912,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:trimethoprim|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of trimethoprim + event up to 20120630 (last years: 2009: 21, 2010: 13, 2011: 5, 2012: 3)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 9
+          },
+          {
+            "year": 2005,
+            "reports": 8
+          },
+          {
+            "year": 2006,
+            "reports": 5
+          },
+          {
+            "year": 2007,
+            "reports": 9
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 21
+          },
+          {
+            "year": 2010,
+            "reports": 13
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          },
+          {
+            "year": 2012,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:trimethoprim|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:11326815",
+      "kind": "literature",
+      "summary": "Dofetilide (Tikosyn): a new drug to control atrial fibrillation. (Cleveland Clinic journal of medicine, 2001)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "11326815",
+        "title": "Dofetilide (Tikosyn): a new drug to control atrial fibrillation.",
+        "abstract": "Dofetilide, a new class III antiarrhythmic agent, selectively blocks a specific cardiac potassium channel, IKr, increasing the effective refractory period of the myocyte and thereby terminating reentrant arrhythmias. Given orally, it appears to effectively convert atrial fibrillation and atrial flutter to sinus rhythm and maintain sinus rhythm after conversion in appropriately selected patients. This paper reviews the pharmacology of dofetilide, the evidence of its effectiveness, and the appropriate precautions in using it. Dofetilide is generally well tolerated but like other class III drugs can cause torsades de pointes. The risk is dose-dependent and can be minimized by adjusting the dosage according to creatinine clearance and QT interval, by excluding patients with known risk factors for long QT syndrome and torsades de pointes, and by starting treatment in an inpatient monitored setting for the first 3 days. Unlike other antiarrhythmic agents, oral dofetilide did not increase the mortality rate in clinical studies in postmyocardial infarction patients or those with congestive heart failure at high risk for sudden cardiac death. Concomitant use of drugs that increase the plasma level of dofetilide is contraindicated; these include cimetidine, ketoconazole, trimethoprim-sulfamethoxazole, and verapamil.",
+        "journal": "Cleveland Clinic journal of medicine",
+        "year": "2001",
+        "evidence_id": "PMID:11326815"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:10926350",
+      "kind": "literature",
+      "summary": "Drug interactions with cisapride: clinical implications. (Clinical pharmacokinetics, 2000)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "10926350",
+        "title": "Drug interactions with cisapride: clinical implications.",
+        "abstract": "Cisapride, a prokinetic agent, has been used for the treatment of a number of gastrointestinal disorders, particularly gastro-oesophageal reflux disease in adults and children. Since 1993, 341 cases of ventricular arrhythmias, including 80 deaths, have been reported to the US Food and Drug Administration. Marketing of the drug has now been discontinued in the US; however, it is still available under a limited-access protocol. Knowledge of the risk factors for cisapride-associated arrhythmias will be essential for its continued use in those patients who meet the eligibility criteria. This review summarises the published literature on the pharmacokinetic and pharmacodynamic interactions of cisapride with concomitantly administered drugs, providing clinicians with practical recommendations for avoiding these potentially fatal events. Pharmacokinetic interactions with cisapride involve inhibition of cytochrome P450 (CYP) 3A4, the primary mode of elimination of cisapride, thereby increasing plasma concentrations of the drug. The macrolide antibacterials clarithromycin, erythromycin and troleandomycin are inhibitors of CYP3A4 and should not be used in conjunction with cisapride. Azithromycin is an alternative. Similarly, azole antifungal agents such as fluconazole, itraconazole and ketoconazole are CYP3A4 inhibitors and their concomitant use with cisapride should be avoided. Of the antidepressants nefazodone and fluvoxamine should be avoided with cisapride. Data with fluoxetine is controversial, we favour the avoidance of its use. Citalopram, paroxetine and sertraline are alternatives. The HIV protease inhibitors amprenavir, indinavir, nelfinavir, ritonavir and saquinavir inhibit CYP3A4. Clinical experience with cisapride is lacking but avoidance with all protease inhibitors is recommended, although saquinavir is thought to have clinically insignificant effects on CYP3A4. Delavirdine is also a CYP3A4 inhibitor and should be avoided with cisapride. We also recommend avoiding coadministration of cisapride with amiodarone, cimetidine (alternatives are famotidine, nizatidine, ranitidine or one of the proton pump inhibitors), diltiazem and verapamil (the dihydropyridine calcium antagonists are alternatives), grapefruit juice, isoniazid, metronidazole, quinine, quinupristin/dalfopristin and zileuton (montelukast is an alternative). Pharmacodynamic interactions with cisapride involve drugs that have the potential to have additive effects on the QT interval. We do not recommend use of cisapride with class Ia and III antiarrhythmic drugs or with adenosine, bepridil, cyclobenzaprine, droperidol, haloperidol, nifedipine (immediate release), phenothiazine antipsychotics, tricyclic and tetracyclic antidepressants or vasopressin. Vigilance is advised if anthracyclines, cotrimoxazole (trimethoprim-sulfamethoxazole), enflurane, halothane, isoflurane, pentamidine or probucol are used with cisapride. In addition, uncorrected electrolyte disturbances induced by diuretics may increase the risk of torsade de pointes. Patients receiving cisapride should be promptly treated for electrolyte disturbances.",
+        "journal": "Clinical pharmacokinetics",
+        "year": "2000",
+        "evidence_id": "PMID:10926350"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:9315796",
+      "kind": "literature",
+      "summary": "A prospective study of the effect of I.V. pentamidine therapy on ventricular arrhythmias and QTc prolongation in HIV-infected patients. (Chest, 1997)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "9315796",
+        "title": "A prospective study of the effect of I.V. pentamidine therapy on ventricular arrhythmias and QTc prolongation in HIV-infected patients.",
+        "abstract": "I.V. pentamidine therapy in HIV-infected patients has been associated in case reports and one uncontrolled prospective series with frequent prolongation of the rate-corrected QT interval (QTc) and a high risk for potentially lethal ventricular arrhythmias, especially torsade de pointes. The aim of this study was to prospectively examine in a controlled manner the effect of I.V. pentamidine therapy on the QT interval and the incidence of ventricular arrhythmias. Open, nonrandomized, prospective evaluation of ventricular arrhythmia incidence in HIV-infected patients receiving pentamidine or trimethoprim-sulfamethoxazole (TMP-SMX) utilizing Holter monitoring prior to and during therapy with these agents. Staten Island University Hospital, Staten Island, NY. Twenty-seven HIV-infected patients, of whom 16 received I.V. pentamidine and 11 received I.V. TMP-SMX. Study patients underwent Holter monitoring prior to therapy and during the first 3 days and last 2 days of therapy with pentamidine or TMP-SMX, 12-lead ECG prior to and every 24 to 48 h, serum electrolytes prior to and on days 3, 6, 9, and 12 of therapy, and baseline transthoracic two-dimensional and Doppler echocardiography. In the pentamidine group, the results for each monitoring period were as follows (means are presented +/- SEM): pretherapy, 1.66+/-1.03 (median=0) premature ventricular complexes (PVCs) per hour, zero nonsustained ventricular tachycardia (NSVT), zero sustained ventricular tachycardia (VT); early therapy, 1.55+/-0.91 (median=0.04) PVCs per hour, two NSVT (both < or = 5 complexes), zero sustained VT; late therapy, 1.69+/-1.17 (median=0.08) PVCs per hour, zero NSVT, zero sustained VT (p value not significant for early or late therapy as compared to pretherapy for PVCs per hour, NSVT, or sustained VT). In the TMP-SMX group, the Holter monitoring results were as follows: pretherapy, 1.36+/-1.27 (median=0) PVCs per hour, zero NSVT, zero sustained VT; early therapy, 0.71+/-0.53 (median=0.03) PVCs per hour, two NSVT, zero sustained VT; late therapy, 0.56+/-0.51 (median=0) PVCs per hour, zero NSVT, zero sustained VT (p value not significant for pretherapy, early therapy, or late therapy with TMP-SMX as compared to pentamidine for PVCs per hour, NSVT, or VT). The QTc also did not significantly differ during therapy with pentamidine as compared to TMP-SMX. The mean QTc in the pentamidine group decreased during therapy as compared to pretherapy with the difference approaching significance for days 2, 4, and 6 with pentamidine (p<0.06). QTc prolongation during therapy with pentamidine in HIV-infected patients is not as frequent an occurrence as has been reported previously. In the absence of QTc prolongation, pentamidine therapy was not associated with a significant increase in PVCs, NSVT, or sustained VT as compared to pretherapy recordings or as compared to therapy with TMP-SMX.",
+        "journal": "Chest",
+        "year": "1997",
+        "evidence_id": "PMID:9315796"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:9972380",
+      "kind": "literature",
+      "summary": "Torsade de pointes induced by cisapride/clarithromycin interaction. (The Annals of pharmacotherapy, 1999)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "9972380",
+        "title": "Torsade de pointes induced by cisapride/clarithromycin interaction.",
+        "abstract": "To highlight a case of torsade de pointes ventricular arrhythmia induced by the concomitant use of cisapride and clarithromycin. A 77-year-old white woman was admitted to the hospital with a diagnosis of pneumonia and exacerbation of congestive heart failure. In addition to her usual medications, which included cisapride, the patient was prescribed trimethoprim/sulfamethoxazole and clarithromycin for pneumonia. Within 48 hours, the patient had documented episodes of symptomatic torsade de pointes arrhythmia, which eventually responded to therapy. Both cisapride and clarithromycin were discontinued, and the patient did not have any recurring episodes during a 32-month follow-up. Cisapride has been implicated in causing adverse cardiac events, including torsade de pointes arrhythmia. In most cases, the patients had preexisting risk factors for torsade de pointes and/or were receiving other medications known to inhibit the hepatic CYP3A4 enzyme system and the metabolism of cisapride. There is evidence that clarithromycin, a relatively new macrolide antibiotic, also inhibits the isoenzyme CYP3A4. The resulting accumulation of cisapride caused by concomitant clarithromycin therapy was believed to have been the cause of the torsade de pointes arrhythmia in this patient. Concomitant use of cisapride and clarithromycin may cause torsade de pointes arrhythmia.",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "1999",
+        "evidence_id": "PMID:9972380"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Trimethoprim's label does not list QT prolongation as a side effect. However, 76 FAERS reports indicate a statistical signal of QT prolongation, with a PRR of 1.97 and a chi-square value of 35.9, suggesting a possible risk not yet on the label. [E1], [E2]",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

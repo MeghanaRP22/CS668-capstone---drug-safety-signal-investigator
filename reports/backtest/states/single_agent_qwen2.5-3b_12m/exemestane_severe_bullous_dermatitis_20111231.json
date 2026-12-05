@@ -1,0 +1,203 @@
+{
+  "drug": "exemestane",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110425): STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110425",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of exemestane + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20111231; PRR 0.67, ROR 0.67 (95% CI 0.32-1.40), chi-square 1.2",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 2659,
+        "c": 10374,
+        "d": 2627269,
+        "evidence_id": "FAERS:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+        "stats": {
+          "a": 7,
+          "b": 2659,
+          "c": 10374,
+          "d": 2627269,
+          "prr": 0.6675866841204229,
+          "ror": 0.66671158325124,
+          "ror_low": 0.3174505789196269,
+          "ror_high": 1.4002316100797412,
+          "chi2": 1.162425555840582,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of exemestane + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 1, 2011: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 3
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for exemestane + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Exemestane's label does not list severe bullous dermatitis as a side effect [E1]. There are no relevant PubMed papers found [E4]. The number of FAERS reports (7) is not sufficient to determine if there is a statistical signal [E2].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

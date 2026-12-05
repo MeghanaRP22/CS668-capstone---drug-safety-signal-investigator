@@ -1,0 +1,195 @@
+{
+  "drug": "sorafenib",
+  "event": "osteonecrosis of the jaw",
+  "event_terms": [
+    "OSTEONECROSIS OF JAW"
+  ],
+  "as_of": "20120930",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v14",
+      "kind": "label",
+      "summary": "Label in force on 20120930 (published 20120830): OSTEONECROSIS OF JAW NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120830",
+        "terms": [
+          {
+            "term": "OSTEONECROSIS OF JAW",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "faers",
+      "summary": "19 FAERS reports of sorafenib + OSTEONECROSIS OF JAW by 20120930; PRR 1.51, ROR 1.51 (95% CI 0.96-2.37), chi-square 3.2",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 19,
+        "b": 8097,
+        "c": 4891,
+        "d": 3146359,
+        "evidence_id": "FAERS:sorafenib|OSTEONECROSIS OF JAW|20120930",
+        "stats": {
+          "a": 19,
+          "b": 8097,
+          "c": 4891,
+          "d": 3146359,
+          "prr": 1.5083313524131137,
+          "ror": 1.5095241763844423,
+          "ror_low": 0.9615002227058658,
+          "ror_high": 2.369904015910144,
+          "chi2": 3.247448499364985,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sorafenib + event up to 20120930 (last years: 2009: 1, 2010: 5, 2011: 9, 2012: 2)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 5
+          },
+          {
+            "year": 2011,
+            "reports": 9
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sorafenib|OSTEONECROSIS OF JAW|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:sorafenib|OSTEONECROSIS OF JAW|20120930",
+      "kind": "literature",
+      "summary": "No PubMed papers found for sorafenib + event by 20120930",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": "20120930",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120930",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The side effect osteonecrosis of the jaw is not listed on the label in force on 20120930 [E1]. There are no relevant PubMed papers found by 20120930 [E4]. The number of FAERS reports (9) is insufficient to determine if there is a statistical signal [E2].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "OSTEONECROSIS OF JAW"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,214 @@
+{
+  "drug": "methamphetamine",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20121130",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:methamphetamine|20121130",
+      "kind": "label",
+      "summary": "No label version for methamphetamine was found in force on 20121130",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methamphetamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": null
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:methamphetamine|20121130"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methamphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "2 FAERS reports of methamphetamine + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20121130; PRR 5.73, ROR 5.75 (95% CI 1.43-23.10), chi-square 7.8",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 2,
+        "b": 424,
+        "c": 2693,
+        "d": 3285142,
+        "evidence_id": "FAERS:methamphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+        "stats": {
+          "a": 2,
+          "b": 424,
+          "c": 2693,
+          "d": 3285142,
+          "prr": 5.731839981590247,
+          "ror": 5.754159981503409,
+          "ror_low": 1.4336378482533574,
+          "ror_high": 23.09534247653591,
+          "chi2": 7.813213773849347,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methamphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methamphetamine + event up to 20121130 (last years: 2009: 0, 2010: 0, 2011: 1, 2012: 1)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methamphetamine|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:6696309",
+      "kind": "literature",
+      "summary": "Methamphetamine abuse presenting as dysuria following urethral insertion of tablets. (Annals of emergency medicine, 1984)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "6696309",
+        "title": "Methamphetamine abuse presenting as dysuria following urethral insertion of tablets.",
+        "abstract": "Foreign bodies are inserted into the male urogenital tract for a variety of motives, and patients may present with symptoms of dysuria, urinary retention, hematuria, discharge, or priapism. Concomitant psychopathology is seen frequently, necessitating a thorough psychiatric assessment with attention to other acts of self-mutilation, suicide attempts, psychosis, or substance abuse. We report the case of an abuser of methamphetamine who inserted a sustained-release form of medication into his urethra, with resulting mechanical and pharmacological trauma.",
+        "journal": "Annals of emergency medicine",
+        "year": "1984",
+        "evidence_id": "PMID:6696309"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The reports [E2] indicate a statistical signal of priapism with a PRR of 5.73 and ROR of 5.75, both of which are significant. Additionally, the yearly FAERS reports [E3] show an increase in reports from 2011 to 2012, suggesting a possible new risk not yet on the label. [E4] provides a relevant case study of methamphetamine abuse leading to priapism, further supporting the need for a new signal investigation.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

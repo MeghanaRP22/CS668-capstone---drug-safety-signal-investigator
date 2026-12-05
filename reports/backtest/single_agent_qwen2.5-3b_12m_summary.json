@@ -1,0 +1,55 @@
+{
+  "file": "reports/backtest/single_agent_qwen2.5-3b_12m.csv",
+  "rows": 137,
+  "errors": 0,
+  "all_scored": {
+    "scored": 137,
+    "tp": 32,
+    "fn": 30,
+    "fp": 29,
+    "tn": 46,
+    "sensitivity": 0.516,
+    "specificity": 0.613
+  },
+  "same_pairs_as_baselines": {
+    "scored": 133,
+    "tp": 32,
+    "fn": 28,
+    "fp": 29,
+    "tn": 44,
+    "sensitivity": 0.533,
+    "specificity": 0.603
+  },
+  "model_rates": {
+    "label_model_ok": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "data_model_ok": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "literature_model_labels": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "literature_model_text": {
+      "n": 0,
+      "model_accepted": null
+    },
+    "supervisor_report_by_model": {
+      "n": 0,
+      "share": null
+    }
+  },
+  "single_agent_checks": {
+    "label_correct": {
+      "n": 137,
+      "share": 0.737
+    },
+    "report_ok": {
+      "n": 137,
+      "share": 0.204
+    }
+  }
+}

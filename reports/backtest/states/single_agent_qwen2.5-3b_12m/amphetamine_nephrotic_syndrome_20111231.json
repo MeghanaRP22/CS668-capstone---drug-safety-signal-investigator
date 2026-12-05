@@ -1,0 +1,227 @@
+{
+  "drug": "amphetamine",
+  "event": "nephrotic syndrome",
+  "event_terms": [
+    "NEPHROTIC SYNDROME",
+    "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+    "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+    "GLOMERULONEPHRITIS MINIMAL LESION"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20070119): NEPHROTIC SYNDROME NOT on the label; FOCAL SEGMENTAL GLOMERULOSCLEROSIS NOT on the label; GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE NOT on the label; GLOMERULONEPHRITIS MINIMAL LESION NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070119",
+        "terms": [
+          {
+            "term": "NEPHROTIC SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MINIMAL LESION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:amphetamine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "2 FAERS reports of amphetamine + NEPHROTIC SYNDROME/FOCAL SEGMENTAL GLOMERULOSCLEROSIS/GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE/GLOMERULONEPHRITIS MINIMAL LESION by 20111231; PRR 5.02, ROR 5.03 (95% CI 1.25-20.18), chi-square 6.4",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 2,
+        "b": 598,
+        "c": 1754,
+        "d": 2637955,
+        "evidence_id": "FAERS:amphetamine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+        "stats": {
+          "a": 2,
+          "b": 598,
+          "c": 1754,
+          "d": 2637955,
+          "prr": 5.016550741163057,
+          "ror": 5.029984021233835,
+          "ror_low": 1.2540555100515476,
+          "ror_high": 20.175135032760807,
+          "chi2": 6.428731879929076,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:amphetamine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of amphetamine + event up to 20111231 (last years: 2008: 1, 2009: 1, 2010: 0, 2011: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:amphetamine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:amphetamine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for amphetamine + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Amphetamine-related nephrotic syndrome and its subtypes were not listed on the label in force on 20111231 [E1]. The two FAERS reports [E2] indicate a statistical signal with a PRR of 5.02 and a chi-square value of 6.4, suggesting a possible risk not yet on the label. Therefore, based on the available evidence, this side effect appears to be a new signal for amphetamine.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

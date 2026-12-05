@@ -1,0 +1,203 @@
+{
+  "drug": "clopidogrel",
+  "event": "hypercalcemia",
+  "event_terms": [
+    "BLOOD CALCIUM INCREASED",
+    "HYPERCALCAEMIA"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:clopidogrel|20111231",
+      "kind": "label",
+      "summary": "No label version for clopidogrel was found in force on 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "BLOOD CALCIUM INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "HYPERCALCAEMIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "91 FAERS reports of clopidogrel + BLOOD CALCIUM INCREASED/HYPERCALCAEMIA by 20111231; PRR 1.51, ROR 1.51 (95% CI 1.23-1.86), chi-square 15.4",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 91,
+        "b": 44106,
+        "c": 3534,
+        "d": 2592578,
+        "evidence_id": "FAERS:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+        "stats": {
+          "a": 91,
+          "b": 44106,
+          "c": 3534,
+          "d": 2592578,
+          "prr": 1.5125351651687495,
+          "ror": 1.5135926335410876,
+          "ror_low": 1.2289755961623896,
+          "ror_high": 1.8641238015332655,
+          "chi2": 15.429023981196037,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20111231 (last years: 2008: 9, 2009: 10, 2010: 16, 2011: 22)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 9
+          },
+          {
+            "year": 2005,
+            "reports": 8
+          },
+          {
+            "year": 2006,
+            "reports": 7
+          },
+          {
+            "year": 2007,
+            "reports": 9
+          },
+          {
+            "year": 2008,
+            "reports": 9
+          },
+          {
+            "year": 2009,
+            "reports": 10
+          },
+          {
+            "year": 2010,
+            "reports": 16
+          },
+          {
+            "year": 2011,
+            "reports": 22
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:clopidogrel|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Clopidogrel reports of hypercalcemia increased from 9 in 2008 to 22 in 2011, with a PRR of 1.51 and ROR of 1.51, indicating a statistical signal [E2]. No relevant PubMed papers were found by 20111231, suggesting this is a new signal for clopidogrel [E4].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

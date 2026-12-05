@@ -1,0 +1,629 @@
+{
+  "drug": "nitrofurantoin",
+  "event": "vasculitis",
+  "event_terms": [
+    "VASCULITIS",
+    "ALLERGIC GRANULOMATOUS ANGIITIS",
+    "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+    "AORTITIS",
+    "ARTERITIS",
+    "ARTERITIS CORONARY",
+    "BEHCET'S SYNDROME",
+    "CAPILLARITIS",
+    "CEREBRAL ARTERITIS",
+    "COGAN'S SYNDROME",
+    "CUTANEOUS VASCULITIS",
+    "DIFFUSE VASCULITIS",
+    "ERYTHEMA INDURATUM",
+    "HENOCH-SCHONLEIN PURPURA",
+    "INJECTION SITE VASCULITIS",
+    "KAWASAKI'S DISEASE",
+    "LEUKOCYTOCLASTIC VASCULITIS",
+    "LUPUS VASCULITIS",
+    "MICROSCOPIC POLYANGIITIS",
+    "NODULAR VASCULITIS",
+    "OCULAR VASCULITIS",
+    "POLYARTERITIS NODOSA",
+    "POLYMYALGIA RHEUMATICA",
+    "PSEUDOVASCULITIS",
+    "PULMONARY VASCULITIS",
+    "RENAL ARTERITIS",
+    "RENAL VASCULITIS",
+    "RETINAL VASCULITIS",
+    "RHEUMATOID VASCULITIS",
+    "SEGMENTED HYALINISING VASCULITIS",
+    "TAKAYASU'S ARTERITIS",
+    "TEMPORAL ARTERITIS",
+    "THROMBOANGIITIS OBLITERANS",
+    "VASCULAR PURPURA",
+    "VASCULITIC RASH",
+    "VASCULITIS CEREBRAL",
+    "VASCULITIS GASTROINTESTINAL",
+    "VASCULITIS NECROTISING"
+  ],
+  "as_of": "20120831",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:11dcea9c-0c62-4153-976b-bd1f8ef1f6d9:v3",
+      "kind": "label",
+      "summary": "Label in force on 20120831 (published 20110512): VASCULITIS NOT on the label; ALLERGIC GRANULOMATOUS ANGIITIS NOT on the label; ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS NOT on the label; AORTITIS NOT on the label; ARTERITIS NOT on the label; ARTERITIS CORONARY NOT on the label; BEHCET'S SYNDROME NOT on the label; CAPILLARITIS NOT on the label; CEREBRAL ARTERITIS NOT on the label; COGAN'S SYNDROME NOT on the label; CUTANEOUS VASCULITIS NOT on the label; DIFFUSE VASCULITIS NOT on the label; ERYTHEMA INDURATUM NOT on the label; HENOCH-SCHONLEIN PURPURA NOT on the label; INJECTION SITE VASCULITIS NOT on the label; KAWASAKI'S DISEASE NOT on the label; LEUKOCYTOCLASTIC VASCULITIS NOT on the label; LUPUS VASCULITIS NOT on the label; MICROSCOPIC POLYANGIITIS NOT on the label; NODULAR VASCULITIS NOT on the label; OCULAR VASCULITIS NOT on the label; POLYARTERITIS NODOSA NOT on the label; POLYMYALGIA RHEUMATICA NOT on the label; PSEUDOVASCULITIS NOT on the label; PULMONARY VASCULITIS NOT on the label; RENAL ARTERITIS NOT on the label; RENAL VASCULITIS NOT on the label; RETINAL VASCULITIS NOT on the label; RHEUMATOID VASCULITIS NOT on the label; SEGMENTED HYALINISING VASCULITIS NOT on the label; TAKAYASU'S ARTERITIS NOT on the label; TEMPORAL ARTERITIS NOT on the label; THROMBOANGIITIS OBLITERANS NOT on the label; VASCULAR PURPURA NOT on the label; VASCULITIC RASH NOT on the label; VASCULITIS CEREBRAL NOT on the label; VASCULITIS GASTROINTESTINAL NOT on the label; VASCULITIS NECROTISING NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110512",
+        "terms": [
+          {
+            "term": "VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "ALLERGIC GRANULOMATOUS ANGIITIS",
+            "on_label": false
+          },
+          {
+            "term": "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "AORTITIS",
+            "on_label": false
+          },
+          {
+            "term": "ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "ARTERITIS CORONARY",
+            "on_label": false
+          },
+          {
+            "term": "BEHCET'S SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "CAPILLARITIS",
+            "on_label": false
+          },
+          {
+            "term": "CEREBRAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "COGAN'S SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "CUTANEOUS VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "DIFFUSE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "ERYTHEMA INDURATUM",
+            "on_label": false
+          },
+          {
+            "term": "HENOCH-SCHONLEIN PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "KAWASAKI'S DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "LEUKOCYTOCLASTIC VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "LUPUS VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "MICROSCOPIC POLYANGIITIS",
+            "on_label": false
+          },
+          {
+            "term": "NODULAR VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "OCULAR VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "POLYARTERITIS NODOSA",
+            "on_label": false
+          },
+          {
+            "term": "POLYMYALGIA RHEUMATICA",
+            "on_label": false
+          },
+          {
+            "term": "PSEUDOVASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "PULMONARY VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RENAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "RENAL VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RETINAL VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RHEUMATOID VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "SEGMENTED HYALINISING VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "TAKAYASU'S ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "TEMPORAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOANGIITIS OBLITERANS",
+            "on_label": false
+          },
+          {
+            "term": "VASCULAR PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIC RASH",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS CEREBRAL",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS GASTROINTESTINAL",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS NECROTISING",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:11dcea9c-0c62-4153-976b-bd1f8ef1f6d9:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:nitrofurantoin|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20120831",
+      "kind": "faers",
+      "summary": "6 FAERS reports of nitrofurantoin + VASCULITIS/ALLERGIC GRANULOMATOUS ANGIITIS/ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS/AORTITIS/ARTERITIS/ARTERITIS CORONARY/BEHCET'S SYNDROME/CAPILLARITIS/CEREBRAL ARTERITIS/COGAN'S SYNDROME/CUTANEOUS VASCULITIS/DIFFUSE VASCULITIS/ERYTHEMA INDURATUM/HENOCH-SCHONLEIN PURPURA/INJECTION SITE VASCULITIS/KAWASAKI'S DISEASE/LEUKOCYTOCLASTIC VASCULITIS/LUPUS VASCULITIS/MICROSCOPIC POLYANGIITIS/NODULAR VASCULITIS/OCULAR VASCULITIS/POLYARTERITIS NODOSA/POLYMYALGIA RHEUMATICA/PSEUDOVASCULITIS/PULMONARY VASCULITIS/RENAL ARTERITIS/RENAL VASCULITIS/RETINAL VASCULITIS/RHEUMATOID VASCULITIS/SEGMENTED HYALINISING VASCULITIS/TAKAYASU'S ARTERITIS/TEMPORAL ARTERITIS/THROMBOANGIITIS OBLITERANS/VASCULAR PURPURA/VASCULITIC RASH/VASCULITIS CEREBRAL/VASCULITIS GASTROINTESTINAL/VASCULITIS NECROTISING by 20120831; PRR 1.16, ROR 1.16 (95% CI 0.52-2.59), chi-square 0.1",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "a": 6,
+        "b": 1852,
+        "c": 8626,
+        "d": 3096516,
+        "evidence_id": "FAERS:nitrofurantoin|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20120831",
+        "stats": {
+          "a": 6,
+          "b": 1852,
+          "c": 8626,
+          "d": 3096516,
+          "prr": 1.1624587542556024,
+          "ror": 1.16298507851345,
+          "ror_low": 0.5216542396973011,
+          "ror_high": 2.592779258594288,
+          "chi2": 0.13651054866089662,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:nitrofurantoin|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20120831",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of nitrofurantoin + event up to 20120831 (last years: 2009: 2, 2010: 3, 2011: 2, 2012: 3)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 2
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:nitrofurantoin|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20120831"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:834167",
+      "kind": "literature",
+      "summary": "Pulmonary vasculitis in a patient taking nitrofurantoin. Case report. (Missouri medicine, 1977)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "834167",
+        "title": "Pulmonary vasculitis in a patient taking nitrofurantoin. Case report.",
+        "abstract": "",
+        "journal": "Missouri medicine",
+        "year": "1977",
+        "evidence_id": "PMID:834167"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:920185",
+      "kind": "literature",
+      "summary": "Nitrofurantoin-induced alterations in pulmonary tissue. A report on five patients with acute or subacute reactions. (Acta pathologica et microbiologica Scandinavica. Section A, Pathology, 1977)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "920185",
+        "title": "Nitrofurantoin-induced alterations in pulmonary tissue. A report on five patients with acute or subacute reactions.",
+        "abstract": "Three patients with acute and two with subacute nitrofarantoin-induced pulmonary reactions were studied clinically and by examinining microcoscopically needle biopsy specimens of their lungs. In all five patients slight vasculitis and a few interstitial eosinophils were found in the pulmonary tissue 1-2 weeks after the withdrawal of nitrofurantion therapy. Alveolitis, fibrinous alveolar exudate and perivascular granulomas were also seen in some specimens. The patients with acute reactions had marked blood eosinophilia. In all patients, pulmonary diffusing capacity (DLCO) was below normal, but ventilatory function was not appreciably affected. Withdrawal of nitrofurantion resulted in complete or partial improvement in 4-8 weeks. Our clinical and histological findings support the suggestion that a type III immune-complex-mediated reactions is involved in acute and subacute hypersensitivity reactions to nitrofurantoin.",
+        "journal": "Acta pathologica et microbiologica Scandinavica. Section A, Pathology",
+        "year": "1977",
+        "evidence_id": "PMID:920185"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:841294",
+      "kind": "literature",
+      "summary": "Nitrofurantoin-induced acute, subacute and chronic pulmonary reactions. (Scandinavian journal of respiratory diseases, 1977)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "841294",
+        "title": "Nitrofurantoin-induced acute, subacute and chronic pulmonary reactions.",
+        "abstract": "The clinical histories of 81 patients with hypersensitivity reactions to nitrofurantoin, 66 of whom had pulmonary reactions, were studied. Of all patients, 94% were women and of these, 43% were between 40 and 59 years of age. The nitrofurantoin preparation that contained vitamin c caused significantly fewer hypersensitivity reactions than the others. Acute pulmonary reactions appeared a mean of 8.7 days after the start of nitrofurantoin treatment. Typical for these were high fever, dyspnoea, cough, blood eosinophilia, bilateral pneumonic or pleuro-pneumonic infiltrations, a reduced transfer factor of the lung and, as revealed in pulmonary biopsy specimens, vasculitis, interstitial inflammation and alveolar exudation. Symptoms of subacute and chronic pulmonary reactions developed after at least 1 and 6 months of treatment, respectively. Findings of interest were anti-nuclear antibodies in serum, capillary sclerosis, interstitial fibrosis and inflammation in pulmonary tissue. Most patients with an acute pulmonary reaction recovered within 15 days, but in more than half of those with chronic reactions slight signs of pulmonary fibrosis persisted on follow-up. The findings suggest that the interstitial pulmonary changes caused by nitrofurantoin are largely the result of an Arthus-type immune complex-mediated reaction.",
+        "journal": "Scandinavian journal of respiratory diseases",
+        "year": "1977",
+        "evidence_id": "PMID:841294"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Nitrofurantoin is not listed on the label for vasculitis. However, there are 6 FAERS reports of nitrofurantoin associated with vasculitis, which is statistically significant with a PRR of 1.16 and ROR of 1.16 (95% CI 0.52-2.59). Additionally, a case report and a report on pulmonary vasculitis associated with nitrofurantoin indicate potential risks, suggesting a new signal for this side effect.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

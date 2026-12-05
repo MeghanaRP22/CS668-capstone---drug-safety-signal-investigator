@@ -1,0 +1,227 @@
+{
+  "drug": "nitrofurantoin",
+  "event": "bradycardia",
+  "event_terms": [
+    "BRADYARRHYTHMIA",
+    "HEART RATE DECREASED",
+    "SINUS BRADYCARDIA",
+    "BRADYCARDIA"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:11dcea9c-0c62-4153-976b-bd1f8ef1f6d9:v3",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110512): BRADYARRHYTHMIA NOT on the label; HEART RATE DECREASED NOT on the label; SINUS BRADYCARDIA NOT on the label; BRADYCARDIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110512",
+        "terms": [
+          {
+            "term": "BRADYARRHYTHMIA",
+            "on_label": false
+          },
+          {
+            "term": "HEART RATE DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "SINUS BRADYCARDIA",
+            "on_label": false
+          },
+          {
+            "term": "BRADYCARDIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:11dcea9c-0c62-4153-976b-bd1f8ef1f6d9:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:nitrofurantoin|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20111231",
+      "kind": "faers",
+      "summary": "18 FAERS reports of nitrofurantoin + BRADYARRHYTHMIA/HEART RATE DECREASED/SINUS BRADYCARDIA/BRADYCARDIA by 20111231; PRR 1.68, ROR 1.69 (95% CI 1.06-2.69), chi-square 5.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 18,
+        "b": 1467,
+        "c": 19026,
+        "d": 2619798,
+        "evidence_id": "FAERS:nitrofurantoin|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20111231",
+        "stats": {
+          "a": 18,
+          "b": 1467,
+          "c": 19026,
+          "d": 2619798,
+          "prr": 1.6811597526829314,
+          "ror": 1.6895175410594092,
+          "ror_low": 1.0612232789752987,
+          "ror_high": 2.6897916565717117,
+          "chi2": 4.9991322501157915,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:nitrofurantoin|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of nitrofurantoin + event up to 20111231 (last years: 2008: 1, 2009: 12, 2010: 4, 2011: 4)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 3
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 12
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TREND:nitrofurantoin|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:nitrofurantoin|BRADYARRHYTHMIA+HEART RATE DECREASED+SINUS BRADYCARDIA+BRADYCARDIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for nitrofurantoin + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Nitrofurantoin's label does not list bradycardia as a side effect [E1]. However, there is a statistical signal in the adverse event reports, with a PRR of 1.68 and a chi-square value of 5.0 [E2], indicating a possible risk of bradycardia. No relevant papers were found by the date of the investigation [E4].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "nitrofurantoin",
+        "event_terms": [
+          "BRADYARRHYTHMIA",
+          "HEART RATE DECREASED",
+          "SINUS BRADYCARDIA",
+          "BRADYCARDIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

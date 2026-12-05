@@ -1,0 +1,214 @@
+{
+  "drug": "pazopanib",
+  "event": "thrombotic microangiopathy",
+  "event_terms": [
+    "THROMBOTIC MICROANGIOPATHY",
+    "HAEMOLYTIC URAEMIC SYNDROME",
+    "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+  ],
+  "as_of": "20120731",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:pazopanib|20120731",
+      "kind": "label",
+      "summary": "No label version for pazopanib was found in force on 20120731",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "THROMBOTIC MICROANGIOPATHY",
+            "on_label": null
+          },
+          {
+            "term": "HAEMOLYTIC URAEMIC SYNDROME",
+            "on_label": null
+          },
+          {
+            "term": "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:pazopanib|20120731"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pazopanib|THROMBOTIC MICROANGIOPATHY+HAEMOLYTIC URAEMIC SYNDROME+THROMBOTIC THROMBOCYTOPENIC PURPURA|20120731",
+      "kind": "faers",
+      "summary": "6 FAERS reports of pazopanib + THROMBOTIC MICROANGIOPATHY/HAEMOLYTIC URAEMIC SYNDROME/THROMBOTIC THROMBOCYTOPENIC PURPURA by 20120731; PRR 3.29, ROR 3.29 (95% CI 1.48-7.35), chi-square 9.5",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "a": 6,
+        "b": 1932,
+        "c": 2865,
+        "d": 3038381,
+        "evidence_id": "FAERS:pazopanib|THROMBOTIC MICROANGIOPATHY+HAEMOLYTIC URAEMIC SYNDROME+THROMBOTIC THROMBOCYTOPENIC PURPURA|20120731",
+        "stats": {
+          "a": 6,
+          "b": 1932,
+          "c": 2865,
+          "d": 3038381,
+          "prr": 3.286430119030252,
+          "ror": 3.2935308336856255,
+          "ror_low": 1.4765600405206596,
+          "ror_high": 7.3463625282809195,
+          "chi2": 9.533317614666858,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pazopanib|THROMBOTIC MICROANGIOPATHY+HAEMOLYTIC URAEMIC SYNDROME+THROMBOTIC THROMBOCYTOPENIC PURPURA|20120731",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pazopanib + event up to 20120731 (last years: 2009: 0, 2010: 0, 2011: 3, 2012: 3)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          },
+          {
+            "year": 2012,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pazopanib|THROMBOTIC MICROANGIOPATHY+HAEMOLYTIC URAEMIC SYNDROME+THROMBOTIC THROMBOCYTOPENIC PURPURA|20120731"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:20006922",
+      "kind": "literature",
+      "summary": "VEGF signalling inhibition-induced proteinuria: Mechanisms, significance and management. (European journal of cancer (Oxford, England : 1990), 2010)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "20006922",
+        "title": "VEGF signalling inhibition-induced proteinuria: Mechanisms, significance and management.",
+        "abstract": "Proteinuria is a dose-related side-effect occurring after inhibition of vascular endothelial growth factor (VEGF) signalling and may reflect severe glomerular damage. The inhibition of the VEGF signalling axis induces downexpression or suppression of nephrin, an important protein for the maintenance of the glomerular slit diaphragm, sometimes leading to nephritic syndrome and/or glomerular thrombotic microangiopathy, the main-associated kidney disease. A MEDLINE search was carried out using the following criteria: (1) all MEDLINE listings as of 01-01-2000 with abstracts; (2) English language; and (3) Humans. The following phrases were used to query the database: (proteinuria) AND (anti-VEGF OR VEGF inhibition OR bevacizumab OR sunitinib OR sorafenib OR VEGF Trap OR axitinib OR pazopanib OR AZ 2171). The references of each article identified were carefully reviewed for additional reference. The incidence of mild and asymptomatic proteinuria ranges from 21% up to 63%, but heavy proteinuria has been reported in up to 6.5% of renal cell carcinoma patients. Although discontinuation of anti-VEGF agent induced significant reduction, persistence of proteinuria is common. Although angiotensinconverting-enzyme inhibitors and/or angiotensin receptor blockers seem to be preferred, no specific recommendation for an antiproteinuric agent can be made in this context because there are no controlled studies addressing the subject. Periodic monitoring of urinary protein should be carried out in anti-VEGF-treated patients and patients showing proteinuria need special referral to nephrologists.",
+        "journal": "European journal of cancer (Oxford, England : 1990)",
+        "year": "2010",
+        "evidence_id": "PMID:20006922"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Pazopanib reports of thrombotic microangiopathy were statistically significant [E2], indicating a possible risk not yet on the label [E1].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pazopanib",
+        "event_terms": [
+          "THROMBOTIC MICROANGIOPATHY",
+          "HAEMOLYTIC URAEMIC SYNDROME",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

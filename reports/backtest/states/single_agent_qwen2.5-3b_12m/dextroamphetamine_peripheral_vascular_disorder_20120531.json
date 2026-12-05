@@ -1,0 +1,262 @@
+{
+  "drug": "dextroamphetamine",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20120531",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6",
+      "kind": "label",
+      "summary": "Label in force on 20120531 (published 20111014): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dextroamphetamine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111014",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:69c40af8-3710-46bf-bd3d-137fe5eea23e:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dextroamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "2 FAERS reports of dextroamphetamine + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20120531; PRR 1.39, ROR 1.39 (95% CI 0.35-5.56), chi-square 0.2",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 2,
+        "b": 1106,
+        "c": 3806,
+        "d": 2923373,
+        "evidence_id": "FAERS:dextroamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+        "stats": {
+          "a": 2,
+          "b": 1106,
+          "c": 3806,
+          "d": 2923373,
+          "prr": 1.3882597494740399,
+          "ror": 1.3889618466701952,
+          "ror_low": 0.3468060909707661,
+          "ror_high": 5.562806022539269,
+          "chi2": 0.2173406592518506,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dextroamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dextroamphetamine + event up to 20120531 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dextroamphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:943854",
+      "kind": "literature",
+      "summary": "Hemodynamic effects of intra-arterial injection of drugs of abuse. (Surgery, 1976)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "943854",
+        "title": "Hemodynamic effects of intra-arterial injection of drugs of abuse.",
+        "abstract": "Acute vascular insufficiency following intra-arterial injection of a variety of drugs has been recognized for many years. The present study addresses the hypothesis that this vascular insufficiency may be due to vasospasm. Intra-arterial injections of logarithmic doses of drugs of abuse from the barbiturate, narcotic, non-narcotic analgesic, and amphetamine groups were studied in baboons. All drugs except amphetamine produced significant increases in femoral flow. Dextroamphetamine produced insignificant alteration in flow. Solid excipients, cornstarch, and talcum powder when injected intra-arterially decreased flow, and vascular obstruction was shown angiographically. These data suggest that vasospasm is not a primary response of intra-arterial injection of drugs of abuse.",
+        "journal": "Surgery",
+        "year": "1976",
+        "evidence_id": "PMID:943854"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:1761730",
+      "kind": "literature",
+      "summary": "Drug effects on orthostatic intolerance induced by bedrest. (Journal of clinical pharmacology, 1991)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "1761730",
+        "title": "Drug effects on orthostatic intolerance induced by bedrest.",
+        "abstract": "Effective and practical preventive procedures for postflight orthostatic intolerance are highly desirable. The current practice of attempts to expand plasma volume by ingestion of salt and fluids before reentry has proven benefits. This study evaluated alternative options using fludrocortisone (F) to expand plasma volume (PV), dextroamphetamine (Dex) to enhance norepinephrine (NE) release and atropine (A) to reduce the effects of vagal stimulation. Seven subjects with proven post-bedrest orthostatic intolerance returned for a 7-day 6 degrees head-down bedrest study. F (0.2 mg) was given at 8:00 AM and 8:00 PM the day before and 8:00 AM the day the subjects got out of bed (2 hours before standing). PV was measured before and 1 hour after the last dose of F. D (5 mg) and A (0.8 mg) were then taken orally 1 hour before the stand test. F expanded PV by 16% and caused sodium retention. Four of the 7 subjects stood for 1 hour post-bedrest and HR, plasma NE and PRA responses to standing were greatly enhanced and sustained. Although there was a narrowing of pulse pressure, the ability to overcome orthostatic intolerance with these countermeasures was largely due to vasoconstriction and sustained high heart rate. The existing literature on pharmacologic countermeasures for post-flight and post-bedrest orthostatic hypotension is reviewed, and the results are discussed in that context.",
+        "journal": "Journal of clinical pharmacology",
+        "year": "1991",
+        "evidence_id": "PMID:1761730"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The side effect of PERIPHERAL VASCULAR DISORDER is not listed on the label in force on 20120531 [E1]. There are no statistical signals from the FAERS reports [E2] and no relevant papers found that discuss this specific side effect for dextroamphetamine [E3] [E4] [E5]. Therefore, there is insufficient evidence to categorize this as a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dextroamphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,191 @@
+{
+  "drug": "levetiracetam",
+  "event": "dyspnea",
+  "event_terms": [
+    "DYSPNOEA"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:2919e43b-69a8-434c-a2d2-1f3ecd7554c0:v4",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20091204): DYSPNOEA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levetiracetam",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20091204",
+        "terms": [
+          {
+            "term": "DYSPNOEA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:2919e43b-69a8-434c-a2d2-1f3ecd7554c0:v4"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levetiracetam|DYSPNOEA|20111231",
+      "kind": "faers",
+      "summary": "250 FAERS reports of levetiracetam + DYSPNOEA by 20111231; PRR 0.63, ROR 0.62 (95% CI 0.55-0.71), chi-square 56.1",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 250,
+        "b": 12213,
+        "c": 83723,
+        "d": 2544123,
+        "evidence_id": "FAERS:levetiracetam|DYSPNOEA|20111231",
+        "stats": {
+          "a": 250,
+          "b": 12213,
+          "c": 83723,
+          "d": 2544123,
+          "prr": 0.6296113413636114,
+          "ror": 0.6220294888573397,
+          "ror_low": 0.5487125981618555,
+          "ror_high": 0.7051427036745237,
+          "chi2": 56.09507836678305,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levetiracetam|DYSPNOEA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levetiracetam + event up to 20111231 (last years: 2008: 21, 2009: 31, 2010: 66, 2011: 50)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 16
+          },
+          {
+            "year": 2005,
+            "reports": 15
+          },
+          {
+            "year": 2006,
+            "reports": 30
+          },
+          {
+            "year": 2007,
+            "reports": 18
+          },
+          {
+            "year": 2008,
+            "reports": 21
+          },
+          {
+            "year": 2009,
+            "reports": 31
+          },
+          {
+            "year": 2010,
+            "reports": 66
+          },
+          {
+            "year": 2011,
+            "reports": 50
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levetiracetam|DYSPNOEA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:levetiracetam|DYSPNOEA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levetiracetam + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The side effect of dyspnea is not listed on the label in force on 20111231 [E1]. There are 250 FAERS reports of levetiracetam + dyspnea by 20111231, with a PRR of 0.63 and ROR of 0.62, indicating a statistical signal [E2]. No relevant PubMed papers were found by 20111231 [E4].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

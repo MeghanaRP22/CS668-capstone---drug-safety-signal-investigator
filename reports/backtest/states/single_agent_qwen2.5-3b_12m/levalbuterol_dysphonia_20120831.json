@@ -1,0 +1,219 @@
+{
+  "drug": "levalbuterol",
+  "event": "dysphonia",
+  "event_terms": [
+    "DYSPHONIA",
+    "SPASMODIC DYSPHONIA",
+    "APHONIA"
+  ],
+  "as_of": "20120831",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:206bbdec-04f0-40e3-a259-32fc6bce20d8:v3",
+      "kind": "label",
+      "summary": "Label in force on 20120831 (published 20110502): DYSPHONIA NOT on the label; SPASMODIC DYSPHONIA NOT on the label; APHONIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levalbuterol",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110502",
+        "terms": [
+          {
+            "term": "DYSPHONIA",
+            "on_label": false
+          },
+          {
+            "term": "SPASMODIC DYSPHONIA",
+            "on_label": false
+          },
+          {
+            "term": "APHONIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:206bbdec-04f0-40e3-a259-32fc6bce20d8:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levalbuterol|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20120831",
+      "kind": "faers",
+      "summary": "3 FAERS reports of levalbuterol + DYSPHONIA/SPASMODIC DYSPHONIA/APHONIA by 20120831; PRR 2.72, ROR 2.73 (95% CI 0.88-8.52), chi-square 3.3",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "a": 3,
+        "b": 318,
+        "c": 10691,
+        "d": 3095988,
+        "evidence_id": "FAERS:levalbuterol|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20120831",
+        "stats": {
+          "a": 3,
+          "b": 318,
+          "c": 10691,
+          "d": 3095988,
+          "prr": 2.7157780542110275,
+          "ror": 2.7319646396281123,
+          "ror_low": 0.8762802434638524,
+          "ror_high": 8.517401650726875,
+          "chi2": 3.262306235245588,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levalbuterol|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20120831",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levalbuterol + event up to 20120831 (last years: 2009: 0, 2010: 0, 2011: 1, 2012: 1)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levalbuterol|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20120831"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:levalbuterol|DYSPHONIA+SPASMODIC DYSPHONIA+APHONIA|20120831",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levalbuterol + event by 20120831",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": "20120831",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120831",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Levalbuterol's side effect of dysphonia is not listed on the label [E1]. There are no relevant PubMed papers found [E4]. The number of reports is insufficient to determine if there is a statistical signal [E2].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "DYSPHONIA",
+          "SPASMODIC DYSPHONIA",
+          "APHONIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

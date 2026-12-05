@@ -1,0 +1,215 @@
+{
+  "drug": "clopidogrel",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:clopidogrel|20111231",
+      "kind": "label",
+      "summary": "No label version for clopidogrel was found in force on 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": null
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:clopidogrel|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of clopidogrel + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231; PRR 0.17, ROR 0.17 (95% CI 0.08-0.37), chi-square 27.3",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 44190,
+        "c": 2357,
+        "d": 2593755,
+        "evidence_id": "FAERS:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+        "stats": {
+          "a": 7,
+          "b": 44190,
+          "c": 2357,
+          "d": 2593755,
+          "prr": 0.1744492436182357,
+          "ror": 0.17431847069914377,
+          "ror_low": 0.08300615193172695,
+          "ror_high": 0.3660804472887945,
+          "chi2": 27.2908862011354,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20111231 (last years: 2008: 0, 2009: 1, 2010: 1, 2011: 1)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:clopidogrel|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The clopidogrel label was not found in force on 20111231, and the 7 FAERS reports of clopidogrel + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231 show a PRR of 0.17 and ROR of 0.17 with a 95% CI of 0.08-0.37, indicating a statistical signal. No relevant PubMed papers were found by 20111231.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}
