@@ -1,0 +1,52 @@
+{
+ "config": {
+  "cmd": "train",
+  "base": "/content/ft/base",
+  "data": "data/finetune/sft",
+  "out": "/content/drive/MyDrive/verisignal_ft/lora",
+  "epochs": 2,
+  "lr": 0.0002,
+  "rank": 16,
+  "alpha": 32,
+  "accum": 16,
+  "max_len": 8192,
+  "seed": 7
+ },
+ "examples": {
+  "train": 2402,
+  "val": 181
+ },
+ "skipped": {
+  "train": 0,
+  "val": 0
+ },
+ "lora_layers": 128,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_loss": 0.11918686494045728,
+   "val_loss": 0.14215758299494927,
+   "minutes": 25.9
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.06600309411259943,
+   "val_loss": 0.13255091236283292,
+   "minutes": 49.7
+  }
+ ],
+ "loss_check": {
+  "reply_loss": 1.8069015741348267,
+  "model_loss": 1.8069015741348267,
+  "tokens": 321
+ },
+ "val_loss_before": 0.29426712307176195,
+ "chosen_epoch": 2,
+ "versions": {
+  "torch": "2.9.1+cu126",
+  "transformers": "5.22.1",
+  "peft": "0.22.0",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "dtype": "bfloat16"
+ }
+}

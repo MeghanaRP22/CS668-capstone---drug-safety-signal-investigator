@@ -1,0 +1,5 @@
+ft-q4_k_m.gguf: 2026-12-03 05:56 UTC adapter=/content/drive/MyDrive/verisignal_ft/lora/adapter llama.cpp=b12411 sha256=1a8511e990ad5a7c68a774ca6cdd0abe35d0d71a4dba38b1a64c222790cc4723
+base-q4_k_m.gguf: 2026-12-03 05:59 UTC adapter=none llama.cpp=b12411 sha256=c1aa6919b4b7412c70d4621e14d8a39180289f58d90fdb67189937d4678ee562
+ft-q4_k_m.gguf: 2026-12-03 12:30 UTC adapter=/content/drive/MyDrive/verisignal_ft/lora/adapter llama.cpp=b12177 sha256=62a25ff4baf3a166cd4dbb46472bee7377cd45f78fc6a23bdde8e094f681de5a
+base-q4_k_m.gguf: 2026-12-03 12:33 UTC adapter=none llama.cpp=b12177 sha256=c991fbbbf2b37b4a69ca7ee5b744e00166df15ae72ca504ea3850321f2473a4c
+ft-q4_k_m.gguf: 2026-12-03 12:56 UTC adapter=/content/drive/MyDrive/verisignal_ft/lora/adapter llama.cpp=b12177 sha256=62a25ff4baf3a166cd4dbb46472bee7377cd45f78fc6a23bdde8e094f681de5a
