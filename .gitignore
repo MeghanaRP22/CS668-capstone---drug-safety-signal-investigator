@@ -234,3 +234,10 @@ finetune/run_log.txt
 finetune/*.gguf
 finetune/dsi-qwen-lora/
 reports/backtest/*_run_log.txt
+
+# Private working files (never commit)
+finetune/train_readable.csv
+history.txt
+backtest_context.txt
+eda_figures/
+app/streamlit_app_backup.py

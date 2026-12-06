@@ -115,6 +115,10 @@ Each run writes a per-case CSV, a summary JSON and one saved state per case
 The GGUF and adapter files are large and are not stored in Git; they can be
 rebuilt with the notebook.
 
+Note on the notebook outputs: cells 9 to 11 show Google Drive "mount failed"
+errors from a dropped Colab session. Cell 12 remounts Drive and cell 14 repeats
+the base vs fine-tuned test; no results were changed.
+
 ## Known limitations
 
 - One time window (12 months before the label change); 133 scored pairs, so
