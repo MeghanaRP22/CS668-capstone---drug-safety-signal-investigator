@@ -1,0 +1,56 @@
+== 6. Multi-agent pilot: 60 tasks done (30 true warnings, 30 negative controls), cut-off(s) [12]
+stats           sens 17/30 = 0.57  false+ 8/30 = 0.27  AUC 0.700 [0.563, 0.837]
+no_tools        sens 24/30 = 0.80  false+ 28/30 = 0.93  AUC 0.554 [0.448, 0.660]
+single          sens 17/30 = 0.57  false+ 8/30 = 0.27  AUC 0.699 [0.567, 0.832]
+multi_noverify  sens 18/30 = 0.60  false+ 8/30 = 0.27  AUC 0.721 [0.594, 0.848]
+multi           sens 18/30 = 0.60  false+ 8/30 = 0.27  AUC 0.734 [0.609, 0.860]
+multi_rule      sens 19/30 = 0.63  false+ 8/30 = 0.27  AUC 0.734 [0.609, 0.860]
+multi_guard     sens 20/30 = 0.67  false+ 8/30 = 0.27  AUC 0.728 [0.600, 0.855]
+multi vs multi_noverify: dAUC +0.013 [-0.014, 0.040] drug bootstrap [-0.009, 0.037] p=0.331 holm=0.993; true warnings only A 0, only B 0 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+multi vs single: dAUC +0.035 [-0.016, 0.086] drug bootstrap [-0.016, 0.088] p=0.181 holm=0.725; true warnings only A 2, only B 1 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+multi vs stats: dAUC +0.034 [-0.042, 0.111] drug bootstrap [-0.036, 0.109] p=0.379 holm=0.993; true warnings only A 3, only B 2 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+multi vs no_tools: dAUC +0.181 [0.022, 0.339] drug bootstrap [0.067, 0.288] p=0.026 holm=0.129; true warnings only A 3, only B 9 (McNemar p=0.146); false alarms only A 1, only B 21 (p=0.000)
+single vs stats: dAUC -0.001 [-0.068, 0.067] drug bootstrap [-0.061, 0.062] p=0.987 holm=0.993; true warnings only A 2, only B 2 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+multi_rule vs multi: dAUC +0.000 [0.000, 0.000] drug bootstrap [0.000, 0.000] p=1.000 holm=1.000; true warnings only A 1, only B 0 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+multi_guard vs multi: dAUC -0.007 [-0.051, 0.038] drug bootstrap [-0.056, 0.043] p=0.771 holm=0.771; true warnings only A 2, only B 0 (McNemar p=0.500); false alarms only A 0, only B 0 (p=1.000)
+Verifier: 244 drafted claims, 14 removed (5.7%): ID check 1, number check 0, meaning check (LLM) 13. Tasks with a removal 14/60; verdict changed on reassessment 1; mean score change +0.021
+Verdict rule: changed 3/60 verdicts; true warnings gained 1, lost 0 (McNemar p=1.000); false alarms added 0, removed 0 (p=1.000)
+  Atazanavir|Anaphylaxis (neg): known -> insufficient; in label False, ROR signal False, articles 0
+  Exemestane|Severe bullous dermatitis (neg): known -> insufficient; in label False, ROR signal False, articles 0
+  Ketoconazole|Anaphylaxis (pos): known -> new signal; in label False, ROR signal True, articles 4
+Orchestrator: 3.0 questions per task; all three agents consulted in 58/60; Data agent forced in 0; follow-up question in 1; no final findings (step limit) in 0
+  data       61 answers; used its tool in 61 (100%); cited an evidence ID in 59 (97%)
+  label      58 answers; used its tool in 58 (100%); cited an evidence ID in 58 (100%)
+  literature 58 answers; used its tool in 58 (100%); cited an evidence ID in 48 (83%)
+  Data agent fidelity: states the tool's report count in 59/60; states its ROR in 49/49
+  Assessor label rule: consistent in 55/58; 'known' without label support 3; label lists event but not 'known' 0
+  Cost: 2.4 min and 3.3 tool calls per task
+Specialist number check (multi_guard, 60 tasks): 2/175 answers had an unverified number ({'data': 1, 'label': 0, 'literature': 1}); fixed on rewrite 1/2
+LaTeX written to ../a100_full/results/draft2_pilot.json
+
+== 7. Full run at 12 months: 137 tasks done (62 true warnings, 75 negative controls), cut-off(s) [12]
+stats           sens 32/62 = 0.52  false+ 15/75 = 0.20  AUC 0.711 [0.623, 0.800]
+single          sens 32/62 = 0.52  false+ 16/75 = 0.21  AUC 0.702 [0.615, 0.789]
+multi_noverify  sens 34/62 = 0.55  false+ 17/75 = 0.23  AUC 0.724 [0.640, 0.808]
+multi           sens 34/62 = 0.55  false+ 15/75 = 0.20  AUC 0.747 [0.666, 0.829]
+multi_rule      sens 35/62 = 0.56  false+ 15/75 = 0.20  AUC 0.747 [0.666, 0.829]
+multi vs multi_noverify: dAUC +0.023 [0.001, 0.046] drug bootstrap [0.006, 0.044] p=0.043 holm=0.151; true warnings only A 0, only B 0 (McNemar p=1.000); false alarms only A 0, only B 2 (p=0.500)
+multi vs single: dAUC +0.046 [0.003, 0.089] drug bootstrap [0.009, 0.088] p=0.038 holm=0.151; true warnings only A 3, only B 1 (McNemar p=0.625); false alarms only A 0, only B 1 (p=1.000)
+multi vs stats: dAUC +0.036 [-0.016, 0.088] drug bootstrap [-0.016, 0.088] p=0.174 holm=0.348; true warnings only A 4, only B 2 (McNemar p=0.688); false alarms only A 0, only B 0 (p=1.000)
+single vs stats: dAUC -0.010 [-0.050, 0.031] drug bootstrap [-0.049, 0.029] p=0.642 holm=0.642; true warnings only A 2, only B 2 (McNemar p=1.000); false alarms only A 1, only B 0 (p=1.000)
+multi_rule vs multi: dAUC +0.000 [0.000, 0.000] drug bootstrap [0.000, 0.000] p=1.000 holm=1.000; true warnings only A 1, only B 0 (McNemar p=1.000); false alarms only A 0, only B 0 (p=1.000)
+Verifier: 567 drafted claims, 35 removed (6.2%): ID check 2, number check 1, meaning check (LLM) 32. Tasks with a removal 34/137; verdict changed on reassessment 7; mean score change -0.019
+Verdict rule: changed 4/137 verdicts; true warnings gained 1, lost 0 (McNemar p=1.000); false alarms added 0, removed 0 (p=1.000)
+  Alfuzosin|Movement disorders (neg): known -> insufficient; in label False, ROR signal False, articles 0
+  Atazanavir|Anaphylaxis (neg): known -> insufficient; in label False, ROR signal False, articles 0
+  Exemestane|Severe bullous dermatitis (neg): known -> insufficient; in label False, ROR signal False, articles 0
+  Ketoconazole|Anaphylaxis (pos): known -> new signal; in label False, ROR signal True, articles 4
+Orchestrator: 2.9 questions per task; all three agents consulted in 128/137; Data agent forced in 0; follow-up question in 4; no final findings (step limit) in 0
+  data       141 answers; used its tool in 141 (100%); cited an evidence ID in 138 (98%)
+  label      128 answers; used its tool in 128 (100%); cited an evidence ID in 127 (99%)
+  literature 128 answers; used its tool in 128 (100%); cited an evidence ID in 96 (75%)
+  Data agent fidelity: states the tool's report count in 136/137; states its ROR in 108/108
+  Assessor label rule: consistent in 124/128; 'known' without label support 4; label lists event but not 'known' 0
+  Cost: 2.4 min and 3.3 tool calls per task
+Specialist number check (multi_guard, 60 tasks): 2/175 answers had an unverified number ({'data': 1, 'label': 0, 'literature': 1}); fixed on rewrite 1/2
+LaTeX written to ../a100_full/results/draft2_full12.json
