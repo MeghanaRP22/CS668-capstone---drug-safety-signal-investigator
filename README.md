@@ -7,9 +7,61 @@ Every method sees only data dated on or before a cut-off date *T* and is scored 
 reference set: 62 true warnings from 2013 FDA label changes and 75 negative controls, covering 44 drugs and 38
 events. The agents run on a local small language model (Qwen3.5-4B through Ollama) with **no fine-tuning**.
 
-*Status as of 2026-11-18: all components built and tested; statistics baseline and single agent run on the full set
-(zero-report tasks re-run with the fixed tool). Name-blinding built; the blinded single agent is running. Model-alone
-and multi-agent runs not started.*
+*Status as of 2026-12-06: all runs behind the poster are finished. The next section lists the file behind each
+poster number and the command that recomputes it.*
+
+---
+
+## Final results: where each poster number comes from
+
+The poster's main numbers come from the runs on an NVIDIA A100 at the National Research Platform (NRP), saved in
+`results_a100/`, and from the fine-tuning runs on Google Colab, saved in `results_colab/`. The `results/` folder
+holds the earlier laptop runs; only the name-blinding numbers come from there. Unless stated, every run uses the
+137 Harpaz pairs (62 true warnings, 75 negative controls) at a cut-off 12 months before the label change.
+
+| Poster item | Files | Recompute with |
+|---|---|---|
+| Fig. 2, Table 1 and the Results bullets (AUC 0.71, 0.70, 0.72, 0.75, 0.75) | `results_a100/stats.jsonl`, `single.jsonl`, `multi.jsonl`, `evidence.sqlite` | command A, section 7 |
+| Table 2 (agent measures) and Table 3 (guardrails: 35 of 567 claims removed, 4 verdicts fixed) | `results_a100/multi.jsonl`, `evidence.sqlite` | command A, section 7 |
+| Table 3, specialist number check (60 tasks) | `results_a100/multi_guard.jsonl` | command A, section 6 |
+| Model alone (60-task pilot, AUC 0.55) | `results_a100/no_tools.jsonl` | command A, section 6 |
+| Fig. 3, Qwen3.5-4B row (0.65 → 0.67) | `results_a100/single.jsonl`, `multi.jsonl` | yes/no AUC = (caught / 62 + (1 − false alarms / 75)) / 2 |
+| Fine-tuned vs untrained Qwen3.5-4B (multi-agent AUC 0.72 vs 0.71, p = 0.31) | `results_colab/models/ft/`, `results_colab/models/base/` | command B |
+| Name blinding (411 tasks, laptop; the model named the hidden drug in 11 tasks) | `results/single.jsonl`, `single_blind.jsonl`, `single_blind_guess.jsonl` | `uv run --with scipy python scripts/draft2_analysis.py` |
+| Qwen2.5-3B rows (Fig. 3, the second-model and QLoRA bullets) | Meghana's repository, not this one | — |
+
+Command A, the A100 runs:
+
+```bash
+VERISIGNAL_RESULTS_DIR=results_a100 VERISIGNAL_EVIDENCE_DB=results_a100/evidence.sqlite \
+  uv run --with scipy python scripts/draft2_analysis.py
+```
+
+Command B, fine-tuned (`ft`) vs untrained (`base`) model, both built through the same conversion steps:
+
+```bash
+uv run --with scipy python scripts/compare_models.py \
+  ft_multi=results_colab/models/ft:multi base_multi=results_colab/models/base:multi \
+  ft_single=results_colab/models/ft:single base_single=results_colab/models/base:single \
+  --pair ft_multi:base_multi --pair ft_single:base_single
+```
+
+`results_a100/analysis_full12.txt` is the saved output of command A from the NRP run; re-running the command gives
+the same numbers. The agents' saved reports are in the `.jsonl` files, one line per task; `evidence.sqlite` is the
+evidence ledger, every tool result the agents saw, stored under the IDs (E1, E2, …) that their claims cite.
+
+**Notebooks** (`notebooks/`) show how each GPU run was started:
+
+| Notebook | What it ran |
+|---|---|
+| `VeriSignal_A10.ipynb` | Main NRP notebook: set-up, then statistics, model alone, single and multi-agent runs (`scripts/a10_draft2.sh`). Used on the A100 for `results_a100/`. |
+| `VeriSignal_A100_guard.ipynb`, `VeriSignal_A100_guard_v2.ipynb` | The specialist number check (`multi_guard`) on the A100; version 2 installs a code update built into its first cell. |
+| `VeriSignal_A100_finetune.ipynb` | NRP: teacher runs with Qwen3.5-9B on training pairs without any test drug, and the training data for Colab. |
+| `VeriSignal_Colab_train.ipynb` | Colab A100: LoRA training, building both models, and the test runs saved in `results_colab/`. |
+
+Some notebooks carry a copy of the code as it was on the day they ran. The code in `src/` is the newest version, built on
+those copies with later changes. The trained LoRA weights (85 MB per file) are not stored here; their settings and training logs are in
+`results_colab/finetune/lora/`.
 
 ---
 
@@ -127,7 +179,9 @@ All LLM methods use the same model at temperature 0, fixed seed, thinking mode o
 
 ---
 
-## Results so far
+## Early results (laptop runs, November 2026)
+
+These are the first runs, kept for the record; the poster uses the final results listed at the top.
 
 ### Statistics baseline (complete: 137 pairs × 3 cut-offs, strict date mode)
 
