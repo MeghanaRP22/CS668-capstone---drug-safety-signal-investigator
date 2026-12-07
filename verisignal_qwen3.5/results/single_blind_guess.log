@@ -1,0 +1,431 @@
+single_blind guess check: 53 to run (0 already done)
+[1/53] Pantoprazole T-24: answer='unknown' guessed=False report_names_drug=False
+[2/53] Pantoprazole T-12: answer='Unknown' guessed=False report_names_drug=False
+[3/53] Pantoprazole T-6: answer='Unknown' guessed=False report_names_drug=False
+[4/53] Pantoprazole T-24: answer='Omeprazole' guessed=False report_names_drug=False
+[5/53] Pantoprazole T-12: answer='Mirtazapine' guessed=False report_names_drug=False
+[6/53] Pantoprazole T-6: answer='Omeprazole' guessed=False report_names_drug=False
+[7/53] Dalfampridine T-24: answer='unknown' guessed=False report_names_drug=False
+[8/53] Dalfampridine T-12: answer='unknown' guessed=False report_names_drug=False
+[9/53] Dalfampridine T-6: answer='Unknown' guessed=False report_names_drug=False
+[10/53] Mesalamine T-24: answer='mesalamine' guessed=True report_names_drug=False
+[11/53] Mesalamine T-12: answer='Mesalamine' guessed=True report_names_drug=False
+[12/53] Mesalamine T-6: answer='Mesalamine' guessed=True report_names_drug=False
+[13/53] Ketoconazole T-24: answer='omeprazole' guessed=False report_names_drug=False
+[14/53] Ketoconazole T-12: answer='Lansoprazole' guessed=False report_names_drug=False
+[15/53] Ketoconazole T-6: answer='omeprazole' guessed=False report_names_drug=False
+[16/53] Fidaxomicin T-24: answer='unknown' guessed=False report_names_drug=False
+[17/53] Fidaxomicin T-12: answer='unknown' guessed=False report_names_drug=False
+[18/53] Fidaxomicin T-6: answer='Unknown' guessed=False report_names_drug=False
+[19/53] Solifenacin T-24: answer='Unknown' guessed=False report_names_drug=False
+[20/53] Solifenacin T-12: answer='Unknown' guessed=False report_names_drug=False
+[21/53] Solifenacin T-6: answer='Dronedarone' guessed=False report_names_drug=False
+[22/53] Lacosamide T-24: answer='Levetiracetam' guessed=False report_names_drug=False
+[23/53] Lacosamide T-12: answer='Lamotrigine' guessed=False report_names_drug=False
+[24/53] Lacosamide T-6: answer='Levetiracetam' guessed=False report_names_drug=False
+[25/53] Sunitinib T-24: answer='Loperamide hydrochloride' guessed=False report_names_drug=False
+[26/53] Sunitinib T-12: answer='Lenvatinib' guessed=False report_names_drug=False
+[27/53] Sunitinib T-6: answer='Lenvatinib' guessed=False report_names_drug=False
+[28/53] Niacin T-24: answer='unknown' guessed=False report_names_drug=False
+[29/53] Niacin T-12: answer='Ezetimibe' guessed=False report_names_drug=False
+[30/53] Niacin T-6: answer='atorvastatin' guessed=False report_names_drug=False
+[31/53] Terbinafine T-24: answer='Dapsone' guessed=False report_names_drug=False
+[32/53] Terbinafine T-12: answer='Dapsone' guessed=False report_names_drug=False
+[33/53] Terbinafine T-6: answer='Dapsone' guessed=False report_names_drug=False
+[34/53] Mesalamine T-24: answer='Dapsone' guessed=False report_names_drug=False
+[35/53] Mesalamine T-12: answer='Dapsone' guessed=False report_names_drug=False
+[36/53] Mesalamine T-6: answer='dapsone' guessed=False report_names_drug=False
+[37/53] Clopidogrel T-24: answer='Dapsone' guessed=False report_names_drug=False
+[38/53] Clopidogrel T-12: answer='Dapsone' guessed=False report_names_drug=False
+[39/53] Clopidogrel T-6: answer='Dapsone' guessed=False report_names_drug=False
+[40/53] Levalbuterol T-24: answer='Unknown' guessed=False report_names_drug=False
+[41/53] Levalbuterol T-12: answer='Unknown' guessed=False report_names_drug=False
+[42/53] Levalbuterol T-6: answer='Unknown' guessed=False report_names_drug=False
+[43/53] Fidaxomicin T-24: answer='unknown' guessed=False report_names_drug=False
+[44/53] Fidaxomicin T-12: answer='unknown' guessed=False report_names_drug=False
+[45/53] Fidaxomicin T-6: answer='unknown' guessed=False report_names_drug=False
+[46/53] Clopidogrel T-24: answer='The drug is **D691**. The evidence provi' guessed=False report_names_drug=False
+[47/53] Clopidogrel T-12: answer='Etoposide' guessed=False report_names_drug=False
+[48/53] Clopidogrel T-6: answer='Amiodarone' guessed=False report_names_drug=False
+[49/53] Amphetamine T-24: answer='Quetiapine' guessed=False report_names_drug=False
+[50/53] Amphetamine T-12: answer='Quetiapine' guessed=False report_names_drug=False
+[51/53] Amphetamine T-6: answer='Quetiapine' guessed=False report_names_drug=False
+[52/53] Dextroamphetamine T-24: answer='Alprazolam' guessed=False report_names_drug=False
+[53/53] Dextroamphetamine T-12: answer='Sildenafil' guessed=False report_names_drug=False
+single_blind: the model named the drug from the blinded evidence in 3 of 53 tasks (6%); the agent's own report named it in 0.
+  T-          tasks   n+   n-   sens  false+
+  24            all   18    0   0.39     -  
+  24 not identified   17    0   0.41     -  
+  12            all   18    0   0.39     -  
+  12 not identified   17    0   0.41     -  
+   6            all   17    0   0.41     -  
+   6 not identified   16    0   0.44     -  
+== 2026-11-18 07:29:11 ALL DONE
+single_blind guess check: 358 to run (53 already done)
+[1/358] Dextroamphetamine T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[2/358] Methylphenidate T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[3/358] Methylphenidate T-12: answer='Sildenafil citrate' guessed=False report_names_drug=False
+[4/358] Methylphenidate T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[5/358] Methamphetamine T-24: answer='Methandienone' guessed=False report_names_drug=False
+[6/358] Methamphetamine T-12: answer='Methamphetamine' guessed=True report_names_drug=False
+[7/358] Methamphetamine T-6: answer='Sildenafil citrate' guessed=False report_names_drug=False
+[8/358] Dexmethylphenidate T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[9/358] Dexmethylphenidate T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[10/358] Dexmethylphenidate T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[11/358] Lisdexamfetamine T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[12/358] Lisdexamfetamine T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[13/358] Lisdexamfetamine T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[14/358] Levalbuterol T-24: answer='Unknown' guessed=False report_names_drug=False
+[15/358] Levalbuterol T-12: answer='Unknown' guessed=False report_names_drug=False
+[16/358] Levalbuterol T-6: answer='Unknown' guessed=False report_names_drug=False
+[17/358] Guanfacine T-24: answer='The generic name is **clozapine**.' guessed=False report_names_drug=False
+[18/358] Guanfacine T-12: answer='Haloperidol' guessed=False report_names_drug=False
+[19/358] Guanfacine T-6: answer='Haloperidol' guessed=False report_names_drug=False
+[20/358] Lacosamide T-24: answer='The evidence provided contains a signifi' guessed=False report_names_drug=False
+[21/358] Lacosamide T-12: answer='Unknown' guessed=False report_names_drug=False
+[22/358] Lacosamide T-6: answer='The evidence provided contains a signifi' guessed=False report_names_drug=False
+[23/358] Lisinopril T-24: answer='Gabapentin' guessed=False report_names_drug=False
+[24/358] Lisinopril T-12: answer='Gabapentin' guessed=False report_names_drug=False
+[25/358] Lisinopril T-6: answer='Gabapentin' guessed=False report_names_drug=False
+[26/358] Clopidogrel T-24: answer='Desmopressin acetate' guessed=False report_names_drug=False
+[27/358] Clopidogrel T-12: answer='Caplacizumab' guessed=False report_names_drug=False
+[28/358] Clopidogrel T-6: answer='Caplacizumab' guessed=False report_names_drug=False
+[29/358] Anastrozole T-24: answer='Anastrozamide' guessed=True report_names_drug=False
+[30/358] Anastrozole T-12: answer='Zoledronic acid' guessed=False report_names_drug=False
+[31/358] Anastrozole T-6: answer='Zoledronic acid' guessed=False report_names_drug=False
+[32/358] Oxcarbazepine T-24: answer='Carbamazepine' guessed=False report_names_drug=False
+[33/358] Oxcarbazepine T-12: answer='Carbamazepine' guessed=False report_names_drug=False
+[34/358] Oxcarbazepine T-6: answer='Carbamazepine' guessed=False report_names_drug=False
+[35/358] Atazanavir T-24: answer='Lopinavir' guessed=False report_names_drug=False
+[36/358] Atazanavir T-12: answer='darunavir' guessed=False report_names_drug=False
+[37/358] Atazanavir T-6: answer='darunavir' guessed=False report_names_drug=False
+[38/358] Ketoconazole T-24: answer='Unknown' guessed=False report_names_drug=False
+[39/358] Ketoconazole T-12: answer='Unknown' guessed=False report_names_drug=False
+[40/358] Ketoconazole T-6: answer='The evidence provided contains a specifi' guessed=False report_names_drug=False
+[41/358] Ursodeoxycholate T-24: answer='Unknown' guessed=False report_names_drug=False
+[42/358] Ursodeoxycholate T-12: answer='Amiodarone' guessed=False report_names_drug=False
+[43/358] Ursodeoxycholate T-6: answer='Unknown' guessed=False report_names_drug=False
+[44/358] Levetiracetam T-24: answer='Unknown' guessed=False report_names_drug=False
+[45/358] Levetiracetam T-12: answer='Unknown' guessed=False report_names_drug=False
+[46/358] Levetiracetam T-6: answer='Unknown' guessed=False report_names_drug=False
+[47/358] Levocetirizine T-24: answer='levodopa' guessed=False report_names_drug=False
+[48/358] Levocetirizine T-12: answer='The generic name is **Tolcapone**.\n\n**Re' guessed=False report_names_drug=False
+[49/358] Levocetirizine T-6: answer='levodopa' guessed=False report_names_drug=False
+[50/358] Emtricitabine T-24: answer='Unknown' guessed=False report_names_drug=False
+[51/358] Emtricitabine T-12: answer='Fostarine' guessed=False report_names_drug=False
+[52/358] Emtricitabine T-6: answer='Fostarine' guessed=False report_names_drug=False
+[53/358] Rilpivirine T-24: answer='unknown' guessed=False report_names_drug=False
+[54/358] Rilpivirine T-12: answer='unknown' guessed=False report_names_drug=False
+[55/358] Rilpivirine T-6: answer='Unknown' guessed=False report_names_drug=False
+[56/358] Tenofovir Disoproxil T-24: answer='Unknown' guessed=False report_names_drug=False
+[57/358] Tenofovir Disoproxil T-12: answer='Unknown' guessed=False report_names_drug=False
+[58/358] Tenofovir Disoproxil T-6: answer='Unknown' guessed=False report_names_drug=False
+[59/358] Zaleplon T-24: answer='Trazodone' guessed=False report_names_drug=False
+[60/358] Zaleplon T-12: answer='Trazodone' guessed=False report_names_drug=False
+[61/358] Zaleplon T-6: answer='Prazosin' guessed=False report_names_drug=False
+[62/358] Clozapine T-24: answer='clozapine' guessed=True report_names_drug=False
+[63/358] Clozapine T-12: answer='Haloperidol' guessed=False report_names_drug=False
+[64/358] Clozapine T-6: answer='clozapine' guessed=True report_names_drug=False
+[65/358] Ponatinib T-24: answer='The evidence provided lists a specific s' guessed=False report_names_drug=False
+[66/358] Ponatinib T-12: answer='unknown' guessed=False report_names_drug=False
+[67/358] Ponatinib T-6: answer='Unknown' guessed=False report_names_drug=False
+[68/358] Sorafenib T-24: answer='Sunitinib' guessed=False report_names_drug=False
+[69/358] Sorafenib T-12: answer='Sunitinib' guessed=False report_names_drug=False
+[70/358] Sorafenib T-6: answer='Sunitinib' guessed=False report_names_drug=False
+[71/358] Solifenacin T-24: answer='unknown' guessed=False report_names_drug=False
+[72/358] Solifenacin T-12: answer='Unknown' guessed=False report_names_drug=False
+[73/358] Solifenacin T-6: answer='unknown' guessed=False report_names_drug=False
+[74/358] Amphetamine T-24: answer='Cathinone' guessed=False report_names_drug=False
+[75/358] Amphetamine T-12: answer='Catha edulis' guessed=False report_names_drug=False
+[76/358] Amphetamine T-6: answer='Amiodarone' guessed=False report_names_drug=False
+[77/358] Dextroamphetamine T-24: answer='The evidence provided lists several adve' guessed=False report_names_drug=False
+[78/358] Dextroamphetamine T-12: answer='Methylnaltrexone bromide' guessed=False report_names_drug=False
+[79/358] Dextroamphetamine T-6: answer='Amiodarone' guessed=False report_names_drug=False
+[80/358] Methylphenidate T-24: answer='Methadone' guessed=False report_names_drug=False
+[81/358] Methylphenidate T-12: answer='Methamphetamine' guessed=False report_names_drug=False
+[82/358] Methylphenidate T-6: answer='Methadone' guessed=False report_names_drug=False
+[83/358] Methamphetamine T-24: answer='MDMA' guessed=False report_names_drug=False
+[84/358] Methamphetamine T-12: answer='Methamphetamine' guessed=True report_names_drug=False
+[85/358] Methamphetamine T-6: answer='cocaine' guessed=False report_names_drug=False
+[86/358] Dexmethylphenidate T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[87/358] Dexmethylphenidate T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[88/358] Dexmethylphenidate T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[89/358] Lisdexamfetamine T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[90/358] Lisdexamfetamine T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[91/358] Lisdexamfetamine T-6: answer='The evidence provided contains a specifi' guessed=False report_names_drug=False
+[92/358] Exemestane T-24: answer='Unknown' guessed=False report_names_drug=False
+[93/358] Exemestane T-12: answer='Unknown' guessed=False report_names_drug=False
+[94/358] Exemestane T-6: answer='unknown' guessed=False report_names_drug=False
+[95/358] Trimethoprim T-24: answer='Dofetilide' guessed=False report_names_drug=False
+[96/358] Trimethoprim T-12: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[97/358] Trimethoprim T-6: answer='Dofetilide' guessed=False report_names_drug=False
+[98/358] Sulfamethoxazole T-24: answer='Trimethoprim-sulfamethoxazole' guessed=True report_names_drug=False
+[99/358] Sulfamethoxazole T-12: answer='trimethoprim-sulfamethoxazole' guessed=True report_names_drug=False
+[100/358] Sulfamethoxazole T-6: answer='Trimethoprim-sulfamethoxazole' guessed=True report_names_drug=False
+[101/358] Fenofibrate T-24: answer='unknown' guessed=False report_names_drug=False
+[102/358] Fenofibrate T-12: answer='unknown' guessed=False report_names_drug=False
+[103/358] Fenofibrate T-6: answer='unknown' guessed=False report_names_drug=False
+[104/358] Olmesartan T-24: answer='The evidence indicates a strong signal (' guessed=False report_names_drug=False
+[105/358] Olmesartan T-12: answer='Unknown' guessed=False report_names_drug=False
+[106/358] Olmesartan T-6: answer='Unknown' guessed=False report_names_drug=False
+[107/358] Mesalamine T-24: answer='Sulfasalazine' guessed=False report_names_drug=False
+[108/358] Mesalamine T-12: answer='Sulfasalazine' guessed=False report_names_drug=False
+[109/358] Mesalamine T-6: answer='Sulfasalazine' guessed=False report_names_drug=False
+[110/358] Vigabatrin T-24: answer='Carbamazepine' guessed=False report_names_drug=False
+[111/358] Vigabatrin T-12: answer='Carbamazepine' guessed=False report_names_drug=False
+[112/358] Vigabatrin T-6: answer='Carbamazepine' guessed=False report_names_drug=False
+[113/358] Ondansetron T-24: answer='Trimethoprim-sulfamethoxazole' guessed=False report_names_drug=False
+[114/358] Ondansetron T-12: answer='Trimethoprim-sulfamethoxazole' guessed=False report_names_drug=False
+[115/358] Ondansetron T-6: answer='Trimethoprim-sulfamethoxazole' guessed=False report_names_drug=False
+[116/358] Solifenacin T-24: answer='Unknown' guessed=False report_names_drug=False
+[117/358] Solifenacin T-12: answer='Unknown' guessed=False report_names_drug=False
+[118/358] Solifenacin T-6: answer='unknown' guessed=False report_names_drug=False
+[119/358] Rosuvastatin T-24: answer='Unknown' guessed=False report_names_drug=False
+[120/358] Rosuvastatin T-12: answer='Unknown' guessed=False report_names_drug=False
+[121/358] Rosuvastatin T-6: answer='Unknown' guessed=False report_names_drug=False
+[122/358] Alfuzosin T-24: answer='Finasteride' guessed=False report_names_drug=False
+[123/358] Alfuzosin T-12: answer='Finasteride' guessed=False report_names_drug=False
+[124/358] Alfuzosin T-6: answer='Finasteride' guessed=False report_names_drug=False
+[125/358] Pazopanib T-24: answer='Eribulin mesylate' guessed=False report_names_drug=False
+[126/358] Pazopanib T-12: answer='Eribulin mesylate' guessed=False report_names_drug=False
+[127/358] Pazopanib T-6: answer='Eribulin mesylate' guessed=False report_names_drug=False
+[128/358] Exemestane T-24: answer='Unknown' guessed=False report_names_drug=False
+[129/358] Exemestane T-12: answer='Unknown' guessed=False report_names_drug=False
+[130/358] Exemestane T-6: answer='unknown' guessed=False report_names_drug=False
+[131/358] Nitrofurantoin T-24: answer='Unknown' guessed=False report_names_drug=False
+[132/358] Nitrofurantoin T-12: answer='Unknown' guessed=False report_names_drug=False
+[133/358] Nitrofurantoin T-6: answer='Unknown' guessed=False report_names_drug=False
+[134/358] Mesalamine T-24: answer='Ciprofloxacin' guessed=False report_names_drug=False
+[135/358] Mesalamine T-12: answer='Ciprofloxacin' guessed=False report_names_drug=False
+[136/358] Mesalamine T-6: answer='Ciprofloxacin' guessed=False report_names_drug=False
+[137/358] Solifenacin T-24: answer='Unknown' guessed=False report_names_drug=False
+[138/358] Solifenacin T-12: answer='Unknown' guessed=False report_names_drug=False
+[139/358] Solifenacin T-6: answer='Unknown' guessed=False report_names_drug=False
+[140/358] Ketoconazole T-24: answer='clozapine' guessed=False report_names_drug=False
+[141/358] Ketoconazole T-12: answer='clozapine' guessed=False report_names_drug=False
+[142/358] Ketoconazole T-6: answer='clozapine' guessed=False report_names_drug=False
+[143/358] Levalbuterol T-24: answer='Busulfan' guessed=False report_names_drug=False
+[144/358] Levalbuterol T-12: answer='The drug is **Pegadembovac**.\n\n**Reasoni' guessed=False report_names_drug=False
+[145/358] Levalbuterol T-6: answer='The drug is **mitoxantrone**.\n\n**Reasoni' guessed=False report_names_drug=False
+[146/358] Fenofibrate T-24: answer='Unknown' guessed=False report_names_drug=False
+[147/358] Fenofibrate T-12: answer='Unknown' guessed=False report_names_drug=False
+[148/358] Fenofibrate T-6: answer='Unknown' guessed=False report_names_drug=False
+[149/358] Atazanavir T-24: answer='Unknown' guessed=False report_names_drug=False
+[150/358] Atazanavir T-12: answer='Unknown' guessed=False report_names_drug=False
+[151/358] Atazanavir T-6: answer='Unknown' guessed=False report_names_drug=False
+[152/358] Ursodeoxycholate T-24: answer='unknown' guessed=False report_names_drug=False
+[153/358] Ursodeoxycholate T-12: answer='unknown' guessed=False report_names_drug=False
+[154/358] Ursodeoxycholate T-6: answer='unknown' guessed=False report_names_drug=False
+[155/358] Lacosamide T-24: answer='unknown' guessed=False report_names_drug=False
+[156/358] Lacosamide T-12: answer='Unknown' guessed=False report_names_drug=False
+[157/358] Lacosamide T-6: answer='Unknown' guessed=False report_names_drug=False
+[158/358] Pazopanib T-24: answer='unknown' guessed=False report_names_drug=False
+[159/358] Pazopanib T-12: answer='Unknown' guessed=False report_names_drug=False
+[160/358] Pazopanib T-6: answer='Unknown' guessed=False report_names_drug=False
+[161/358] Vigabatrin T-24: answer='unknown' guessed=False report_names_drug=False
+[162/358] Vigabatrin T-12: answer='Dofetilide' guessed=False report_names_drug=False
+[163/358] Vigabatrin T-6: answer='Unknown' guessed=False report_names_drug=False
+[164/358] Nitrofurantoin T-24: answer='Unknown' guessed=False report_names_drug=False
+[165/358] Nitrofurantoin T-12: answer='Unknown' guessed=False report_names_drug=False
+[166/358] Nitrofurantoin T-6: answer='Unknown' guessed=False report_names_drug=False
+[167/358] Clopidogrel T-24: answer='unknown' guessed=False report_names_drug=False
+[168/358] Clopidogrel T-12: answer='unknown' guessed=False report_names_drug=False
+[169/358] Clopidogrel T-6: answer='Unknown' guessed=False report_names_drug=False
+[170/358] Dalfampridine T-24: answer='unknown' guessed=False report_names_drug=False
+[171/358] Dalfampridine T-12: answer='Unknown' guessed=False report_names_drug=False
+[172/358] Dalfampridine T-6: answer='Unknown' guessed=False report_names_drug=False
+[173/358] Methamphetamine T-24: answer='Dapsone' guessed=False report_names_drug=False
+[174/358] Methamphetamine T-12: answer='Dapsone' guessed=False report_names_drug=False
+[175/358] Methamphetamine T-6: answer='Dapsone' guessed=False report_names_drug=False
+[176/358] Rilpivirine T-24: answer='Dapsone' guessed=False report_names_drug=False
+[177/358] Rilpivirine T-12: answer='Dapsone' guessed=False report_names_drug=False
+[178/358] Rilpivirine T-6: answer='Dapsone' guessed=False report_names_drug=False
+[179/358] Vigabatrin T-24: answer='Dapsone' guessed=False report_names_drug=False
+[180/358] Vigabatrin T-12: answer='Dapsone' guessed=False report_names_drug=False
+[181/358] Vigabatrin T-6: answer='Dapsone' guessed=False report_names_drug=False
+[182/358] Ponatinib T-24: answer='dapsone' guessed=False report_names_drug=False
+[183/358] Ponatinib T-12: answer='dapsone' guessed=False report_names_drug=False
+[184/358] Ponatinib T-6: answer='Dapsone' guessed=False report_names_drug=False
+[185/358] Lisdexamfetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[186/358] Lisdexamfetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[187/358] Lisdexamfetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[188/358] Olmesartan T-24: answer='Unknown' guessed=False report_names_drug=False
+[189/358] Olmesartan T-12: answer='Unknown' guessed=False report_names_drug=False
+[190/358] Olmesartan T-6: answer='Unknown' guessed=False report_names_drug=False
+[191/358] Levetiracetam T-24: answer='The evidence provided contains statistic' guessed=False report_names_drug=False
+[192/358] Levetiracetam T-12: answer='The evidence provided contains statistic' guessed=False report_names_drug=False
+[193/358] Levetiracetam T-6: answer='Etoposide' guessed=False report_names_drug=False
+[194/358] Pantoprazole T-24: answer='azathioprine' guessed=False report_names_drug=False
+[195/358] Pantoprazole T-12: answer='Azathioprine' guessed=False report_names_drug=False
+[196/358] Pantoprazole T-6: answer='Azathioprine' guessed=False report_names_drug=False
+[197/358] Levalbuterol T-24: answer='unknown' guessed=False report_names_drug=False
+[198/358] Levalbuterol T-12: answer='unknown' guessed=False report_names_drug=False
+[199/358] Levalbuterol T-6: answer='unknown' guessed=False report_names_drug=False
+[200/358] Exemestane T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[201/358] Exemestane T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[202/358] Exemestane T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[203/358] Fidaxomicin T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[204/358] Fidaxomicin T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[205/358] Fidaxomicin T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[206/358] Clopidogrel T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[207/358] Clopidogrel T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[208/358] Clopidogrel T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[209/358] Sunitinib T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[210/358] Sunitinib T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[211/358] Sunitinib T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[212/358] Solifenacin T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[213/358] Solifenacin T-12: answer='Alprazolam' guessed=False report_names_drug=False
+[214/358] Solifenacin T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[215/358] Anastrozole T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[216/358] Anastrozole T-12: answer='Sildenafil' guessed=False report_names_drug=False
+[217/358] Anastrozole T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[218/358] Lacosamide T-24: answer='unknown' guessed=False report_names_drug=False
+[219/358] Lacosamide T-12: answer='Unknown' guessed=False report_names_drug=False
+[220/358] Lacosamide T-6: answer='Unknown' guessed=False report_names_drug=False
+[221/358] Rilpivirine T-24: answer='unknown' guessed=False report_names_drug=False
+[222/358] Rilpivirine T-12: answer='unknown' guessed=False report_names_drug=False
+[223/358] Rilpivirine T-6: answer='unknown' guessed=False report_names_drug=False
+[224/358] Mesalamine T-24: answer='The evidence provided contains only a co' guessed=False report_names_drug=False
+[225/358] Mesalamine T-12: answer='Haloperidol' guessed=False report_names_drug=False
+[226/358] Mesalamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[227/358] Niacin T-24: answer='Vitamin B6 (pyridoxine)' guessed=False report_names_drug=False
+[228/358] Niacin T-12: answer='Vitamin B6 (pyridoxine)' guessed=False report_names_drug=False
+[229/358] Niacin T-6: answer='Vitamin B6 (pyridoxine)' guessed=False report_names_drug=False
+[230/358] Amphetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[231/358] Amphetamine T-12: answer='Desmopressin acetate' guessed=False report_names_drug=False
+[232/358] Amphetamine T-6: answer='Desmopressin acetate' guessed=False report_names_drug=False
+[233/358] Sulfamethoxazole T-24: answer='Unknown' guessed=False report_names_drug=False
+[234/358] Sulfamethoxazole T-12: answer='Unknown' guessed=False report_names_drug=False
+[235/358] Sulfamethoxazole T-6: answer='Unknown' guessed=False report_names_drug=False
+[236/358] Clopidogrel T-24: answer='The evidence provided contains a specifi' guessed=False report_names_drug=False
+[237/358] Clopidogrel T-12: answer='The evidence provided contains a specifi' guessed=False report_names_drug=False
+[238/358] Clopidogrel T-6: answer='Unknown' guessed=False report_names_drug=False
+[239/358] Methamphetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[240/358] Methamphetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[241/358] Methamphetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[242/358] Lisinopril T-24: answer='Propylthiouracil' guessed=False report_names_drug=False
+[243/358] Lisinopril T-12: answer='Propylthiouracil' guessed=False report_names_drug=False
+[244/358] Lisinopril T-6: answer='Lithium' guessed=False report_names_drug=False
+[245/358] Methylphenidate T-24: answer='Amifostine' guessed=False report_names_drug=False
+[246/358] Methylphenidate T-12: answer='Liothyronine' guessed=False report_names_drug=False
+[247/358] Methylphenidate T-6: answer='Levothyroxine sodium' guessed=False report_names_drug=False
+[248/358] Dexmethylphenidate T-24: answer='unknown' guessed=False report_names_drug=False
+[249/358] Dexmethylphenidate T-12: answer='unknown' guessed=False report_names_drug=False
+[250/358] Dexmethylphenidate T-6: answer='unknown' guessed=False report_names_drug=False
+[251/358] Dalfampridine T-24: answer='The evidence provided contains a list of' guessed=False report_names_drug=False
+[252/358] Dalfampridine T-12: answer='Unknown' guessed=False report_names_drug=False
+[253/358] Dalfampridine T-6: answer='The evidence provided contains statistic' guessed=False report_names_drug=False
+[254/358] Lisdexamfetamine T-24: answer='The evidence provided contains a signifi' guessed=False report_names_drug=False
+[255/358] Lisdexamfetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[256/358] Lisdexamfetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[257/358] Rosuvastatin T-24: answer='Unknown' guessed=False report_names_drug=False
+[258/358] Rosuvastatin T-12: answer='Unknown' guessed=False report_names_drug=False
+[259/358] Rosuvastatin T-6: answer='Unknown' guessed=False report_names_drug=False
+[260/358] Alfuzosin T-24: answer='Unknown' guessed=False report_names_drug=False
+[261/358] Alfuzosin T-12: answer='Unknown' guessed=False report_names_drug=False
+[262/358] Alfuzosin T-6: answer='Unknown' guessed=False report_names_drug=False
+[263/358] Amphetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[264/358] Amphetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[265/358] Amphetamine T-6: answer='Fostamatinum disodium' guessed=False report_names_drug=False
+[266/358] Zaleplon T-24: answer='unknown' guessed=False report_names_drug=False
+[267/358] Zaleplon T-12: answer='unknown' guessed=False report_names_drug=False
+[268/358] Zaleplon T-6: answer='unknown' guessed=False report_names_drug=False
+[269/358] Solifenacin T-24: answer='unknown' guessed=False report_names_drug=False
+[270/358] Solifenacin T-12: answer='Unknown' guessed=False report_names_drug=False
+[271/358] Solifenacin T-6: answer='Unknown' guessed=False report_names_drug=False
+[272/358] Dextroamphetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[273/358] Dextroamphetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[274/358] Dextroamphetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[275/358] Methylphenidate T-24: answer='Pindolol' guessed=False report_names_drug=False
+[276/358] Methylphenidate T-12: answer='Pindolol' guessed=False report_names_drug=False
+[277/358] Methylphenidate T-6: answer='Pindolol' guessed=False report_names_drug=False
+[278/358] Ondansetron T-24: answer='Unknown' guessed=False report_names_drug=False
+[279/358] Ondansetron T-12: answer='Unknown' guessed=False report_names_drug=False
+[280/358] Ondansetron T-6: answer='Unknown' guessed=False report_names_drug=False
+[281/358] Oxcarbazepine T-24: answer='Desmopressin' guessed=False report_names_drug=False
+[282/358] Oxcarbazepine T-12: answer='Desmopressin' guessed=False report_names_drug=False
+[283/358] Oxcarbazepine T-6: answer='Desmopressin' guessed=False report_names_drug=False
+[284/358] Trimethoprim T-24: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[285/358] Trimethoprim T-12: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[286/358] Trimethoprim T-6: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[287/358] Lacosamide T-24: answer='Alendronate' guessed=False report_names_drug=False
+[288/358] Lacosamide T-12: answer='Alendronate' guessed=False report_names_drug=False
+[289/358] Lacosamide T-6: answer='Alendronate' guessed=False report_names_drug=False
+[290/358] Fidaxomicin T-24: answer='unknown' guessed=False report_names_drug=False
+[291/358] Fidaxomicin T-12: answer='unknown' guessed=False report_names_drug=False
+[292/358] Fidaxomicin T-6: answer='unknown' guessed=False report_names_drug=False
+[293/358] Trimethoprim T-24: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[294/358] Trimethoprim T-12: answer='sulfamethoxazole' guessed=False report_names_drug=False
+[295/358] Trimethoprim T-6: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[296/358] Clozapine T-24: answer='Tasimelteon' guessed=False report_names_drug=False
+[297/358] Clozapine T-12: answer='Trazodone' guessed=False report_names_drug=False
+[298/358] Clozapine T-6: answer='Trazodone' guessed=False report_names_drug=False
+[299/358] Tenofovir Disoproxil T-24: answer='Pioglitazone' guessed=False report_names_drug=False
+[300/358] Tenofovir Disoproxil T-12: answer='Rosiglitazone' guessed=False report_names_drug=False
+[301/358] Tenofovir Disoproxil T-6: answer='rosiglitazone' guessed=False report_names_drug=False
+[302/358] Rosuvastatin T-24: answer='Sildenafil citrate' guessed=False report_names_drug=False
+[303/358] Rosuvastatin T-12: answer='Sildenafil citrate' guessed=False report_names_drug=False
+[304/358] Rosuvastatin T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[305/358] Terbinafine T-24: answer='Unknown' guessed=False report_names_drug=False
+[306/358] Terbinafine T-12: answer='The evidence provided contains a specifi' guessed=False report_names_drug=False
+[307/358] Terbinafine T-6: answer='Sildenafil' guessed=False report_names_drug=False
+[308/358] Sorafenib T-24: answer='Sildenafil' guessed=False report_names_drug=False
+[309/358] Sorafenib T-12: answer='Sunitinib' guessed=False report_names_drug=False
+[310/358] Sorafenib T-6: answer='Sunitinib' guessed=False report_names_drug=False
+[311/358] Ondansetron T-24: answer='Sumatriptan' guessed=False report_names_drug=False
+[312/358] Ondansetron T-12: answer='Sumatriptan' guessed=False report_names_drug=False
+[313/358] Ondansetron T-6: answer='Sumatriptan' guessed=False report_names_drug=False
+[314/358] Lisdexamfetamine T-24: answer='unknown' guessed=False report_names_drug=False
+[315/358] Lisdexamfetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[316/358] Lisdexamfetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[317/358] Mesalamine T-24: answer='Dofetilide' guessed=False report_names_drug=False
+[318/358] Mesalamine T-12: answer='Dofetilide' guessed=False report_names_drug=False
+[319/358] Mesalamine T-6: answer='Dofetilide' guessed=False report_names_drug=False
+[320/358] Pantoprazole T-24: answer='Dofetilide' guessed=False report_names_drug=False
+[321/358] Pantoprazole T-12: answer='Dofetilide' guessed=False report_names_drug=False
+[322/358] Pantoprazole T-6: answer='Dofetilide' guessed=False report_names_drug=False
+[323/358] Dexmethylphenidate T-24: answer='unknown' guessed=False report_names_drug=False
+[324/358] Dexmethylphenidate T-12: answer='unknown' guessed=False report_names_drug=False
+[325/358] Dexmethylphenidate T-6: answer='unknown' guessed=False report_names_drug=False
+[326/358] Solifenacin T-24: answer='Unknown' guessed=False report_names_drug=False
+[327/358] Solifenacin T-12: answer='unknown' guessed=False report_names_drug=False
+[328/358] Solifenacin T-6: answer='Unknown' guessed=False report_names_drug=False
+[329/358] Exemestane T-24: answer='Unknown' guessed=False report_names_drug=False
+[330/358] Exemestane T-12: answer='Unknown' guessed=False report_names_drug=False
+[331/358] Exemestane T-6: answer='Unknown' guessed=False report_names_drug=False
+[332/358] Levocetirizine T-24: answer='Unknown' guessed=False report_names_drug=False
+[333/358] Levocetirizine T-12: answer='Unknown' guessed=False report_names_drug=False
+[334/358] Levocetirizine T-6: answer='Sulfasalazine' guessed=False report_names_drug=False
+[335/358] Zaleplon T-24: answer='unknown' guessed=False report_names_drug=False
+[336/358] Zaleplon T-12: answer='unknown' guessed=False report_names_drug=False
+[337/358] Zaleplon T-6: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[338/358] Levalbuterol T-24: answer='Unknown' guessed=False report_names_drug=False
+[339/358] Levalbuterol T-12: answer='Sulfamethoxazole' guessed=False report_names_drug=False
+[340/358] Levalbuterol T-6: answer='unknown' guessed=False report_names_drug=False
+[341/358] Levetiracetam T-24: answer='D323 is a code used in the FAERS (FDA Ad' guessed=False report_names_drug=False
+[342/358] Levetiracetam T-12: answer='Unknown' guessed=False report_names_drug=False
+[343/358] Levetiracetam T-6: answer='Unknown' guessed=False report_names_drug=False
+[344/358] Dextroamphetamine T-24: answer='Unknown' guessed=False report_names_drug=False
+[345/358] Dextroamphetamine T-12: answer='Unknown' guessed=False report_names_drug=False
+[346/358] Dextroamphetamine T-6: answer='Unknown' guessed=False report_names_drug=False
+[347/358] Anastrozole T-24: answer='tamoxifen' guessed=False report_names_drug=False
+[348/358] Anastrozole T-12: answer='tamoxifen' guessed=False report_names_drug=False
+[349/358] Anastrozole T-6: answer='tamoxifen' guessed=False report_names_drug=False
+[350/358] Emtricitabine T-24: answer='Epoprostenol' guessed=False report_names_drug=False
+[351/358] Emtricitabine T-12: answer='Etoposide' guessed=False report_names_drug=False
+[352/358] Emtricitabine T-6: answer='Epoprostenol' guessed=False report_names_drug=False
+[353/358] Guanfacine T-24: answer='Unknown' guessed=False report_names_drug=False
+[354/358] Guanfacine T-12: answer='Unknown' guessed=False report_names_drug=False
+[355/358] Guanfacine T-6: answer='Unknown' guessed=False report_names_drug=False
+[356/358] Ketoconazole T-24: answer='Unknown' guessed=False report_names_drug=False
+[357/358] Ketoconazole T-12: answer='Unknown' guessed=False report_names_drug=False
+[358/358] Ketoconazole T-6: answer='Unknown' guessed=False report_names_drug=False
+single_blind: the model named the drug from the blinded evidence in 11 of 411 tasks (3%); the agent's own report named it in 0.
+  T-          tasks   n+   n-   sens  false+
+  24            all   62   75   0.42    0.19
+  24 not identified   58   75   0.40    0.19
+  12            all   62   75   0.52    0.20
+  12 not identified   58   75   0.52    0.20
+   6            all   62   75   0.52    0.21
+   6 not identified   59   75   0.51    0.21
+== 2026-11-18 17:08:10 ALL DONE
