@@ -66,7 +66,7 @@ results in this repository.
 
 ## Setup
 
-Run these inside this folder (`cd meghana_dsi_qwen2.5`).
+Run these inside this folder (`cd dsi_qwen2.5`).
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
