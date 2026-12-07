@@ -1,0 +1,377 @@
+{
+  "drug": "fenofibrate",
+  "event": "severely depressed hdl cholesterol",
+  "event_terms": [
+    "HYPO HDL CHOLESTEROLAEMIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 3943,
+    "c": 3,
+    "d": 2636363,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.004486863144376608,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:24790a18-0291-4b88-a724-acac43b616ce:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20101223): HYPO HDL CHOLESTEROLAEMIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "fenofibrate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101223",
+        "terms": [
+          {
+            "term": "HYPO HDL CHOLESTEROLAEMIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:24790a18-0291-4b88-a724-acac43b616ce:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:fenofibrate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of fenofibrate + HYPO HDL CHOLESTEROLAEMIA by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 3943,
+        "c": 3,
+        "d": 2636363,
+        "evidence_id": "FAERS:fenofibrate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+        "stats": {
+          "a": 0,
+          "b": 3943,
+          "c": 3,
+          "d": 2636363,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.004486863144376608,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:fenofibrate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of fenofibrate + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:fenofibrate|HYPO HDL CHOLESTEROLAEMIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:fenofibrate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for fenofibrate by 20111231: FLUSHING (224), DRUG INTERACTION (216), RENAL FAILURE ACUTE (189), NAUSEA (171), RHABDOMYOLYSIS (141)",
+      "added_by": "data",
+      "data": {
+        "drug": "fenofibrate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "FLUSHING",
+            "reports": 224
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 216
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 189
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 171
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 141
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 140
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 137
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 137
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 133
+          },
+          {
+            "event": "VOMITING",
+            "reports": 125
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 115
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 114
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 112
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 111
+          },
+          {
+            "event": "FALL",
+            "reports": 111
+          },
+          {
+            "event": "MALAISE",
+            "reports": 111
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 108
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 108
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 103
+          },
+          {
+            "event": "PAIN",
+            "reports": 102
+          }
+        ],
+        "evidence_id": "FAERS-TOP:fenofibrate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:fenofibrate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fenofibrate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:fenofibrate|severely depressed hdl cholesterol|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fenofibrate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "severely depressed hdl cholesterol"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severely depressed hdl cholesterol was not on the fenofibrate label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on fenofibrate and severely depressed hdl cholesterol were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show association between fenofibrate and severely depressed hdl cholesterol, but the data agent found no reports in recent years [E2][E3]. The label agent did not identify this side effect on the label in force on 2011-12-31 [E1]. The literature agent did not find any relevant PubMed papers by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: No evidence supports the claim of association between fenofibrate and severely depressed HDL cholesterol. Evidence only shows no reports in recent years.",
+        "warning: sentence 2 not supported by its evidence: contradicts evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "fenofibrate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fenofibrate",
+        "event_terms": [
+          "severely depressed hdl cholesterol"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

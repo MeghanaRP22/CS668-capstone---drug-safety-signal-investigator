@@ -1,0 +1,472 @@
+{
+  "drug": "lisinopril",
+  "event": "hypothyroidism",
+  "event_terms": [
+    "GENERALISED RESISTANCE TO THYROID HORMONE",
+    "HYPOTHYROIDIC GOITRE",
+    "HYPOTHYROIDISM",
+    "MYXOEDEMA",
+    "MYXOEDEMA COMA",
+    "POST PROCEDURAL HYPOTHYROIDISM",
+    "PRIMARY HYPOTHYROIDISM",
+    "SECONDARY HYPOTHYROIDISM",
+    "TERTIARY HYPOTHYROIDISM",
+    "THYROID ATROPHY"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 178,
+    "b": 55026,
+    "c": 4598,
+    "d": 2580507,
+    "prr": 1.8128366630265111,
+    "ror": 1.8154660550597086,
+    "ror_low": 1.56264435972682,
+    "ror_high": 2.1091920094027343,
+    "chi2": 62.56894632327619,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (45 -> 84 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:0e6364a4-6d66-4151-8197-d45e2a762895:v9",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110817): GENERALISED RESISTANCE TO THYROID HORMONE NOT on the label; HYPOTHYROIDIC GOITRE NOT on the label; HYPOTHYROIDISM NOT on the label; MYXOEDEMA NOT on the label; MYXOEDEMA COMA NOT on the label; POST PROCEDURAL HYPOTHYROIDISM NOT on the label; PRIMARY HYPOTHYROIDISM NOT on the label; SECONDARY HYPOTHYROIDISM NOT on the label; TERTIARY HYPOTHYROIDISM NOT on the label; THYROID ATROPHY NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "lisinopril",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110817",
+        "terms": [
+          {
+            "term": "GENERALISED RESISTANCE TO THYROID HORMONE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDIC GOITRE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA COMA",
+            "on_label": false
+          },
+          {
+            "term": "POST PROCEDURAL HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "PRIMARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "SECONDARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "TERTIARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "THYROID ATROPHY",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:0e6364a4-6d66-4151-8197-d45e2a762895:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisinopril|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+      "kind": "faers",
+      "summary": "178 FAERS reports of lisinopril + GENERALISED RESISTANCE TO THYROID HORMONE/HYPOTHYROIDIC GOITRE/HYPOTHYROIDISM/MYXOEDEMA/MYXOEDEMA COMA/POST PROCEDURAL HYPOTHYROIDISM/PRIMARY HYPOTHYROIDISM/SECONDARY HYPOTHYROIDISM/TERTIARY HYPOTHYROIDISM/THYROID ATROPHY by 20111231; PRR 1.81, ROR 1.82 (95% CI 1.56-2.11), chi-square 62.6",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 178,
+        "b": 55026,
+        "c": 4598,
+        "d": 2580507,
+        "evidence_id": "FAERS:lisinopril|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+        "stats": {
+          "a": 178,
+          "b": 55026,
+          "c": 4598,
+          "d": 2580507,
+          "prr": 1.8128366630265111,
+          "ror": 1.8154660550597086,
+          "ror_low": 1.56264435972682,
+          "ror_high": 2.1091920094027343,
+          "chi2": 62.56894632327619,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisinopril|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisinopril + event up to 20111231 (last years: 2008: 8, 2009: 37, 2010: 33, 2011: 51)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 12
+          },
+          {
+            "year": 2005,
+            "reports": 11
+          },
+          {
+            "year": 2006,
+            "reports": 20
+          },
+          {
+            "year": 2007,
+            "reports": 12
+          },
+          {
+            "year": 2008,
+            "reports": 8
+          },
+          {
+            "year": 2009,
+            "reports": 37
+          },
+          {
+            "year": 2010,
+            "reports": 33
+          },
+          {
+            "year": 2011,
+            "reports": 51
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisinopril|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:lisinopril|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for lisinopril by 20111231: NAUSEA (3846), DIZZINESS (3277), DYSPNOEA (3262), DRUG INEFFECTIVE (2643), FATIGUE (2611)",
+      "added_by": "data",
+      "data": {
+        "drug": "lisinopril",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 3846
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 3277
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 3262
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 2643
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 2611
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 2489
+          },
+          {
+            "event": "PAIN",
+            "reports": 2418
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2381
+          },
+          {
+            "event": "VOMITING",
+            "reports": 2238
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 2205
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 2138
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1989
+          },
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 1933
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 1895
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 1840
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 1835
+          },
+          {
+            "event": "COUGH",
+            "reports": 1755
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1749
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 1725
+          },
+          {
+            "event": "FALL",
+            "reports": 1662
+          }
+        ],
+        "evidence_id": "FAERS-TOP:lisinopril|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:9076844",
+      "kind": "literature",
+      "summary": "Effects of chronic treatment with lisinopril on cardiovascular complications in streptozotocin diabetic and DOCA hypertensive rats. (Pharmacological research, 1996)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9076844",
+        "title": "Effects of chronic treatment with lisinopril on cardiovascular complications in streptozotocin diabetic and DOCA hypertensive rats.",
+        "abstract": "The present study was undertaken to study the effects of chronic treatment with lisinopril on the cardiovascular complications in streptozotocin (STZ) diabetic and deoxycorticosteroneacetate (DOCA) hypertensive rats. Injection of STZ produced severe glycosuria (> 2%), hyperglycemia, hypoinsulnaemia, polydypsia, polyphagia and loss of body weight. It also produced hypothyroidism, hypercholesterolaemia, hypertriglyceridaemia, hypertension, bradycardia and decreased left ventricular developed pressure (LVDP). Elevation in serum creatinine level and increased activity of liver enzymes were also found in STZ treated animals. DOCA by itself did not produce any change in blood glucose but reduced serum insulin levels in non-diabetic animals. However, in the diabetic group, DOCA reduced blood sugar levels. Treatment of STZ-diabetic rats with DOCA did not aggravate cardiac depression or hyperglycaemia. Treatment of rats with lisinopril (1 mg kg-1, p.o. daily for six weeks), in diabetic and diabetic hypertensive animals prevented STZ induced loss of body weight and hypertension, bradycardia and hypothyroidism. It also prevented STZ induced hyperglycemia and hypoinsulinaemia in both diabetic and diabetic hypertensive animals. There was a reduction in cholesterol, triglyceride, and LDL levels; the ratio between total cholesterol to HDL and LDL to HDL and an improvement in LVDP at higher filling pressure in diabetic as well as diabetic hypertensive animals. Treatment with lisinopril also prevented hypertrophy and elevated levels of serum creatinine, SGOT and SGPT in diabetic animals. In conclusion, the present data suggests that STZ-DOCA model may not be considered as the ideal model for the study of cardiovascular complications of combined treatment hypertension and diabetes. However, the present investigation presents a number of beneficial effects of lisinopril treatment in diabetic with or without hypertensive rats and it may be considered as one of the drugs of choice in treatment of hypertension when it is associated with diabetes mellitus.",
+        "journal": "Pharmacological research",
+        "year": "1996",
+        "evidence_id": "PMID:9076844"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:20044367",
+      "kind": "literature",
+      "summary": "Elevated International Normalized Ratio associated with concurrent use of ophthalmic erythromycin and warfarin. (American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20044367",
+        "title": "Elevated International Normalized Ratio associated with concurrent use of ophthalmic erythromycin and warfarin.",
+        "abstract": "The case of a patient whose International Normalized Ratio (INR) increased with concurrent use of ophthalmic erythromycin and warfarin is reported. A 77-year-old Caucasian woman began therapy with warfarin for thromboembolism prophylaxis secondary to atrial fibrillation (target INR, 2-3). Warfarin was prescribed by her cardiologist, and care was established with clinical pharmacists in an anticoagulation clinic. She was receiving a weekly maintenance dosage of 14 mg. She had a history of atrial fibrillation, hyperlipidemia, osteoarthritis, hypothyroidism, coronary artery disease, myocardial infarction, congestive heart failure, and breast cancer. In addition to warfarin, the patient had been receiving alprazolam, carvedilol, furosemide, levothyroxine sodium, lisinopril, nitroglycerin, potassium chloride, propoxyphene hydrochloride-acetaminophen, simvastatin, and trazodone. After receiving warfarin at the same weekly dosage for over four months, the patient's ophthalmologist prescribed erythromycin ophthalmic ointment for chronic bacterial conjunctivitis. Three weeks later, her INR was found to be 8.5. A total of four warfarin doses were withheld, and her weekly maintenance dosage of warfarin was subsequently decreased to 12 mg. Five weeks later, her INR was 1.5, and it was determined that the erythromycin ophthalmic ointment had been discontinued five days prior. Her weekly maintenance dosage of warfarin was increased to 16 mg. Rechallenge with erythromycin five days before her next INR measurement resulted in an INR of 4.2. A new weekly maintenance dosage of 13 mg was established, and her subsequent INRs were within normal range. An increase in INR values was reported after initiation of ophthalmic erythromycin in a patient receiving warfarin and recurred upon rechallenge with ophthalmic erythromycin.",
+        "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+        "year": "2010",
+        "evidence_id": "PMID:20044367"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:21098375",
+      "kind": "literature",
+      "summary": "Probable interaction between warfarin and bee pollen. (American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21098375",
+        "title": "Probable interaction between warfarin and bee pollen.",
+        "abstract": "A probable interaction between warfarin and honeybee-collected pollen is reported. A 71-year-old Caucasian man arrived at an anticoagulation clinic for routine warfarin monitoring with an International Normalized Ratio (INR) value of 7.1 (therapeutic range, 2.0-3.0). His medical history included atrial flutter, hypertension, hyperlipidemia, diabetes mellitus, erectile dysfunction, obesity, and hypothyroidism. His medication regimen included warfarin, hydrochlorothiazide, lisinopril, levothyroxine, simvastatin, glyburide, metformin, vardenafil, aspirin, a multivitamin, and the herbal products Cataplex E2, Cataplex B, and Cyruta. The dosages of all medications and herbal products had been stable for the previous nine months, including warfarin (INR, 1.9-3.3). The patient began taking bee pollen granules (one teaspoon orally twice daily) for a perceived general health benefit one month before this clinic visit. He denied use of alcohol and tobacco, changes in dietary phytonadione intake, missed or extra doses of warfarin, any other medication changes, and acute illness and diarrhea. Warfarin was withheld, and the patient was seen at the anticoagulation clinic three days later with an INR of 3.7. Warfarin was held for a fourth day and then restarted with the weekly dose decreased by 11%. The patient continued to take bee pollen, and all INR values during the next seven months were within or near the therapeutic range. Use of the Drug Interaction Probability Scale indicated that there was a probable interaction between bee pollen and warfarin. Consumption of bee pollen led to increased INR values in a patient taking warfarin.",
+        "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+        "year": "2010",
+        "evidence_id": "PMID:21098375"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hypothyroidism was not on the lisinopril label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 178 reports, ROR 1.82 (95% CI 1.56-2.11) [E2]. Reports were rising in recent years, with a significant increase from 45 to 84 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, one study reported this association [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hisinopril was not on the label in force on 2011-12-31 [E1]. There were 178 reports, ROR 1.82 (95% CI 1.56-2.11), and reports were rising with a significant increase from 45 to 84 cases over the last two years [E2][E3]. By 2011-12-31, one study reported this association [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hypothyroidism is not explicitly stated as 'not on the label'",
+        "warning: sentence 3 not supported by its evidence: No mention of hypothyroidism"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "lisinopril",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisinopril",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,369 @@
+{
+  "drug": "anastrozole",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 1,
+    "b": 8463,
+    "c": 2363,
+    "d": 2629482,
+    "prr": 0.13158940766879434,
+    "ror": 0.13148679505006208,
+    "ror_low": 0.018511193490761826,
+    "ror_high": 0.9339634033410728,
+    "chi2": 5.733694656169174,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20090623): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20090623",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:anastrozole|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "1 FAERS reports of anastrozole + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231; PRR 0.13, ROR 0.13 (95% CI 0.02-0.93), chi-square 5.7",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 1,
+        "b": 8463,
+        "c": 2363,
+        "d": 2629482,
+        "evidence_id": "FAERS:anastrozole|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+        "stats": {
+          "a": 1,
+          "b": 8463,
+          "c": 2363,
+          "d": 2629482,
+          "prr": 0.13158940766879434,
+          "ror": 0.13148679505006208,
+          "ror_low": 0.018511193490761826,
+          "ror_high": 0.9339634033410728,
+          "chi2": 5.733694656169174,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:anastrozole|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of anastrozole + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:anastrozole|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:anastrozole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for anastrozole by 20111231: ARTHRALGIA (1053), HOT FLUSH (650), FATIGUE (462), NAUSEA (427), PAIN IN EXTREMITY (416)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 1053
+          },
+          {
+            "event": "HOT FLUSH",
+            "reports": 650
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 462
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 427
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 416
+          },
+          {
+            "event": "PAIN",
+            "reports": 385
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 372
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 347
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 345
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 328
+          },
+          {
+            "event": "ARTHRITIS",
+            "reports": 318
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 314
+          },
+          {
+            "event": "ALOPECIA",
+            "reports": 309
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 295
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 290
+          },
+          {
+            "event": "FALL",
+            "reports": 285
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 272
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 269
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 269
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 268
+          }
+        ],
+        "evidence_id": "FAERS-TOP:anastrozole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:anastrozole|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for anastrozole + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the anastrozole label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1 reports, ROR 0.13 (95% CI 0.02-0.93) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on anastrozole and priapism were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Anastrozole was not mentioned in the label in force on 2011-12-31 [E1]. There were 1 reports of priapism, with a relative odds ratio (ROR) of 0.13 (95% CI 0.02-0.93), and the reports were too few to judge in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: PRIAPISM is mentioned but NOT on the label does not support the claim that Anastrozole was not mentioned in the label"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "anastrozole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,188 @@
+{
+  "drug": "atazanavir",
+  "event": "interstitial nephritis",
+  "event_terms": [
+    "TUBULOINTERSTITIAL NEPHRITIS"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111021): TUBULOINTERSTITIAL NEPHRITIS NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "atazanavir",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111021",
+        "terms": [
+          {
+            "term": "TUBULOINTERSTITIAL NEPHRITIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "11 FAERS reports of atazanavir + TUBULOINTERSTITIAL NEPHRITIS by 20111231; PRR 4.14, ROR 4.15 (95% CI 2.29-7.52), chi-square 26.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 11,
+        "b": 4821,
+        "c": 1448,
+        "d": 2634029,
+        "evidence_id": "FAERS:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+        "stats": {
+          "a": 11,
+          "b": 4821,
+          "c": 1448,
+          "d": 2634029,
+          "prr": 4.143395863442611,
+          "ror": 4.150568100426197,
+          "ror_low": 2.2918745297714103,
+          "ror_high": 7.5166486352085595,
+          "chi2": 26.048800725446647,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of atazanavir + event up to 20111231 (last years: 2008: 0, 2009: 4, 2010: 4, 2011: 2)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 4
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:16779906",
+      "kind": "literature",
+      "summary": "[Acute tubulointerstitial nephritis in HIV infection]. (Praxis, 2006)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "16779906",
+        "title": "[Acute tubulointerstitial nephritis in HIV infection].",
+        "abstract": "We report about a patient with human immunodeficiency virus infection who developed acute renal failure after therapy with atazanavir. Renal biopsy showed acute interstitial nephritis. After discontinuing medication with atazanavir serum creatinine level decreased spontaneously without steroids. The different etiologies of acute renal failure in patients with human immunodeficiency infection are discussed.",
+        "journal": "Praxis",
+        "year": "2006",
+        "evidence_id": "PMID:16779906"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Atazanavir's label does not list interstitial nephritis as a side effect [E1]. However, there is a statistical signal from 11 FAERS reports of atazanavir and interstitial nephritis by 20111231, with a PRR of 4.14 and a chi-square value of 26.0 [E2]. The relevant paper [E3] describes a case of acute tubulointerstitial nephritis in an HIV patient after atazanavir therapy, suggesting a possible risk.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

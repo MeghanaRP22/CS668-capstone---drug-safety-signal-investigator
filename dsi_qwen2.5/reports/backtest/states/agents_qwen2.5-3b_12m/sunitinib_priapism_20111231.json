@@ -1,0 +1,404 @@
+{
+  "drug": "sunitinib",
+  "event": "priapism",
+  "event_terms": [
+    "PRIAPISM",
+    "ERECTION INCREASED",
+    "SPONTANEOUS PENILE ERECTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 3,
+    "b": 10167,
+    "c": 2361,
+    "d": 2627778,
+    "prr": 0.32861169520939454,
+    "ror": 0.3284135871230002,
+    "ror_low": 0.10582439127345743,
+    "ror_high": 1.0191930509507066,
+    "chi2": 4.113611913214139,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (1 -> 2 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c:v23",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110526): PRIAPISM NOT on the label; ERECTION INCREASED NOT on the label; SPONTANEOUS PENILE ERECTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "sunitinib",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110526",
+        "terms": [
+          {
+            "term": "PRIAPISM",
+            "on_label": false
+          },
+          {
+            "term": "ERECTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "SPONTANEOUS PENILE ERECTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c:v23"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sunitinib|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "3 FAERS reports of sunitinib + PRIAPISM/ERECTION INCREASED/SPONTANEOUS PENILE ERECTION by 20111231; PRR 0.33, ROR 0.33 (95% CI 0.11-1.02), chi-square 4.1",
+      "added_by": "data",
+      "data": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 3,
+        "b": 10167,
+        "c": 2361,
+        "d": 2627778,
+        "evidence_id": "FAERS:sunitinib|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+        "stats": {
+          "a": 3,
+          "b": 10167,
+          "c": 2361,
+          "d": 2627778,
+          "prr": 0.32861169520939454,
+          "ror": 0.3284135871230002,
+          "ror_low": 0.10582439127345743,
+          "ror_high": 1.0191930509507066,
+          "chi2": 4.113611913214139,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sunitinib|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sunitinib + event up to 20111231 (last years: 2008: 1, 2009: 0, 2010: 0, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sunitinib|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:sunitinib|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for sunitinib by 20111231: DEATH (1548), DISEASE PROGRESSION (767), DIARRHOEA (571), FATIGUE (533), NAUSEA (489)",
+      "added_by": "data",
+      "data": {
+        "drug": "sunitinib",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DEATH",
+            "reports": 1548
+          },
+          {
+            "event": "DISEASE PROGRESSION",
+            "reports": 767
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 571
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 533
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 489
+          },
+          {
+            "event": "VOMITING",
+            "reports": 463
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 439
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 412
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 409
+          },
+          {
+            "event": "PLATELET COUNT DECREASED",
+            "reports": 399
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 332
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 320
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 314
+          },
+          {
+            "event": "PALMAR-PLANTAR ERYTHRODYSAESTHESIA SYNDROME",
+            "reports": 289
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 282
+          },
+          {
+            "event": "PLEURAL EFFUSION",
+            "reports": 259
+          },
+          {
+            "event": "RENAL CELL CARCINOMA",
+            "reports": 239
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 237
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 217
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 214
+          }
+        ],
+        "evidence_id": "FAERS-TOP:sunitinib|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:sunitinib|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for sunitinib + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:kinase inhibitor|PRIAPISM+ERECTION INCREASED+SPONTANEOUS PENILE ERECTION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for kinase inhibitor + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "kinase inhibitor",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Priapism was not on the sunitinib label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 3 reports, ROR 0.33 (95% CI 0.11-1.02) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on sunitinib and priapism were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Sunitinib was not mentioned in the label in force on 2011-12-31 [E1]. There were 3 reports of priapism, with a relative odds ratio (ROR) of 0.33 (95% CI 0.11-1.02), and reports were increasing in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: PRIAPISM is mentioned but NOT on the label does not support Sunitinib was not mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "sunitinib",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "kinase inhibitor",
+        "event_terms": [
+          "PRIAPISM",
+          "ERECTION INCREASED",
+          "SPONTANEOUS PENILE ERECTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

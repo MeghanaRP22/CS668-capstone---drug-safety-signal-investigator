@@ -1,0 +1,388 @@
+{
+  "drug": "exemestane",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 7,
+    "b": 2659,
+    "c": 10374,
+    "d": 2627269,
+    "prr": 0.6675866841204229,
+    "ror": 0.66671158325124,
+    "ror_low": 0.3174505789196269,
+    "ror_high": 1.4002316100797412,
+    "chi2": 1.162425555840582,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (new reports in the last 2 years)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110425): STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110425",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:cf066b7a-032a-416c-8d40-15ba581423e3:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of exemestane + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20111231; PRR 0.67, ROR 0.67 (95% CI 0.32-1.40), chi-square 1.2",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 2659,
+        "c": 10374,
+        "d": 2627269,
+        "evidence_id": "FAERS:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+        "stats": {
+          "a": 7,
+          "b": 2659,
+          "c": 10374,
+          "d": 2627269,
+          "prr": 0.6675866841204229,
+          "ror": 0.66671158325124,
+          "ror_low": 0.3174505789196269,
+          "ror_high": 1.4002316100797412,
+          "chi2": 1.162425555840582,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of exemestane + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 1, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 3
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:exemestane|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for exemestane by 20111231: ARTHRALGIA (280), OSTEONECROSIS (176), FATIGUE (168), PAIN (147), DYSPNOEA (138)",
+      "added_by": "data",
+      "data": {
+        "drug": "exemestane",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 280
+          },
+          {
+            "event": "OSTEONECROSIS",
+            "reports": 176
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 168
+          },
+          {
+            "event": "PAIN",
+            "reports": 147
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 138
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 128
+          },
+          {
+            "event": "BONE DISORDER",
+            "reports": 127
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 107
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 107
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 107
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 106
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 106
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 103
+          },
+          {
+            "event": "OSTEONECROSIS OF JAW",
+            "reports": 103
+          },
+          {
+            "event": "DEATH",
+            "reports": 100
+          },
+          {
+            "event": "METASTASES TO BONE",
+            "reports": 100
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 99
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 96
+          },
+          {
+            "event": "PAIN IN JAW",
+            "reports": 91
+          },
+          {
+            "event": "FALL",
+            "reports": 88
+          }
+        ],
+        "evidence_id": "FAERS-TOP:exemestane|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:exemestane|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for exemestane + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:exemestane|severe bullous dermatitis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for exemestane + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "exemestane",
+        "event_terms": [
+          "severe bullous dermatitis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severe bullous dermatitis was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 7 reports, ROR 0.67 (95% CI 0.32-1.40) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on exemestane and severe bullous dermatitis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 7 reports, ROR 0.67 (95% CI 0.32-1.40), and reports were rising [E2][E3]. No PubMed papers on exemestane and severe bullous dermatitis were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned in the evidence; only STEVENS-JOHNSON SYNDROME and TOXIC EPIDERMAL NECROLYSIS are not on the label."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "exemestane",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "exemestane",
+        "event_terms": [
+          "severe bullous dermatitis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

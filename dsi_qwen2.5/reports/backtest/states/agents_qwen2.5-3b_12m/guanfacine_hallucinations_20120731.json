@@ -1,0 +1,492 @@
+{
+  "drug": "guanfacine",
+  "event": "hallucinations",
+  "event_terms": [
+    "HALLUCINATION",
+    "HALLUCINATION, AUDITORY",
+    "HALLUCINATION, VISUAL",
+    "HALLUCINATION, OLFACTORY",
+    "HALLUCINATION, GUSTATORY",
+    "HALLUCINATION, TACTILE",
+    "SOMATIC HALLUCINATION",
+    "HALLUCINATIONS, MIXED"
+  ],
+  "as_of": "20120731",
+  "stats": {
+    "a": 30,
+    "b": 581,
+    "c": 23506,
+    "d": 3019067,
+    "prr": 6.355391658890448,
+    "ror": 6.63191790633746,
+    "ror_low": 4.593773852360122,
+    "ror_high": 9.574336162369603,
+    "chi2": 136.2634494789171,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (5 -> 24 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:a81b956b-f004-4426-ba20-375ccf21eb71:v6",
+      "kind": "label",
+      "summary": "Label in force on 20120731 (published 20101004): HALLUCINATION NOT on the label; HALLUCINATION, AUDITORY NOT on the label; HALLUCINATION, VISUAL NOT on the label; HALLUCINATION, OLFACTORY NOT on the label; HALLUCINATION, GUSTATORY NOT on the label; HALLUCINATION, TACTILE NOT on the label; SOMATIC HALLUCINATION NOT on the label; HALLUCINATIONS, MIXED NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "guanfacine",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101004",
+        "terms": [
+          {
+            "term": "HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, AUDITORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, VISUAL",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, OLFACTORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, GUSTATORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, TACTILE",
+            "on_label": false
+          },
+          {
+            "term": "SOMATIC HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATIONS, MIXED",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:a81b956b-f004-4426-ba20-375ccf21eb71:v6"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:guanfacine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120731",
+      "kind": "faers",
+      "summary": "30 FAERS reports of guanfacine + HALLUCINATION/HALLUCINATION, AUDITORY/HALLUCINATION, VISUAL/HALLUCINATION, OLFACTORY/HALLUCINATION, GUSTATORY/HALLUCINATION, TACTILE/SOMATIC HALLUCINATION/HALLUCINATIONS, MIXED by 20120731; PRR 6.36, ROR 6.63 (95% CI 4.59-9.57), chi-square 136.3",
+      "added_by": "data",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "a": 30,
+        "b": 581,
+        "c": 23506,
+        "d": 3019067,
+        "evidence_id": "FAERS:guanfacine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120731",
+        "stats": {
+          "a": 30,
+          "b": 581,
+          "c": 23506,
+          "d": 3019067,
+          "prr": 6.355391658890448,
+          "ror": 6.63191790633746,
+          "ror_low": 4.593773852360122,
+          "ror_high": 9.574336162369603,
+          "chi2": 136.2634494789171,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:guanfacine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120731",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of guanfacine + event up to 20120731 (last years: 2009: 0, 2010: 5, 2011: 16, 2012: 8)",
+      "added_by": "data",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 5
+          },
+          {
+            "year": 2011,
+            "reports": 16
+          },
+          {
+            "year": 2012,
+            "reports": 8
+          }
+        ],
+        "evidence_id": "FAERS-TREND:guanfacine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120731"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:guanfacine|20120731",
+      "kind": "faers",
+      "summary": "Most reported events for guanfacine by 20120731: SYNCOPE (75), PRODUCT QUALITY ISSUE (52), CONVULSION (43), OFF LABEL USE (40), DIZZINESS (38)",
+      "added_by": "data",
+      "data": {
+        "drug": "guanfacine",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "SYNCOPE",
+            "reports": 75
+          },
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 52
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 43
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 40
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 38
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 34
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 33
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 31
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 29
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 28
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 24
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 23
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 22
+          },
+          {
+            "event": "LOSS OF CONSCIOUSNESS",
+            "reports": 22
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 21
+          },
+          {
+            "event": "AGITATION",
+            "reports": 21
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 21
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 21
+          },
+          {
+            "event": "FALL",
+            "reports": 20
+          },
+          {
+            "event": "DRUG ADMINISTRATION ERROR",
+            "reports": 19
+          }
+        ],
+        "evidence_id": "FAERS-TOP:guanfacine|20120731"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:guanfacine|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20120731",
+      "kind": "literature",
+      "summary": "No PubMed papers found for guanfacine + event by 20120731",
+      "added_by": "literature",
+      "data": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20120731",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120731",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:14627872",
+      "kind": "literature",
+      "summary": "Hallucinations associated with initiation of guanfacine. (Journal of the American Academy of Child and Adolescent Psychiatry, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "14627872",
+        "title": "Hallucinations associated with initiation of guanfacine.",
+        "abstract": "",
+        "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+        "year": "2003",
+        "evidence_id": "PMID:14627872"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:10630462",
+      "kind": "literature",
+      "summary": "Does guanfacine cause hallucinations in children? (Journal of child and adolescent psychopharmacology, 1999)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "10630462",
+        "title": "Does guanfacine cause hallucinations in children?",
+        "abstract": "",
+        "journal": "Journal of child and adolescent psychopharmacology",
+        "year": "1999",
+        "evidence_id": "PMID:10630462"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:2197814",
+      "kind": "literature",
+      "summary": "Pharmacologic interventions for the treatment of opioid dependence and withdrawal. (DICP : the annals of pharmacotherapy, 1990)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "2197814",
+        "title": "Pharmacologic interventions for the treatment of opioid dependence and withdrawal.",
+        "abstract": "This article discusses current pharmacologic methods in the treatment of heroin dependence and withdrawal. Methadone hydrochloride, the most commonly used opiate agonist, is used for both withdrawal and maintenance therapy. However, it produces dependence and withdrawal results upon abrupt discontinuation. Other opiate agonists including L-alpha acetyl methadyl (LAAM) and propoxyphene napsylate have been used for both withdrawal and maintenance therapy. LAAM is currently available only as an investigational agent and propoxyphene is easily accessible but has been associated with hallucinations and dysphoria at high doses. Alpha 2-adrenergic agonists decrease opiate withdrawal symptoms by decreasing the central adrenergic hyperarousal that is associated with withdrawal. Clonidine effectively attenuates but does not totally eliminate withdrawal symptoms. Other alpha 2-adrenergic agonists (e.g., lofexidine hydrochloride, guanfacine hydrochloride, and guanabenz) have undergone only preliminary investigations. Although alpha 2 agonists effectively decrease most withdrawal symptoms they often cause hypotension. Buprenorphine hydrochloride is a partial opiate agonist that shows some promise in the treatment of the heroin-dependent population. It attenuates opiate craving and causes only minimal withdrawal upon abrupt discontinuation. Because it is well accepted by the heroin-dependent population, however, it may ultimately become an abused substance. Naltrexone is a potent, orally acting opiate antagonist that blocks all opiate-agonist effects and causes no euphoria. Unfortunately, it has not been well accepted by the heroin-dependent population. Scant research has been conducted concerning the use of adjunctive medications during opioid withdrawal.",
+        "journal": "DICP : the annals of pharmacotherapy",
+        "year": "1990",
+        "evidence_id": "PMID:2197814"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HALLUCINATION was not on the label in force on 20120731 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 30 reports, ROR 6.63 (95% CI 4.59-9.57) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-07-31, 2 paper(s) reported hallucinations as a possible side effect of guanfacine: \"Hallucinations associated with initiation of guanfacine.\" (2003) [E6]; \"Does guanfacine cause hallucinations in children?\" (1999) [E7].",
+      "evidence_ids": [
+        "E6",
+        "E7"
+      ]
+    }
+  ],
+  "draft": "Guanfacine was not mentioned on the label in force on 20120731 [E1]. There were 30 reports of hallucinations, with a relative odds ratio (ROR) of 6.63 (95% CI 4.59-9.57) [E2][E3]. Two papers from 1999 and 2003 also reported hallucinations as a possible side effect of guanfacine [E6][E7].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The evidence only lists hallucinations not being on the label, not guanfacine specifically."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "guanfacine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "guanfacine",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

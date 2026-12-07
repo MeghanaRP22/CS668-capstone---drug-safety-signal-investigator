@@ -1,0 +1,381 @@
+{
+  "drug": "zaleplon",
+  "event": "nephrotic syndrome",
+  "event_terms": [
+    "NEPHROTIC SYNDROME",
+    "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+    "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+    "GLOMERULONEPHRITIS MINIMAL LESION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 115,
+    "c": 1756,
+    "d": 2638438,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.07653770683492674,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:57a1a11d-7767-4caf-b98a-75d7561d9165:v3",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20101202): NEPHROTIC SYNDROME NOT on the label; FOCAL SEGMENTAL GLOMERULOSCLEROSIS NOT on the label; GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE NOT on the label; GLOMERULONEPHRITIS MINIMAL LESION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "zaleplon",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101202",
+        "terms": [
+          {
+            "term": "NEPHROTIC SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MINIMAL LESION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:57a1a11d-7767-4caf-b98a-75d7561d9165:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:zaleplon|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of zaleplon + NEPHROTIC SYNDROME/FOCAL SEGMENTAL GLOMERULOSCLEROSIS/GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE/GLOMERULONEPHRITIS MINIMAL LESION by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 115,
+        "c": 1756,
+        "d": 2638438,
+        "evidence_id": "FAERS:zaleplon|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+        "stats": {
+          "a": 0,
+          "b": 115,
+          "c": 1756,
+          "d": 2638438,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.07653770683492674,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:zaleplon|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of zaleplon + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:zaleplon|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:zaleplon|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for zaleplon by 20111231: DRUG INEFFECTIVE (20), COMPLETED SUICIDE (14), CONFUSIONAL STATE (9), INSOMNIA (9), SOMNOLENCE (9)",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 20
+          },
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 14
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 9
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 9
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 9
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 7
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 6
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 6
+          },
+          {
+            "event": "DRUG WITHDRAWAL SYNDROME",
+            "reports": 6
+          },
+          {
+            "event": "PSYCHOTIC DISORDER",
+            "reports": 6
+          },
+          {
+            "event": "VOMITING",
+            "reports": 6
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 5
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 5
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 5
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 5
+          },
+          {
+            "event": "PAIN",
+            "reports": 5
+          },
+          {
+            "event": "RESPIRATORY FAILURE",
+            "reports": 5
+          },
+          {
+            "event": "TREMOR",
+            "reports": 5
+          },
+          {
+            "event": "AGITATION",
+            "reports": 4
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TOP:zaleplon|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:zaleplon|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for zaleplon + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nephrotic syndrome was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on zaleplon and nephrotic syndrome were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Haleptotoxicity was not on the label in force on the date [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2][E3]. No PubMed papers on zaleplon and nephrotic syndrome were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Nephrotic syndrome is listed as a side effect, not haleptotoxicity"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "zaleplon",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,345 @@
+{
+  "drug": "fidaxomicin",
+  "event": "palpitations",
+  "event_terms": [
+    "PALPITATIONS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 1,
+    "c": 20918,
+    "d": 2619390,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.007985828737504462,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110615): PALPITATIONS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "fidaxomicin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110615",
+        "terms": [
+          {
+            "term": "PALPITATIONS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:dd966338-c820-4270-b704-09ef75fa3ceb:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:fidaxomicin|PALPITATIONS|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of fidaxomicin + PALPITATIONS by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 1,
+        "c": 20918,
+        "d": 2619390,
+        "evidence_id": "FAERS:fidaxomicin|PALPITATIONS|20111231",
+        "stats": {
+          "a": 0,
+          "b": 1,
+          "c": 20918,
+          "d": 2619390,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.007985828737504462,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:fidaxomicin|PALPITATIONS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of fidaxomicin + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:fidaxomicin|PALPITATIONS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:fidaxomicin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for fidaxomicin by 20111231: DIARRHOEA (7), ABDOMINAL PAIN (3), DEATH (3), CARDIAC DISORDER (2), CLOSTRIDIAL INFECTION (2)",
+      "added_by": "data",
+      "data": {
+        "drug": "fidaxomicin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DIARRHOEA",
+            "reports": 7
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 3
+          },
+          {
+            "event": "DEATH",
+            "reports": 3
+          },
+          {
+            "event": "CARDIAC DISORDER",
+            "reports": 2
+          },
+          {
+            "event": "CLOSTRIDIAL INFECTION",
+            "reports": 2
+          },
+          {
+            "event": "DISEASE RECURRENCE",
+            "reports": 2
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 2
+          },
+          {
+            "event": "INFECTION",
+            "reports": 2
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 2
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 2
+          },
+          {
+            "event": "SHOCK",
+            "reports": 2
+          },
+          {
+            "event": "VOMITING",
+            "reports": 2
+          },
+          {
+            "event": "WHITE BLOOD CELL COUNT INCREASED",
+            "reports": 2
+          },
+          {
+            "event": "ACIDOSIS",
+            "reports": 1
+          },
+          {
+            "event": "ACUTE RESPIRATORY FAILURE",
+            "reports": 1
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1
+          },
+          {
+            "event": "ANURIA",
+            "reports": 1
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 1
+          },
+          {
+            "event": "BLOOD LACTIC ACID INCREASED",
+            "reports": 1
+          },
+          {
+            "event": "CLOSTRIDIUM TEST POSITIVE",
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TOP:fidaxomicin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:fidaxomicin|PALPITATIONS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for fidaxomicin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Palpitations was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on fidaxomicin and palpitations were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2][E3]. No PubMed papers on fidaxomicin and palpitations were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The sentence states 'Hepatotoxicity was not on the label in force on the date [E1].', but the evidence only says 'PALPITATIONS NOT on the label'. Hepatotoxicity and palpitations are different side effects."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "fidaxomicin",
+        "event_terms": [
+          "PALPITATIONS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

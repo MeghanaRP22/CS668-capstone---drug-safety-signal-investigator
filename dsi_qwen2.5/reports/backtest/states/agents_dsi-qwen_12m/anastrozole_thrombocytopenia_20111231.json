@@ -1,0 +1,420 @@
+{
+  "drug": "anastrozole",
+  "event": "thrombocytopenia",
+  "event_terms": [
+    "THROMBOCYTOPENIA",
+    "PLATELET COUNT DECREASED",
+    "PLATELET PRODUCTION DECREASED",
+    "PLATELET DESTRUCTION INCREASED",
+    "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+    "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+    "AUTOIMMUNE THROMBOCYTOPENIA",
+    "THROMBOCYTOPENIC PURPURA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 106,
+    "b": 8358,
+    "c": 38468,
+    "d": 2593377,
+    "prr": 0.8568225968094071,
+    "ror": 0.8550067551321874,
+    "ror_low": 0.7057560407814779,
+    "ror_high": 1.0358204663926098,
+    "chi2": 2.5666139144299702,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (28 -> 32 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20090623): THROMBOCYTOPENIA NOT on the label; PLATELET COUNT DECREASED NOT on the label; PLATELET PRODUCTION DECREASED NOT on the label; PLATELET DESTRUCTION INCREASED NOT on the label; THROMBOTIC THROMBOCYTOPENIC PURPURA NOT on the label; IDIOPATHIC THROMBOCYTOPENIC PURPURA NOT on the label; AUTOIMMUNE THROMBOCYTOPENIA NOT on the label; THROMBOCYTOPENIC PURPURA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20090623",
+        "terms": [
+          {
+            "term": "THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET COUNT DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET PRODUCTION DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "PLATELET DESTRUCTION INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "AUTOIMMUNE THROMBOCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOCYTOPENIC PURPURA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:anastrozole|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+      "kind": "faers",
+      "summary": "106 FAERS reports of anastrozole + THROMBOCYTOPENIA/PLATELET COUNT DECREASED/PLATELET PRODUCTION DECREASED/PLATELET DESTRUCTION INCREASED/THROMBOTIC THROMBOCYTOPENIC PURPURA/IDIOPATHIC THROMBOCYTOPENIC PURPURA/AUTOIMMUNE THROMBOCYTOPENIA/THROMBOCYTOPENIC PURPURA by 20111231; PRR 0.86, ROR 0.86 (95% CI 0.71-1.04), chi-square 2.6",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 106,
+        "b": 8358,
+        "c": 38468,
+        "d": 2593377,
+        "evidence_id": "FAERS:anastrozole|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+        "stats": {
+          "a": 106,
+          "b": 8358,
+          "c": 38468,
+          "d": 2593377,
+          "prr": 0.8568225968094071,
+          "ror": 0.8550067551321874,
+          "ror_low": 0.7057560407814779,
+          "ror_high": 1.0358204663926098,
+          "chi2": 2.5666139144299702,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:anastrozole|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of anastrozole + event up to 20111231 (last years: 2008: 20, 2009: 8, 2010: 15, 2011: 17)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 8
+          },
+          {
+            "year": 2005,
+            "reports": 16
+          },
+          {
+            "year": 2006,
+            "reports": 11
+          },
+          {
+            "year": 2007,
+            "reports": 11
+          },
+          {
+            "year": 2008,
+            "reports": 20
+          },
+          {
+            "year": 2009,
+            "reports": 8
+          },
+          {
+            "year": 2010,
+            "reports": 15
+          },
+          {
+            "year": 2011,
+            "reports": 17
+          }
+        ],
+        "evidence_id": "FAERS-TREND:anastrozole|THROMBOCYTOPENIA+PLATELET COUNT DECREASED+PLATELET PRODUCTION DECREASED+PLATELET DESTRUCTION INCREASED+THROMBOTIC THROMBOCYTOPENIC PURPURA+IDIOPATHIC THROMBOCYTOPENIC PURPURA+AUTOIMMUNE THROMBOCYTOPENIA+THROMBOCYTOPENIC PURPURA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:anastrozole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for anastrozole by 20111231: ARTHRALGIA (1053), HOT FLUSH (650), FATIGUE (462), NAUSEA (427), PAIN IN EXTREMITY (416)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 1053
+          },
+          {
+            "event": "HOT FLUSH",
+            "reports": 650
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 462
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 427
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 416
+          },
+          {
+            "event": "PAIN",
+            "reports": 385
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 372
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 347
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 345
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 328
+          },
+          {
+            "event": "ARTHRITIS",
+            "reports": 318
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 314
+          },
+          {
+            "event": "ALOPECIA",
+            "reports": 309
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 295
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 290
+          },
+          {
+            "event": "FALL",
+            "reports": 285
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 272
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 269
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 269
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 268
+          }
+        ],
+        "evidence_id": "FAERS-TOP:anastrozole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:10521073",
+      "kind": "literature",
+      "summary": "Tamoxifen-induced thrombocytopenia. (American journal of clinical oncology, 1999)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "10521073",
+        "title": "Tamoxifen-induced thrombocytopenia.",
+        "abstract": "Thrombocytopenia (platelet count < 100,000/microl) is a rare side effect of tamoxifen (Nolvadex). We report a case of thrombocytopenia that developed 6 months after tamoxifen was given as an adjuvant treatment for breast cancer. The patient received no concurrent cytotoxic chemotherapy or radiation therapy. The thrombocytopenia resolved after the tamoxifen was stopped, reappeared promptly when the tamoxifen was restarted, and resolved again after the second withdrawal, at which time anastrozole (Arimidex) was substituted for the tamoxifen. The patient's platelet count remained normal for more than 6 months thereafter.",
+        "journal": "American journal of clinical oncology",
+        "year": "1999",
+        "evidence_id": "PMID:10521073"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Thrombocytopenia was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 106 reports, ROR 0.86 (95% CI 0.71-1.04) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2011-12-31 studied thrombocytopenia as a side effect of anastrozole; they concerned treatment or other topics [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 106 reports, ROR 0.86 (95% CI 0.71-1.04), and reports were stable in recent years [E2][E3]. None of the 1 paper(s) checked by 2011-12-31 studied thrombocytopenia as a side effect of anastrozole; they concerned treatment or other topics [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned in the evidence provided.",
+        "warning: sentence 3 not supported by its evidence: The sentence states that no paper(s) studied thrombocytopenia as a side effect of anastrozole, but the evidence only mentions tamoxifen-induced thrombocytopenia and does not confirm or deny anastrozole's side effects."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "anastrozole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "THROMBOCYTOPENIA",
+          "PLATELET COUNT DECREASED",
+          "PLATELET PRODUCTION DECREASED",
+          "PLATELET DESTRUCTION INCREASED",
+          "THROMBOTIC THROMBOCYTOPENIC PURPURA",
+          "IDIOPATHIC THROMBOCYTOPENIC PURPURA",
+          "AUTOIMMUNE THROMBOCYTOPENIA",
+          "THROMBOCYTOPENIC PURPURA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

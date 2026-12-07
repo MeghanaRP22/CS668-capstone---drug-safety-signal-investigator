@@ -1,0 +1,419 @@
+{
+  "drug": "lisdexamfetamine",
+  "event": "pruritis",
+  "event_terms": [
+    "EYE PRURITUS",
+    "PRURITUS",
+    "ANAL PRURITUS",
+    "PRURITUS GENITAL",
+    "SENILE PRURITUS",
+    "AQUAGENIC PRURITUS",
+    "PRURITUS GENERALISED",
+    "EAR PRURITUS",
+    "EYELIDS PRURITUS",
+    "INJECTION SITE PRURITUS",
+    "APPLICATION SITE PRURITUS",
+    "GINGIVAL PRURITUS",
+    "ORAL PRURITUS",
+    "BRACHIORADIAL PRURITUS",
+    "CHOLESTATIC PRURITUS",
+    "LIP PRURITUS",
+    "PRURITUS ALLERGIC",
+    "TONGUE PRURITUS",
+    "URAEMIC PRURITUS",
+    "VULVOVAGINAL PRURITUS"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v18",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110808): EYE PRURITUS NOT on the label; PRURITUS NOT on the label; ANAL PRURITUS NOT on the label; PRURITUS GENITAL NOT on the label; SENILE PRURITUS NOT on the label; AQUAGENIC PRURITUS NOT on the label; PRURITUS GENERALISED NOT on the label; EAR PRURITUS NOT on the label; EYELIDS PRURITUS NOT on the label; INJECTION SITE PRURITUS NOT on the label; APPLICATION SITE PRURITUS NOT on the label; GINGIVAL PRURITUS NOT on the label; ORAL PRURITUS NOT on the label; BRACHIORADIAL PRURITUS NOT on the label; CHOLESTATIC PRURITUS NOT on the label; LIP PRURITUS NOT on the label; PRURITUS ALLERGIC NOT on the label; TONGUE PRURITUS NOT on the label; URAEMIC PRURITUS NOT on the label; VULVOVAGINAL PRURITUS NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110808",
+        "terms": [
+          {
+            "term": "EYE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "ANAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS GENITAL",
+            "on_label": false
+          },
+          {
+            "term": "SENILE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "AQUAGENIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS GENERALISED",
+            "on_label": false
+          },
+          {
+            "term": "EAR PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "EYELIDS PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "APPLICATION SITE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "GINGIVAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "ORAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "BRACHIORADIAL PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "CHOLESTATIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "LIP PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "PRURITUS ALLERGIC",
+            "on_label": false
+          },
+          {
+            "term": "TONGUE PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "URAEMIC PRURITUS",
+            "on_label": false
+          },
+          {
+            "term": "VULVOVAGINAL PRURITUS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:704e4378-ca83-445c-8b45-3cfa51c1ecad:v18"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:lisdexamfetamine|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20111231",
+      "kind": "faers",
+      "summary": "53 FAERS reports of lisdexamfetamine + EYE PRURITUS/PRURITUS/ANAL PRURITUS/PRURITUS GENITAL/SENILE PRURITUS/AQUAGENIC PRURITUS/PRURITUS GENERALISED/EAR PRURITUS/EYELIDS PRURITUS/INJECTION SITE PRURITUS/APPLICATION SITE PRURITUS/GINGIVAL PRURITUS/ORAL PRURITUS/BRACHIORADIAL PRURITUS/CHOLESTATIC PRURITUS/LIP PRURITUS/PRURITUS ALLERGIC/TONGUE PRURITUS/URAEMIC PRURITUS/VULVOVAGINAL PRURITUS by 20111231; PRR 0.68, ROR 0.68 (95% CI 0.52-0.89), chi-square 8.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 53,
+        "b": 3189,
+        "c": 63077,
+        "d": 2573990,
+        "evidence_id": "FAERS:lisdexamfetamine|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20111231",
+        "stats": {
+          "a": 53,
+          "b": 3189,
+          "c": 63077,
+          "d": 2573990,
+          "prr": 0.6834598287805012,
+          "ror": 0.6781990482616445,
+          "ror_low": 0.5169112579227196,
+          "ror_high": 0.8898122105356918,
+          "chi2": 7.953640452435931,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:lisdexamfetamine|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of lisdexamfetamine + event up to 20111231 (last years: 2008: 18, 2009: 17, 2010: 7, 2011: 8)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 18
+          },
+          {
+            "year": 2009,
+            "reports": 17
+          },
+          {
+            "year": 2010,
+            "reports": 7
+          },
+          {
+            "year": 2011,
+            "reports": 8
+          }
+        ],
+        "evidence_id": "FAERS-TREND:lisdexamfetamine|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:lisdexamfetamine|EYE PRURITUS+PRURITUS+ANAL PRURITUS+PRURITUS GENITAL+SENILE PRURITUS+AQUAGENIC PRURITUS+PRURITUS GENERALISED+EAR PRURITUS+EYELIDS PRURITUS+INJECTION SITE PRURITUS+APPLICATION SITE PRURITUS+GINGIVAL PRURITUS+ORAL PRURITUS+BRACHIORADIAL PRURITUS+CHOLESTATIC PRURITUS+LIP PRURITUS+PRURITUS ALLERGIC+TONGUE PRURITUS+URAEMIC PRURITUS+VULVOVAGINAL PRURITUS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for lisdexamfetamine + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The side effect PRURITUS was not listed on the label in force on 20111231 [E1]. There are 53 FAERS reports of lisdexamfetamine associated with PRURITUS by 20111231 [E2], which meets the statistical signal criteria with a PRR of 0.68 and a chi-square value of 8.0 [E2].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "lisdexamfetamine",
+        "event_terms": [
+          "EYE PRURITUS",
+          "PRURITUS",
+          "ANAL PRURITUS",
+          "PRURITUS GENITAL",
+          "SENILE PRURITUS",
+          "AQUAGENIC PRURITUS",
+          "PRURITUS GENERALISED",
+          "EAR PRURITUS",
+          "EYELIDS PRURITUS",
+          "INJECTION SITE PRURITUS",
+          "APPLICATION SITE PRURITUS",
+          "GINGIVAL PRURITUS",
+          "ORAL PRURITUS",
+          "BRACHIORADIAL PRURITUS",
+          "CHOLESTATIC PRURITUS",
+          "LIP PRURITUS",
+          "PRURITUS ALLERGIC",
+          "TONGUE PRURITUS",
+          "URAEMIC PRURITUS",
+          "VULVOVAGINAL PRURITUS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

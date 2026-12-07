@@ -1,0 +1,531 @@
+{
+  "drug": "ponatinib",
+  "event": "ocular toxicity",
+  "event_terms": [
+    "OCULAR TOXICITY",
+    "VISION BLURRED",
+    "VISUAL ACUITY REDUCED",
+    "VISUAL IMPAIRMENT",
+    "CYSTOID MACULAR OEDEMA",
+    "MACULAR OEDEMA",
+    "RETINAL VEIN OCCLUSION",
+    "RETINAL VEIN THROMBOSIS",
+    "EYE HAEMORRHAGE",
+    "RETINAL HAEMORRHAGE",
+    "CORNEAL ENDOTHELIITIS",
+    "DRY EYE",
+    "EYE PAIN",
+    "GLAUCOMA",
+    "CATARACT",
+    "CATARACT NUCLEAR",
+    "CATARACT SUBCAPSULAR",
+    "GLAUCOMATOUS OPTIC DISC ATROPHY",
+    "ANGLE CLOSURE GLAUCOMA",
+    "BORDERLINE GLAUCOMA",
+    "DIABETIC GLAUCOMA",
+    "NORMAL TENSION GLAUCOMA",
+    "OCULAR HYPERTENSION",
+    "OPEN ANGLE GLAUCOMA",
+    "PHACOLYTIC GLAUCOMA",
+    "PIGMENTARY GLAUCOMA",
+    "IRITIS",
+    "IRIDOCYCLITIS",
+    "ULCERATIVE KERATITIS"
+  ],
+  "as_of": "20121130",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:ponatinib|20121130",
+      "kind": "label",
+      "summary": "No label version for ponatinib was found in force on 20121130",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ponatinib",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "OCULAR TOXICITY",
+            "on_label": null
+          },
+          {
+            "term": "VISION BLURRED",
+            "on_label": null
+          },
+          {
+            "term": "VISUAL ACUITY REDUCED",
+            "on_label": null
+          },
+          {
+            "term": "VISUAL IMPAIRMENT",
+            "on_label": null
+          },
+          {
+            "term": "CYSTOID MACULAR OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "MACULAR OEDEMA",
+            "on_label": null
+          },
+          {
+            "term": "RETINAL VEIN OCCLUSION",
+            "on_label": null
+          },
+          {
+            "term": "RETINAL VEIN THROMBOSIS",
+            "on_label": null
+          },
+          {
+            "term": "EYE HAEMORRHAGE",
+            "on_label": null
+          },
+          {
+            "term": "RETINAL HAEMORRHAGE",
+            "on_label": null
+          },
+          {
+            "term": "CORNEAL ENDOTHELIITIS",
+            "on_label": null
+          },
+          {
+            "term": "DRY EYE",
+            "on_label": null
+          },
+          {
+            "term": "EYE PAIN",
+            "on_label": null
+          },
+          {
+            "term": "GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "CATARACT",
+            "on_label": null
+          },
+          {
+            "term": "CATARACT NUCLEAR",
+            "on_label": null
+          },
+          {
+            "term": "CATARACT SUBCAPSULAR",
+            "on_label": null
+          },
+          {
+            "term": "GLAUCOMATOUS OPTIC DISC ATROPHY",
+            "on_label": null
+          },
+          {
+            "term": "ANGLE CLOSURE GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "BORDERLINE GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "DIABETIC GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "NORMAL TENSION GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "OCULAR HYPERTENSION",
+            "on_label": null
+          },
+          {
+            "term": "OPEN ANGLE GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "PHACOLYTIC GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "PIGMENTARY GLAUCOMA",
+            "on_label": null
+          },
+          {
+            "term": "IRITIS",
+            "on_label": null
+          },
+          {
+            "term": "IRIDOCYCLITIS",
+            "on_label": null
+          },
+          {
+            "term": "ULCERATIVE KERATITIS",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:ponatinib|20121130"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ponatinib|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20121130",
+      "kind": "faers",
+      "summary": "0 FAERS reports of ponatinib + OCULAR TOXICITY/VISION BLURRED/VISUAL ACUITY REDUCED/VISUAL IMPAIRMENT/CYSTOID MACULAR OEDEMA/MACULAR OEDEMA/RETINAL VEIN OCCLUSION/RETINAL VEIN THROMBOSIS/EYE HAEMORRHAGE/RETINAL HAEMORRHAGE/CORNEAL ENDOTHELIITIS/DRY EYE/EYE PAIN/GLAUCOMA/CATARACT/CATARACT NUCLEAR/CATARACT SUBCAPSULAR/GLAUCOMATOUS OPTIC DISC ATROPHY/ANGLE CLOSURE GLAUCOMA/BORDERLINE GLAUCOMA/DIABETIC GLAUCOMA/NORMAL TENSION GLAUCOMA/OCULAR HYPERTENSION/OPEN ANGLE GLAUCOMA/PHACOLYTIC GLAUCOMA/PIGMENTARY GLAUCOMA/IRITIS/IRIDOCYCLITIS/ULCERATIVE KERATITIS by 20121130; PRR n/a, ROR n/a (95% CI n/a-n/a), chi-square n/a",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 0,
+        "b": 0,
+        "c": 77134,
+        "d": 3211127,
+        "evidence_id": "FAERS:ponatinib|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20121130",
+        "stats": {
+          "a": 0,
+          "b": 0,
+          "c": 77134,
+          "d": 3211127,
+          "prr": null,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": null,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ponatinib|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ponatinib + event up to 20121130 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ponatinib|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:ponatinib|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for ponatinib + event by 20121130",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Ponatinib's label status indicates it was not on the label in force on 20121130 [E1]. There were no FAERS reports of ponatinib + ocular toxicity by 20121130 [E2], and no relevant PubMed papers were found by then [E4]. Therefore, there is insufficient evidence to determine if this is a new signal or already known.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ponatinib",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

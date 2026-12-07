@@ -1,0 +1,7 @@
+date: 2026-12-03 12:23 UTC
+gpu: NVIDIA A100-SXM4-40GB, 40960 MiB, 580.82.07
+ollama: ollama version is 0.40.16
+model: qwen3.5:4b-q4_K_M  id: d8b0f5e9760c
+memory limit: 0.0 GB  cpus: 12  context: 16384
+scratch: /content (home free: 234 GB)
+loaded: qwen3.5:4b-q4_K_M    d8b0f5e9760c    5.6 GB    100% GPU     16384      llamacpp    4 minutes from now    

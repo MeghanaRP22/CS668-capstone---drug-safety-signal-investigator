@@ -1,0 +1,488 @@
+{
+  "drug": "niacin",
+  "event": "hallucinations",
+  "event_terms": [
+    "HALLUCINATION",
+    "HALLUCINATION, AUDITORY",
+    "HALLUCINATION, VISUAL",
+    "HALLUCINATION, OLFACTORY",
+    "HALLUCINATION, GUSTATORY",
+    "HALLUCINATION, TACTILE",
+    "SOMATIC HALLUCINATION",
+    "HALLUCINATIONS, MIXED"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 24,
+    "b": 2597,
+    "c": 21124,
+    "d": 2616564,
+    "prr": 1.1433823542692372,
+    "ror": 1.1447074126067271,
+    "ror_low": 0.7656679636720412,
+    "ror_high": 1.7113881246807041,
+    "chi2": 0.43452081762213707,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (8 -> 8 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:624228b9-70be-43a1-93a5-f6e708814fa2:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110113): HALLUCINATION NOT on the label; HALLUCINATION, AUDITORY NOT on the label; HALLUCINATION, VISUAL NOT on the label; HALLUCINATION, OLFACTORY NOT on the label; HALLUCINATION, GUSTATORY NOT on the label; HALLUCINATION, TACTILE NOT on the label; SOMATIC HALLUCINATION NOT on the label; HALLUCINATIONS, MIXED NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "niacin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110113",
+        "terms": [
+          {
+            "term": "HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, AUDITORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, VISUAL",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, OLFACTORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, GUSTATORY",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATION, TACTILE",
+            "on_label": false
+          },
+          {
+            "term": "SOMATIC HALLUCINATION",
+            "on_label": false
+          },
+          {
+            "term": "HALLUCINATIONS, MIXED",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:624228b9-70be-43a1-93a5-f6e708814fa2:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:niacin|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "faers",
+      "summary": "24 FAERS reports of niacin + HALLUCINATION/HALLUCINATION, AUDITORY/HALLUCINATION, VISUAL/HALLUCINATION, OLFACTORY/HALLUCINATION, GUSTATORY/HALLUCINATION, TACTILE/SOMATIC HALLUCINATION/HALLUCINATIONS, MIXED by 20111231; PRR 1.14, ROR 1.14 (95% CI 0.77-1.71), chi-square 0.4",
+      "added_by": "data",
+      "data": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 24,
+        "b": 2597,
+        "c": 21124,
+        "d": 2616564,
+        "evidence_id": "FAERS:niacin|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+        "stats": {
+          "a": 24,
+          "b": 2597,
+          "c": 21124,
+          "d": 2616564,
+          "prr": 1.1433823542692372,
+          "ror": 1.1447074126067271,
+          "ror_low": 0.7656679636720412,
+          "ror_high": 1.7113881246807041,
+          "chi2": 0.43452081762213707,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:niacin|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of niacin + event up to 20111231 (last years: 2008: 3, 2009: 5, 2010: 6, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 3
+          },
+          {
+            "year": 2009,
+            "reports": 5
+          },
+          {
+            "year": 2010,
+            "reports": 6
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:niacin|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:niacin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for niacin by 20111231: NAUSEA (207), DIZZINESS (189), FATIGUE (164), DYSPNOEA (163), DRUG INEFFECTIVE (136)",
+      "added_by": "data",
+      "data": {
+        "drug": "niacin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 207
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 189
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 164
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 163
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 136
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 135
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 129
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 126
+          },
+          {
+            "event": "PAIN",
+            "reports": 117
+          },
+          {
+            "event": "VOMITING",
+            "reports": 114
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 113
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 113
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 110
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 108
+          },
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 102
+          },
+          {
+            "event": "BLOOD GLUCOSE INCREASED",
+            "reports": 100
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 96
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 91
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 90
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 88
+          }
+        ],
+        "evidence_id": "FAERS-TOP:niacin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:niacin|HALLUCINATION+HALLUCINATION, AUDITORY+HALLUCINATION, VISUAL+HALLUCINATION, OLFACTORY+HALLUCINATION, GUSTATORY+HALLUCINATION, TACTILE+SOMATIC HALLUCINATION+HALLUCINATIONS, MIXED|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for niacin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:16207585",
+      "kind": "literature",
+      "summary": "[Pellagra]. (Sante (Montrouge, France), 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16207585",
+        "title": "[Pellagra].",
+        "abstract": "Pellagra is a systemic disturbance caused by a cellular deficiency of niacin, resulting from inadequate dietary nicotinic acid and/or its precursors, the essential amino-acid tryptophan. In Europe and North America cases of pellagra are rarely encountered, but in some developing countries this disease is frequent, and is the most frequent clinical feature of nutritional deficiency of adult. The principal causes of pellagra are: nutritional niacin deficiency; chronic alcoholism; gastro-intestinal malabsorption; some medications (5-fluoro-uracil, isoniazid, pyrazinamide ehtionamide, 6-mercaptopurine, hydantoins, phenobarbital and chloramphenicol). The diagnosis of pellagra is based on the patient's history and the presence of \"3 D syndrome\": dermatitis, diarrhea, and dementia. The dermatitis caused by pellagra is a bilaterally symmetrical erythema at the sites of solar exposure. The dermatitis begins in the form of an erythema with acute or intermittent onset gradually changing to an exsudative eruption on the dorsa of the hand, face, neck, and chest with pruritus and burning. Acute dermatitis of pellagra resembles sunburn in the first stages, sometimes with vesicles and bullae. The gastro-intestinal disturbances are: anorexia, nausea, epigastric discomfort and chronic or recurrent diarrhea. Anorexia and malabsorbative diarrhea lead to a state of malnutrition and cachexia. Stools are typically watery, but occasionally can be bloody and mucoid. Neuropsychologic manifestation included photophobia, asthenia, depression, hallucinations, confusions, memory loss and psychosis. As pellagra advances, patient become disoriented, confused and delirious; then stuporous and finally die. Pathological changes in the skin is non-specific, there are no chemical tests available to definitively diagnose pellagra. However low levels of urinary excretion of N-methylnicotinamide and pyridone indicates niacin deficiency. The treatment of pellagra consisted to exogenous administration of niacin or nicotinamide cures. Topical management of skin lesions with emollients may reduce discomfort. The therapy should also include other B vitamins, zinc and magnesium as well as a diet rich in calories. The prevention is based in the nutritional education (food sources of niacin: eggs, bran, peanuts, meat, poultry, fish, red meat, legumes and seeds), and the eviction of alcohol.",
+        "journal": "Sante (Montrouge, France)",
+        "year": "2005",
+        "evidence_id": "PMID:16207585"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:15242145",
+      "kind": "literature",
+      "summary": "Pellagra encephalopathy following B-complex vitamin treatment without niacin. (International journal of psychiatry in medicine, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15242145",
+        "title": "Pellagra encephalopathy following B-complex vitamin treatment without niacin.",
+        "abstract": "Pellagra is caused by nicotinic acid deficiency; it is rarely encountered in developed countries, and it is mainly related to poverty and malnutrition, as well as with chronic alcoholism. We report the case of an alcoholic patient who was diagnosed with pellagra and administered B-complex vitamin tablets that did not contain niacin. A few weeks later, the patient developed nervousness, irritability, insomnia and, consequently, delusional ideas and hallucinations, for which he had to be hospitalized. After his admission, the patient manifested loss of consciousness and myoclonus. All of his symptoms (cutaneous, neurological, and psychiatric) resolved fully with treatment with niacin in combination with other B-complex vitamins. All undiagnosed encephalopathies in alcoholic patients should be treated with multiple vitamin therapy, including nicotinic acid.",
+        "journal": "International journal of psychiatry in medicine",
+        "year": "2004",
+        "evidence_id": "PMID:15242145"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:7322904",
+      "kind": "literature",
+      "summary": "[Encephalopathy with pure nicotinic acid deficiency in alcoholic patients. Two cases, with anatomoclinical study in one (author's transl)]. (La Nouvelle presse medicale, 1981)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "7322904",
+        "title": "[Encephalopathy with pure nicotinic acid deficiency in alcoholic patients. Two cases, with anatomoclinical study in one (author's transl)].",
+        "abstract": "Two chronic alcoholic patients developed severe encephalopathy while receiving high doses of parenteral thiamine and pyridoxine. Both presented with unusually marked hypertonia of the gegenhalten type, myoclonias and fluctuating mental impairment with memory disturbances and hallucinations. Later on, one patient went into stupor and coma and died ; the other recovered after parenteral niacin treatment. No skin lesions or diarrhoea were observed. Post-mortem examination of the first patient confirmed the presence of a pellagra-like encephalopathy characterized by widespread neuronal chromatolysis. There were no changes suggesting an associated alcoholic encephalopathy.",
+        "journal": "La Nouvelle presse medicale",
+        "year": "1981",
+        "evidence_id": "PMID:7322904"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HALLUCINATION was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 24 reports, ROR 1.14 (95% CI 0.77-1.71) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported this association [E8]. Two chronic alcoholic patients developed hallucinations while receiving niacin treatment.",
+      "evidence_ids": [
+        "E8"
+      ]
+    }
+  ],
+  "draft": "Niacin was not on the label in force on 20111231 [E1]. There were 24 reports, ROR 1.14 (95% CI 0.77-1.71), and reports were stable in recent years [E2][E3]. One 2012 study reported this association [E8].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 2 not supported by its evidence: Sentence claims 24 reports and stability, but evidence only mentions 24 reports and ROR, not stability over recent years",
+        "warning: sentence 3 not supported by its evidence: No mention of hallucinations or 2012 study"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "niacin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "niacin",
+        "event_terms": [
+          "HALLUCINATION",
+          "HALLUCINATION, AUDITORY",
+          "HALLUCINATION, VISUAL",
+          "HALLUCINATION, OLFACTORY",
+          "HALLUCINATION, GUSTATORY",
+          "HALLUCINATION, TACTILE",
+          "SOMATIC HALLUCINATION",
+          "HALLUCINATIONS, MIXED"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "niacin",
+        "event_terms": [
+          "hallucinations"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

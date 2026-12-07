@@ -1,0 +1,376 @@
+{
+  "drug": "emtricitabine",
+  "event": "nephrotic syndrome",
+  "event_terms": [
+    "NEPHROTIC SYNDROME",
+    "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+    "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+    "GLOMERULONEPHRITIS MINIMAL LESION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 8,
+    "b": 5812,
+    "c": 1748,
+    "d": 2632741,
+    "prr": 2.0716766142159524,
+    "ror": 2.073151736878328,
+    "ror_low": 1.0346308967066884,
+    "ror_high": 4.154097985863719,
+    "chi2": 4.417752502739226,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (1 -> 5 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:54e82b13-a037-49ed-b4b3-030b37c0ecdd:v12",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110729): NEPHROTIC SYNDROME NOT on the label; FOCAL SEGMENTAL GLOMERULOSCLEROSIS NOT on the label; GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE NOT on the label; GLOMERULONEPHRITIS MINIMAL LESION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "emtricitabine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110729",
+        "terms": [
+          {
+            "term": "NEPHROTIC SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+            "on_label": false
+          },
+          {
+            "term": "GLOMERULONEPHRITIS MINIMAL LESION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:54e82b13-a037-49ed-b4b3-030b37c0ecdd:v12"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:emtricitabine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "8 FAERS reports of emtricitabine + NEPHROTIC SYNDROME/FOCAL SEGMENTAL GLOMERULOSCLEROSIS/GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE/GLOMERULONEPHRITIS MINIMAL LESION by 20111231; PRR 2.07, ROR 2.07 (95% CI 1.03-4.15), chi-square 4.4",
+      "added_by": "data",
+      "data": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 8,
+        "b": 5812,
+        "c": 1748,
+        "d": 2632741,
+        "evidence_id": "FAERS:emtricitabine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+        "stats": {
+          "a": 8,
+          "b": 5812,
+          "c": 1748,
+          "d": 2632741,
+          "prr": 2.0716766142159524,
+          "ror": 2.073151736878328,
+          "ror_low": 1.0346308967066884,
+          "ror_high": 4.154097985863719,
+          "chi2": 4.417752502739226,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:emtricitabine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of emtricitabine + event up to 20111231 (last years: 2008: 1, 2009: 0, 2010: 2, 2011: 3)",
+      "added_by": "data",
+      "data": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 1
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 3
+          }
+        ],
+        "evidence_id": "FAERS-TREND:emtricitabine|NEPHROTIC SYNDROME+FOCAL SEGMENTAL GLOMERULOSCLEROSIS+GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE+GLOMERULONEPHRITIS MINIMAL LESION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:emtricitabine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for emtricitabine by 20111231: DRUG EXPOSURE DURING PREGNANCY (325), PYREXIA (306), DIARRHOEA (299), RENAL FAILURE ACUTE (293), ABORTION SPONTANEOUS (258)",
+      "added_by": "data",
+      "data": {
+        "drug": "emtricitabine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 325
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 306
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 299
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 293
+          },
+          {
+            "event": "ABORTION SPONTANEOUS",
+            "reports": 258
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 232
+          },
+          {
+            "event": "VOMITING",
+            "reports": 232
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 225
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 186
+          },
+          {
+            "event": "RASH",
+            "reports": 183
+          },
+          {
+            "event": "IMMUNE RECONSTITUTION SYNDROME",
+            "reports": 178
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 168
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 132
+          },
+          {
+            "event": "ASPARTATE AMINOTRANSFERASE INCREASED",
+            "reports": 131
+          },
+          {
+            "event": "BLOOD CREATININE INCREASED",
+            "reports": 128
+          },
+          {
+            "event": "PREGNANCY",
+            "reports": 128
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 126
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 125
+          },
+          {
+            "event": "ALANINE AMINOTRANSFERASE INCREASED",
+            "reports": 122
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 118
+          }
+        ],
+        "evidence_id": "FAERS-TOP:emtricitabine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21713374",
+      "kind": "literature",
+      "summary": "Membranous nephropathy in an HIV-positive patient complicated with hepatitis B virus infection. (Clinical and experimental nephrology, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21713374",
+        "title": "Membranous nephropathy in an HIV-positive patient complicated with hepatitis B virus infection.",
+        "abstract": "In ordinary settings, human immunodeficiency virus (HIV)-associated nephropathy should be considered when HIV infection is associated with heavy proteinuria. On the other hand, hepatitis B virus (HBV) may also play a role in the development of glomerular injury among patients with HIV infection, since HIV and HBV infections commonly occur together due to shared modes of transmission. We present here a case of nephrotic syndrome in an HIV-positive patient complicated with HBV infection. A renal biopsy revealed sparse granular deposits of immunoglobulin G in the subepithelial region, consistent with membranous nephropathy (MN) stage I. Moreover, immunostaining exhibited weak anti-hepatitis B core activity within glomeruli. These results led us to consider that HBV-associated MN might play a role in the development of nephrotic syndrome. Although anti-viral treatment for patients with HBV-associated MN has been suggested to be clinically effective, the use of two anti-HIV agents (tenofovir and emtricitabine), both of which have anti-HBV activities, was not effective for the patient's nephrotic syndrome, despite obtaining a decrease in the serum HBV-DNA levels. A lack of prospective data suggests that many decisions on the treatment of glomerulopathies with HIV infections are potentially empirical. Obviously, further studies and accumulated clinical experience are required to better determine the pathogenesis and management of HBV-associated MN among patients with HIV infections.",
+        "journal": "Clinical and experimental nephrology",
+        "year": "2011",
+        "evidence_id": "PMID:21713374"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nephrotic syndrome was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 8 reports, ROR 2.07 (95% CI 1.03-4.15) [E2]. Reports were rising in recent years, with a significant increase from 1 to 5 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2011-12-31 studied nephrotic syndrome as a side effect of emtricitabine; they concerned treatment or other topics [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Emtricitabine was not on the label in force on 2011-12-31 [E1]. There were 8 reports, ROR 2.07 (95% CI 1.03-4.15), and reports were rising [E2][E3]. None of the 1 paper(s) checked by 2011-12-31 studied nephrotic syndrome as a side effect of emtricitabine; they concerned treatment or other topics [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Nephrotic syndrome is not mentioned in the evidence provided.",
+        "warning: sentence 3 not supported by its evidence: The sentence states that no paper(s) studied nephrotic syndrome as a side effect of emtricitabine, but the evidence only mentions membranous nephropathy in an HIV-positive patient complicated with hepatitis B virus infection. This does not support the claim about nephrotic syndrome."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "emtricitabine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "emtricitabine",
+        "event_terms": [
+          "NEPHROTIC SYNDROME",
+          "FOCAL SEGMENTAL GLOMERULOSCLEROSIS",
+          "GLOMERULONEPHRITIS MEMBRANOPROLIFERATIVE",
+          "GLOMERULONEPHRITIS MINIMAL LESION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,376 @@
+{
+  "drug": "dexmethylphenidate",
+  "event": "interstitial nephritis",
+  "event_terms": [
+    "TUBULOINTERSTITIAL NEPHRITIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 565,
+    "c": 1459,
+    "d": 2638285,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.3124510439354244,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v14",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110527): TUBULOINTERSTITIAL NEPHRITIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110527",
+        "terms": [
+          {
+            "term": "TUBULOINTERSTITIAL NEPHRITIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dexmethylphenidate|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of dexmethylphenidate + TUBULOINTERSTITIAL NEPHRITIS by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.3",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 565,
+        "c": 1459,
+        "d": 2638285,
+        "evidence_id": "FAERS:dexmethylphenidate|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+        "stats": {
+          "a": 0,
+          "b": 565,
+          "c": 1459,
+          "d": 2638285,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.3124510439354244,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dexmethylphenidate|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dexmethylphenidate + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dexmethylphenidate|TUBULOINTERSTITIAL NEPHRITIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:dexmethylphenidate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for dexmethylphenidate by 20111231: CONVULSION (39), DRUG INEFFECTIVE (35), AGGRESSION (34), ABNORMAL BEHAVIOUR (29), DEPRESSION (27)",
+      "added_by": "data",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 39
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 35
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 34
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 29
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 27
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 27
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 24
+          },
+          {
+            "event": "AGITATION",
+            "reports": 23
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 23
+          },
+          {
+            "event": "VOMITING",
+            "reports": 23
+          },
+          {
+            "event": "HALLUCINATION",
+            "reports": 22
+          },
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 22
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 21
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 21
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 21
+          },
+          {
+            "event": "ANGER",
+            "reports": 18
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 18
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 17
+          },
+          {
+            "event": "PSYCHOTIC DISORDER",
+            "reports": 17
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 17
+          }
+        ],
+        "evidence_id": "FAERS-TOP:dexmethylphenidate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:dexmethylphenidate|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dexmethylphenidate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:dexmethylphenidate|interstitial nephritis|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dexmethylphenidate + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "interstitial nephritis"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect INTERSTITIAL Nephritis was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on dexmethylphenidate and interstitial nephritis were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "The side effect INTERSTITIAL Nephritis was not on the label in force on 20111231 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. No PubMed papers on dexmethylphenidate and interstitial nephritis were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradiction"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "interstitial nephritis"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,445 @@
+{
+  "drug": "solifenacin",
+  "event": "tachycardia",
+  "event_terms": [
+    "TACHYCARDIA",
+    "HEART RATE INCREASED",
+    "TACHYARRHYTHMIA",
+    "TACHYCARDIA PAROXYSMAL",
+    "SINUS TACHYCARDIA",
+    "SUPRAVENTRICULAR TACHYCARDIA",
+    "VENTRICULAR TACHYCARDIA",
+    "ATRIAL TACHYCARDIA",
+    "VENTRICULAR TACHYARRHYTHMIA"
+  ],
+  "as_of": "20120930",
+  "stats": {
+    "a": 2,
+    "b": 181,
+    "c": 54305,
+    "d": 3104878,
+    "prr": 0.6357902617426466,
+    "ror": 0.6317658447453278,
+    "ror_low": 0.15679319043874893,
+    "ror_high": 2.5455702602256607,
+    "chi2": 0.4245543750502314,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:solifenacin|20120930",
+      "kind": "label",
+      "summary": "No label version for solifenacin was found in force on 20120930",
+      "added_by": "label",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "TACHYCARDIA",
+            "on_label": null
+          },
+          {
+            "term": "HEART RATE INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "TACHYARRHYTHMIA",
+            "on_label": null
+          },
+          {
+            "term": "TACHYCARDIA PAROXYSMAL",
+            "on_label": null
+          },
+          {
+            "term": "SINUS TACHYCARDIA",
+            "on_label": null
+          },
+          {
+            "term": "SUPRAVENTRICULAR TACHYCARDIA",
+            "on_label": null
+          },
+          {
+            "term": "VENTRICULAR TACHYCARDIA",
+            "on_label": null
+          },
+          {
+            "term": "ATRIAL TACHYCARDIA",
+            "on_label": null
+          },
+          {
+            "term": "VENTRICULAR TACHYARRHYTHMIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:solifenacin|20120930"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:solifenacin|TACHYCARDIA+HEART RATE INCREASED+TACHYARRHYTHMIA+TACHYCARDIA PAROXYSMAL+SINUS TACHYCARDIA+SUPRAVENTRICULAR TACHYCARDIA+VENTRICULAR TACHYCARDIA+ATRIAL TACHYCARDIA+VENTRICULAR TACHYARRHYTHMIA|20120930",
+      "kind": "faers",
+      "summary": "2 FAERS reports of solifenacin + TACHYCARDIA/HEART RATE INCREASED/TACHYARRHYTHMIA/TACHYCARDIA PAROXYSMAL/SINUS TACHYCARDIA/SUPRAVENTRICULAR TACHYCARDIA/VENTRICULAR TACHYCARDIA/ATRIAL TACHYCARDIA/VENTRICULAR TACHYARRHYTHMIA by 20120930; PRR 0.64, ROR 0.63 (95% CI 0.16-2.55), chi-square 0.4",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "a": 2,
+        "b": 181,
+        "c": 54305,
+        "d": 3104878,
+        "evidence_id": "FAERS:solifenacin|TACHYCARDIA+HEART RATE INCREASED+TACHYARRHYTHMIA+TACHYCARDIA PAROXYSMAL+SINUS TACHYCARDIA+SUPRAVENTRICULAR TACHYCARDIA+VENTRICULAR TACHYCARDIA+ATRIAL TACHYCARDIA+VENTRICULAR TACHYARRHYTHMIA|20120930",
+        "stats": {
+          "a": 2,
+          "b": 181,
+          "c": 54305,
+          "d": 3104878,
+          "prr": 0.6357902617426466,
+          "ror": 0.6317658447453278,
+          "ror_low": 0.15679319043874893,
+          "ror_high": 2.5455702602256607,
+          "chi2": 0.4245543750502314,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:solifenacin|TACHYCARDIA+HEART RATE INCREASED+TACHYARRHYTHMIA+TACHYCARDIA PAROXYSMAL+SINUS TACHYCARDIA+SUPRAVENTRICULAR TACHYCARDIA+VENTRICULAR TACHYCARDIA+ATRIAL TACHYCARDIA+VENTRICULAR TACHYARRHYTHMIA|20120930",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of solifenacin + event up to 20120930 (last years: 2009: 0, 2010: 0, 2011: 2, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of_used": "20120930",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:solifenacin|TACHYCARDIA+HEART RATE INCREASED+TACHYARRHYTHMIA+TACHYCARDIA PAROXYSMAL+SINUS TACHYCARDIA+SUPRAVENTRICULAR TACHYCARDIA+VENTRICULAR TACHYCARDIA+ATRIAL TACHYCARDIA+VENTRICULAR TACHYARRHYTHMIA|20120930"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:solifenacin|20120930",
+      "kind": "faers",
+      "summary": "Most reported events for solifenacin by 20120930: PYREXIA (11), FALL (10), MALAISE (9), NAUSEA (9), ATRIAL FIBRILLATION (8)",
+      "added_by": "data",
+      "data": {
+        "drug": "solifenacin",
+        "as_of_used": "20120930",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PYREXIA",
+            "reports": 11
+          },
+          {
+            "event": "FALL",
+            "reports": 10
+          },
+          {
+            "event": "MALAISE",
+            "reports": 9
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 9
+          },
+          {
+            "event": "ATRIAL FIBRILLATION",
+            "reports": 8
+          },
+          {
+            "event": "CONSTIPATION",
+            "reports": 8
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 8
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 7
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 7
+          },
+          {
+            "event": "HYPERTENSION",
+            "reports": 7
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 7
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 7
+          },
+          {
+            "event": "RASH",
+            "reports": 7
+          },
+          {
+            "event": "VASCULITIC RASH",
+            "reports": 7
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 6
+          },
+          {
+            "event": "POLLAKIURIA",
+            "reports": 6
+          },
+          {
+            "event": "VOMITING",
+            "reports": 6
+          },
+          {
+            "event": "AGITATION",
+            "reports": 5
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 5
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TOP:solifenacin|20120930"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:solifenacin|TACHYCARDIA+HEART RATE INCREASED+TACHYARRHYTHMIA+TACHYCARDIA PAROXYSMAL+SINUS TACHYCARDIA+SUPRAVENTRICULAR TACHYCARDIA+VENTRICULAR TACHYCARDIA+ATRIAL TACHYCARDIA+VENTRICULAR TACHYARRHYTHMIA|20120930",
+      "kind": "literature",
+      "summary": "No PubMed papers found for solifenacin + event by 20120930",
+      "added_by": "literature",
+      "data": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of": "20120930",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120930",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No solifenacin label version was found in force on 2012-09-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 2 reports, ROR 0.63 (95% CI 0.16-2.55) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on solifenacin and tachycardia were found by 2012-09-30 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Solifenacin was not mentioned in the label version in force on 2012-09-30 [E1]. There were 2 reports of tachycardia, with a reported rate ratio (ROR) of 0.63 (95% CI 0.16-2.55), indicating insufficient evidence to call it a new signal [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradiction"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "solifenacin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "solifenacin",
+        "event_terms": [
+          "TACHYCARDIA",
+          "HEART RATE INCREASED",
+          "TACHYARRHYTHMIA",
+          "TACHYCARDIA PAROXYSMAL",
+          "SINUS TACHYCARDIA",
+          "SUPRAVENTRICULAR TACHYCARDIA",
+          "VENTRICULAR TACHYCARDIA",
+          "ATRIAL TACHYCARDIA",
+          "VENTRICULAR TACHYARRHYTHMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

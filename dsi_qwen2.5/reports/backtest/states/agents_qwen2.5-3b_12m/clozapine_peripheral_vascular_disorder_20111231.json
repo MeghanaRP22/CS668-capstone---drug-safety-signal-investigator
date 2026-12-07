@@ -1,0 +1,459 @@
+{
+  "drug": "clozapine",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 13,
+    "b": 18075,
+    "c": 3393,
+    "d": 2618828,
+    "prr": 0.5554413840551344,
+    "ror": 0.5551216461847454,
+    "ror_low": 0.32193326053377014,
+    "ror_high": 0.9572171621904727,
+    "chi2": 4.613844984328872,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (1 -> 12 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:883b5d43-0339-7dc1-f775-93791fb9b978:v4",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110131): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "clozapine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110131",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:883b5d43-0339-7dc1-f775-93791fb9b978:v4"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clozapine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "13 FAERS reports of clozapine + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 0.56, ROR 0.56 (95% CI 0.32-0.96), chi-square 4.6",
+      "added_by": "data",
+      "data": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 13,
+        "b": 18075,
+        "c": 3393,
+        "d": 2618828,
+        "evidence_id": "FAERS:clozapine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 13,
+          "b": 18075,
+          "c": 3393,
+          "d": 2618828,
+          "prr": 0.5554413840551344,
+          "ror": 0.5551216461847454,
+          "ror_low": 0.32193326053377014,
+          "ror_high": 0.9572171621904727,
+          "chi2": 4.613844984328872,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clozapine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clozapine + event up to 20111231 (last years: 2008: 0, 2009: 1, 2010: 1, 2011: 11)",
+      "added_by": "data",
+      "data": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 11
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clozapine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clozapine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for clozapine by 20111231: DEATH (1548), GRANULOCYTOPENIA (1210), WHITE BLOOD CELL COUNT INCREASED (765), LEUKOPENIA (751), TACHYCARDIA (721)",
+      "added_by": "data",
+      "data": {
+        "drug": "clozapine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DEATH",
+            "reports": 1548
+          },
+          {
+            "event": "GRANULOCYTOPENIA",
+            "reports": 1210
+          },
+          {
+            "event": "WHITE BLOOD CELL COUNT INCREASED",
+            "reports": 765
+          },
+          {
+            "event": "LEUKOPENIA",
+            "reports": 751
+          },
+          {
+            "event": "TACHYCARDIA",
+            "reports": 721
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 717
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 708
+          },
+          {
+            "event": "WHITE BLOOD CELL COUNT DECREASED",
+            "reports": 678
+          },
+          {
+            "event": "MALAISE",
+            "reports": 650
+          },
+          {
+            "event": "VOMITING",
+            "reports": 615
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 570
+          },
+          {
+            "event": "FALL",
+            "reports": 548
+          },
+          {
+            "event": "DIABETES MELLITUS",
+            "reports": 534
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 531
+          },
+          {
+            "event": "PSYCHOTIC DISORDER",
+            "reports": 530
+          },
+          {
+            "event": "NEUTROPHIL COUNT DECREASED",
+            "reports": 501
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 487
+          },
+          {
+            "event": "CONVULSION",
+            "reports": 484
+          },
+          {
+            "event": "NEUTROPHIL COUNT INCREASED",
+            "reports": 484
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 476
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clozapine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:15083260",
+      "kind": "literature",
+      "summary": "Clozapine and olanzapine, but not haloperidol, reverse cold-induced and lipopolysaccharide-induced cutaneous vasoconstriction. (Psychopharmacology, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15083260",
+        "title": "Clozapine and olanzapine, but not haloperidol, reverse cold-induced and lipopolysaccharide-induced cutaneous vasoconstriction.",
+        "abstract": "Reduction of body temperature is used as predictor of psychotropic drug action. The cutaneous circulation functions as a heat-loss component of temperature regulation. Clozapine and olanzapine reverse hyperthermia and sympathetically-mediated cutaneous vasoconstriction induced by MDMA (3,4-methylenedioxymethamphetamine, ecstasy), suggesting that these drugs might reverse other forms of sympathetically mediated cutaneous vasoconstriction. Clozapine and olanzapine were compared with haloperidol with respect to their ability to reverse cold-induced and LPS (lipopolysaccharide)-induced cutaneous vasoconstriction in rabbits. Cutaneous blood flow was measured in conscious rabbits by Doppler ultrasonic flow probe implanted around the central ear artery, and body temperature was measured telemetrically. After control observations, animals were transferred from 26 to 10 degrees C, or LPS (0.5 microLg/kg IV) was administered. After 30 min, clozapine, olanzapine or haloperidol was administered and ear pinna blood flow and body temperature were measured for another 30 min. Clozapine, in a dose responsive manner (1, 2.5 and 5 mg/kg IV), substantially reversed cold-induced ear pinna vasoconstriction and reduced body temperature. Clozapine (1 mg/kg IV) reversed LPS-induced cutaneous vasoconstriction and reduced the LPS-induced rise in body temperature. Olanzapine had generally similar effects. Haloperidol (1 mg/kg IV in cold experiments and 0.2 mg/kg IV in LPS experiments) did not reverse ear pinna vasoconstriction, or affect body temperature. Both clozapine and olanzapine, but not haloperidol, reverse physiologically induced cutaneous sympathetic vasomotor discharge. Because of the close link between psychological function and sympathetic regulation of cutaneous blood flow, similar neuropharmacological mechanisms might underly the cutaneous vasodilating action and the psychotropic actions of atypical antipsychotic drugs.",
+        "journal": "Psychopharmacology",
+        "year": "2004",
+        "evidence_id": "PMID:15083260"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:9105708",
+      "kind": "literature",
+      "summary": "Mediation of 5-HT-induced external carotid vasodilatation in GR 127935-pretreated vagosympathectomized dogs by the putative 5-HT7 receptor. (British journal of pharmacology, 1997)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "9105708",
+        "title": "Mediation of 5-HT-induced external carotid vasodilatation in GR 127935-pretreated vagosympathectomized dogs by the putative 5-HT7 receptor.",
+        "abstract": "1. The vasodilator effects of 5-hydroxytryptamine (5-HT) in the external carotid bed of anaesthetized dogs with intact sympathetic tone are mediated by prejunctional sympatho-inhibitory 5-HT1B/1D receptors and postjunctional 5-HT receptors. The prejunctional vasodilator mechanism is abolished after vagosympathectomy which results in the reversal of the vasodilator effect to vasoconstriction. The blockade of this vasoconstrictor effect of 5-HT with the 5-HT1B/1D receptor antagonist, GR 127935, unmasks a dose-dependent vasodilator effect of 5-HT, but not of sumatriptan. Therefore, the present study set out to analyse the pharmacological profile of this postjunctional vasodilator 5-HT receptor in the external carotid bed of vagosympathectomized dogs pretreated with GR 127935 (20 micrograms kg-1, i.v.). 2. One-minute intracarotid (i.c.) infusions of 5-HT (0.3-30 micrograms min-1), 5-carboxamidotryptamine (5-CT; 0.01-0.3 microgram min-1), 5-methoxytryptamine (1-100 micrograms min-1) and lisuride (3-1000 micrograms min-1) resulted in dose-dependent increases in external carotid blood flow (without changes in blood pressure or heart rate) with a rank order of agonist potency of 5-CT > > 5-HT > or = 5-methoxytryptamine > lisuride, whereas cisapride (100-1000 micrograms min-1, i.c.) was practically inactive. Interestingly, lisuride (mean dose of 85 +/- 7 micrograms kg-1, i.c.), but not cisapride (mean dose of 67 +/- 7 micrograms kg-1, i.c.), specifically abolished the responses induced by 5-HT, 5-CT and 5-methoxytryptamine, suggesting that a common site of action may be involved. In contrast, 1 min i.c. infusions of 8-OH-DPAT (3-3000 micrograms min-1) produced dose-dependent decreases, not increases, in external carotid blood flow and failed to antagonize (mean dose of 200 +/- 33 micrograms kg-1, i.c.) the agonist-induced vasodilator responses. 3. The external carotid vasodilator responses to 5-HT, 5-CT and 5-methoxytryptamine were not modified by intravenous (i.v.) pretreatment with either saline, (+/-)-pindolol (4 mg kg-1) or ritanserin (100 micrograms kg-1) plus granisetron (300 micrograms kg-1), but were dose-dependently blocked by i.v. administration of methiothepin (10 and 30 micrograms kg-1, given after ritanserin plus granisetron), mesulergine (10 and 30 micrograms kg-1), metergoline (1 and 3 mg kg-1), methysergide (1 and 3 mg kg-1) or clozapine (0.3 and 1 mg kg-1). Nevertheless, the blockade of the above responses, not significant after treatment with the lower of the two doses of metergoline and mesulergine, was nonspecific after administration of the higher of the two doses of methysergide and clozapine. 4. Based upon the above rank order of agonist potencies and the antagonism produced by a series of drugs showing high affinity for the cloned 5-ht7 receptor, our results indicate that the 5-HT receptor mediating external carotid vasodilatation in GR 127935-pretreated vagosympathectomized dogs is operationally similar to the putative 5-HT7 receptor mediating relaxation of vascular and non-vascular smooth muscles (e.g. rabbit femoral vein, canine coronary artery, rat systemic vasculature and guinea-pig ileum) as well as tachycardia in the cat.",
+        "journal": "British journal of pharmacology",
+        "year": "1997",
+        "evidence_id": "PMID:9105708"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:12867524",
+      "kind": "literature",
+      "summary": "Clozapine reverses hyperthermia and sympathetically mediated cutaneous vasoconstriction induced by 3,4-methylenedioxymethamphetamine (ecstasy) in rabbits and rats. (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12867524",
+        "title": "Clozapine reverses hyperthermia and sympathetically mediated cutaneous vasoconstriction induced by 3,4-methylenedioxymethamphetamine (ecstasy) in rabbits and rats.",
+        "abstract": "Life-threatening hyperthermia occurs in some individuals taking 3,4-methylenedioxymethamphetamine (MDMA, ecstasy). In rabbits, sympathetically mediated vasoconstriction in heat-exchanging cutaneous beds (ear pinnae) contributes to MDMA-elicited hyperthermia. We investigated whether MDMA-elicited cutaneous vasoconstriction and hyperthermia are reversed by clozapine and olanzapine, atypical antipsychotic agents. Ear pinna blood flow and body temperature were measured in conscious rabbits; MDMA (6 mg/kg, i.v.) was administered; and clozapine (0.1-5 mg/kg, i.v.) or olanzapine (0.5 mg/kg, i.v.) was administered 15 min later. One hour after MDMA, temperature was 38.7 +/- 0.5 degrees C in 5 mg/kg clozapine-treated rabbits and 39.0 +/- 0.2 degrees C in olanzapine-treated rabbits, less than untreated animals (41.5 +/- 0.3 degrees C) and unchanged from pre-MDMA values. Ear pinna blood flow increased from the MDMA-induced near zero level within 5 min of clozapine or olanzapine administration. Clozapine-induced temperature and flow responses were dose-dependent. In urethane-anesthetized rabbits, MDMA (6 mg/kg, i.v.) increased ear pinna postganglionic sympathetic nerve discharge to 217 +/- 33% of the pre-MDMA baseline. Five minutes after clozapine (1 mg/kg, i.v.) discharge was reduced to 10 +/- 4% of the MDMA-elicited level. In conscious rats made hyperthermic by MDMA (10 mg/kg, s.c.), body temperature 1 hr after clozapine (3 mg/kg, s.c.) was 36.9 +/- 0.5 degrees C, <38.6 +/- 0.3 degrees C (Ringer's solution-treated) and not different from the pre-MDMA level. One hour after clozapine, rat tail blood flow was 24 +/- 3 cm/sec, greater than both flow in Ringer's solution-treated rats (8 +/- 1 cm/sec) and the pre-MDMA level (17 +/- 1 cm/sec). Clozapine and olanzapine, by interactions with 5-HT receptors or by other mechanisms, could reverse potentially fatal hyperthermia and cutaneous vasoconstriction occurring in some humans after ingestion of MDMA.",
+        "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+        "year": "2003",
+        "evidence_id": "PMID:12867524"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:15212989",
+      "kind": "literature",
+      "summary": "Spinal 5-HT2A receptors regulate cutaneous sympathetic vasomotor outflow in rabbits and rats; relevance for cutaneous vasoconstriction elicited by MDMA (3,4-methylenedioxymethamphetamine, \"Ecstasy\") and its reversal by clozapine. (Brain research, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15212989",
+        "title": "Spinal 5-HT2A receptors regulate cutaneous sympathetic vasomotor outflow in rabbits and rats; relevance for cutaneous vasoconstriction elicited by MDMA (3,4-methylenedioxymethamphetamine, \"Ecstasy\") and its reversal by clozapine.",
+        "abstract": "We determined whether spinal 5-hydroxytryptamine 2A (5-HT2A) receptors contribute to resting cutaneous sympathetic vasomotor activity, and to increases in activity elicited by electrical stimulation of the medullary raphe/parapyramidal region, and whether these receptors are involved in the cutaneous vasoconstricting action of systemically administered MDMA (3,4-methylenedioxymethamphetamine, \"Ecstasy\") and its reversal by clozapine. Experiments were conducted in urethane-anesthetized rabbits and rats. Administration of the 5-HT2A antagonist, trans-4-((3Z)3-[(2-Dimethylaminoethyl)oxyimino]-3-(2-fluorophenyl)propen-1-yl)-phenol, hemifumarate (SR 46349B, 0.1 mg/kg, i.v.) inhibited resting ear pinna sympathetic vasomotor nerve discharge and reduced the extent to which raphe/parapyramidal electrical stimulation caused ear pinna (rabbit) and tail (rat) artery blood flow to fall. Clozapine (0.125-0.5 mg/kg, i.v.) also reduced the fall in ear pinna blood flow elicited by raphe/parapyramidal stimulation. In rabbits, after inactivation of raphe/parapyramidal function by local microinjection of muscimol (1 nmol in 100 nl), the 5-HT2A agonist R(-)-1-(2,5-dimethoxy-4-iodophenyl)-2-aminopropane hydrochloride (DOI, 50 microg/kg, i.v.) increased ear pinna sympathetic nerve activity from 3+/-2% to 129+/-5% of pre-muscimol levels (P<0.01, n=6), and this increase was abolished by section of the ipsilateral cervical sympathetic nerve trunk. MDMA (2 mg/kg, i.v.) after muscimol decreased ear pinna blood flow from 33+/-10 to 2+/-1 cm/s (P<0.01, n=5) and increased ear pinna sympathetic nerve activity from 8+/-4% to 120+/-41% of pre-muscimol levels (P<0.01, n=6). The MDMA-elicited increase in nerve activity was abolished by SR 46349B. Data suggest that spinal 5-HT2A receptors contribute to sympathetically induced cutaneous vasoconstriction regulated by raphe/parapyramidal neurons in the brainstem, and that these receptors contribute to the cutaneous vasoconstricting action of MDMA and its reversal by clozapine.",
+        "journal": "Brain research",
+        "year": "2004",
+        "evidence_id": "PMID:15212989"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:15986198",
+      "kind": "literature",
+      "summary": "Clozapine increases cutaneous blood flow and reduces sympathetic cutaneous vasomotor alerting responses (SCVARs) in rats: comparison with effects of haloperidol. (Psychopharmacology, 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15986198",
+        "title": "Clozapine increases cutaneous blood flow and reduces sympathetic cutaneous vasomotor alerting responses (SCVARs) in rats: comparison with effects of haloperidol.",
+        "abstract": "Clozapine inhibits sympathetic outflow to the cutaneous vascular bed. Clozapine reverses hyperthermia and cutaneous vasoconstriction induced by 3,4-methylenedioxymethamphetamine (MDMA, Ecstasy) or by lipopolysaccharide (LPS). Clozapine also reverses cutaneous vasoconstriction elicited by exposure to cold. These actions distinguish clozapine from haloperidol. Clozapine could also inhibit sympathetic cutaneous vasomotor alerting responses (SCVARs), vasoconstrictor episodes that reflect emotional/psychological function, and this property might also distinguish clozapine from haloperidol. Experiments in rats determined whether clozapine and haloperidol inhibit SCVARs, and whether SR46349B (a 5HT2A receptor antagonist), 8-OH-DPAT (a 5-HT1A agonist), L741,626 (a dopamine D2 antagonist) or SCH23390 (a dopamine D1 antagonist) have clozapine-like effects on SCVARs. Mean level and pulse amplitude of the tail artery Doppler flow signal were recorded in conscious freely moving rats before and after alerting stimuli (e.g. tapping the cage), and expressed as a SCVAR index (fall to zero flow implies SCVAR index of 100%, no fall implies 0%). Clozapine (0.0625-1.0 mg/kg, s.c.) dose-dependently increased resting tail blood flow. After 1 mg/kg, the SCVAR index was 18+/-1%, compared with 83+/-2% after vehicle. SR46349B (0.01-1.0 mg/kg) and 8-OH-DPAT (0.25 mg/kg) had similar but less potent effects on cutaneous blood flow and on SCVARs. Haloperidol (0.005-0.5 mg/kg) and L741,626 (1 mg/kg) had no or little effect on these variables. SCH23390 mildly inhibited SCVARs. Clozapine, but not haloperidol, increases resting cutaneous blood flow and decreases SCVARs. Antagonism at 5-HT2A receptors and agonism at 5-HT1A receptors could contribute to these actions.",
+        "journal": "Psychopharmacology",
+        "year": "2005",
+        "evidence_id": "PMID:15986198"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER is NOT on the label as of 20111231 [E1]",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 13 reports, ROR 0.56 (95% CI 0.32-0.96) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 5 paper(s) checked by 2011-12-31 studied peripheral vascular disorder as a side effect of clozapine; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show an association between clozapine and peripheral vascular disorder, with 13 reports as of 20111231 [E2]. The reports were rising in recent years [E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clozapine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

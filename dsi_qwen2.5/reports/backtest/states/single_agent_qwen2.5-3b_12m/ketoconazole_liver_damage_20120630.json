@@ -1,0 +1,692 @@
+{
+  "drug": "ketoconazole",
+  "event": "liver damage",
+  "event_terms": [
+    "BILIARY TRACT DISORDER",
+    "HEPATIC PAIN",
+    "HEPATORENAL SYNDROME",
+    "COMA HEPATIC",
+    "HEPATIC CONGESTION",
+    "HEPATIC NECROSIS",
+    "JAUNDICE",
+    "BILIRUBIN EXCRETION DISORDER",
+    "LIVER DISORDER",
+    "HEPATIC INFARCTION",
+    "LIVER FUNCTION TEST ABNORMAL",
+    "HEPATIC ENZYME INCREASED",
+    "HEPATITIS",
+    "HEPATOMEGALY",
+    "HEPATOTOXICITY",
+    "HEPATIC CIRRHOSIS",
+    "HEPATIC FIBROSIS",
+    "HEPATIC STEATOSIS",
+    "HEPATIC FAILURE",
+    "LIVER INJURY",
+    "HYPERBILIRUBINAEMIA",
+    "ICTERUS INDEX INCREASED",
+    "JAUNDICE HEPATOCELLULAR",
+    "MIXED LIVER INJURY",
+    "OCULAR ICTERUS",
+    "YELLOW SKIN",
+    "ALANINE AMINOTRANSFERASE ABNORMAL",
+    "ALANINE AMINOTRANSFERASE INCREASED",
+    "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+    "ASPARTATE AMINOTRANSFERASE INCREASED",
+    "BILIRUBIN CONJUGATED ABNORMAL",
+    "BILIRUBIN CONJUGATED INCREASED",
+    "BIOPSY LIVER ABNORMAL",
+    "BLOOD BILIRUBIN ABNORMAL",
+    "BLOOD BILIRUBIN INCREASED",
+    "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+    "HEPATIC ENZYME ABNORMAL",
+    "HEPATIC ENZYME DECREASED",
+    "HEPATIC FUNCTION ABNORMAL",
+    "HYPERTRANSAMINASAEMIA",
+    "TRANSAMINASES ABNORMAL"
+  ],
+  "as_of": "20120630",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3",
+      "kind": "label",
+      "summary": "Label in force on 20120630 (published 20110121): BILIARY TRACT DISORDER NOT on the label; HEPATIC PAIN NOT on the label; HEPATORENAL SYNDROME NOT on the label; COMA HEPATIC NOT on the label; HEPATIC CONGESTION NOT on the label; HEPATIC NECROSIS NOT on the label; JAUNDICE NOT on the label; BILIRUBIN EXCRETION DISORDER NOT on the label; LIVER DISORDER NOT on the label; HEPATIC INFARCTION NOT on the label; LIVER FUNCTION TEST ABNORMAL NOT on the label; HEPATIC ENZYME INCREASED NOT on the label; HEPATITIS NOT on the label; HEPATOMEGALY NOT on the label; HEPATOTOXICITY NOT on the label; HEPATIC CIRRHOSIS NOT on the label; HEPATIC FIBROSIS NOT on the label; HEPATIC STEATOSIS NOT on the label; HEPATIC FAILURE NOT on the label; LIVER INJURY NOT on the label; HYPERBILIRUBINAEMIA NOT on the label; ICTERUS INDEX INCREASED NOT on the label; JAUNDICE HEPATOCELLULAR NOT on the label; MIXED LIVER INJURY NOT on the label; OCULAR ICTERUS NOT on the label; YELLOW SKIN NOT on the label; ALANINE AMINOTRANSFERASE ABNORMAL NOT on the label; ALANINE AMINOTRANSFERASE INCREASED NOT on the label; ASPARTATE AMINOTRANSFERASE ABNORMAL NOT on the label; ASPARTATE AMINOTRANSFERASE INCREASED NOT on the label; BILIRUBIN CONJUGATED ABNORMAL NOT on the label; BILIRUBIN CONJUGATED INCREASED NOT on the label; BIOPSY LIVER ABNORMAL NOT on the label; BLOOD BILIRUBIN ABNORMAL NOT on the label; BLOOD BILIRUBIN INCREASED NOT on the label; BLOOD BILIRUBIN UNCONJUGATED INCREASED NOT on the label; HEPATIC ENZYME ABNORMAL NOT on the label; HEPATIC ENZYME DECREASED NOT on the label; HEPATIC FUNCTION ABNORMAL NOT on the label; HYPERTRANSAMINASAEMIA NOT on the label; TRANSAMINASES ABNORMAL NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110121",
+        "terms": [
+          {
+            "term": "BILIARY TRACT DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC PAIN",
+            "on_label": false
+          },
+          {
+            "term": "HEPATORENAL SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "COMA HEPATIC",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC CONGESTION",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC NECROSIS",
+            "on_label": false
+          },
+          {
+            "term": "JAUNDICE",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN EXCRETION DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "LIVER DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC INFARCTION",
+            "on_label": false
+          },
+          {
+            "term": "LIVER FUNCTION TEST ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATITIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATOMEGALY",
+            "on_label": false
+          },
+          {
+            "term": "HEPATOTOXICITY",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC CIRRHOSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FIBROSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC STEATOSIS",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FAILURE",
+            "on_label": false
+          },
+          {
+            "term": "LIVER INJURY",
+            "on_label": false
+          },
+          {
+            "term": "HYPERBILIRUBINAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "ICTERUS INDEX INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "JAUNDICE HEPATOCELLULAR",
+            "on_label": false
+          },
+          {
+            "term": "MIXED LIVER INJURY",
+            "on_label": false
+          },
+          {
+            "term": "OCULAR ICTERUS",
+            "on_label": false
+          },
+          {
+            "term": "YELLOW SKIN",
+            "on_label": false
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "ALANINE AMINOTRANSFERASE INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "ASPARTATE AMINOTRANSFERASE INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BILIRUBIN CONJUGATED INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BIOPSY LIVER ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC ENZYME DECREASED",
+            "on_label": false
+          },
+          {
+            "term": "HEPATIC FUNCTION ABNORMAL",
+            "on_label": false
+          },
+          {
+            "term": "HYPERTRANSAMINASAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "TRANSAMINASES ABNORMAL",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ketoconazole|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120630",
+      "kind": "faers",
+      "summary": "192 FAERS reports of ketoconazole + BILIARY TRACT DISORDER/HEPATIC PAIN/HEPATORENAL SYNDROME/COMA HEPATIC/HEPATIC CONGESTION/HEPATIC NECROSIS/JAUNDICE/BILIRUBIN EXCRETION DISORDER/LIVER DISORDER/HEPATIC INFARCTION/LIVER FUNCTION TEST ABNORMAL/HEPATIC ENZYME INCREASED/HEPATITIS/HEPATOMEGALY/HEPATOTOXICITY/HEPATIC CIRRHOSIS/HEPATIC FIBROSIS/HEPATIC STEATOSIS/HEPATIC FAILURE/LIVER INJURY/HYPERBILIRUBINAEMIA/ICTERUS INDEX INCREASED/JAUNDICE HEPATOCELLULAR/MIXED LIVER INJURY/OCULAR ICTERUS/YELLOW SKIN/ALANINE AMINOTRANSFERASE ABNORMAL/ALANINE AMINOTRANSFERASE INCREASED/ASPARTATE AMINOTRANSFERASE ABNORMAL/ASPARTATE AMINOTRANSFERASE INCREASED/BILIRUBIN CONJUGATED ABNORMAL/BILIRUBIN CONJUGATED INCREASED/BIOPSY LIVER ABNORMAL/BLOOD BILIRUBIN ABNORMAL/BLOOD BILIRUBIN INCREASED/BLOOD BILIRUBIN UNCONJUGATED INCREASED/HEPATIC ENZYME ABNORMAL/HEPATIC ENZYME DECREASED/HEPATIC FUNCTION ABNORMAL/HYPERTRANSAMINASAEMIA/TRANSAMINASES ABNORMAL by 20120630; PRR 3.81, ROR 4.19 (95% CI 3.60-4.87), chi-square 409.8",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 192,
+        "b": 1420,
+        "c": 93226,
+        "d": 2888492,
+        "evidence_id": "FAERS:ketoconazole|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120630",
+        "stats": {
+          "a": 192,
+          "b": 1420,
+          "c": 93226,
+          "d": 2888492,
+          "prr": 3.8094800867860856,
+          "ror": 4.189353450633218,
+          "ror_low": 3.602740320502768,
+          "ror_high": 4.871481365019178,
+          "chi2": 409.83646770642395,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ketoconazole|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ketoconazole + event up to 20120630 (last years: 2009: 33, 2010: 23, 2011: 39, 2012: 17)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 12
+          },
+          {
+            "year": 2005,
+            "reports": 13
+          },
+          {
+            "year": 2006,
+            "reports": 10
+          },
+          {
+            "year": 2007,
+            "reports": 21
+          },
+          {
+            "year": 2008,
+            "reports": 25
+          },
+          {
+            "year": 2009,
+            "reports": 33
+          },
+          {
+            "year": 2010,
+            "reports": 23
+          },
+          {
+            "year": 2011,
+            "reports": 39
+          },
+          {
+            "year": 2012,
+            "reports": 17
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ketoconazole|BILIARY TRACT DISORDER+HEPATIC PAIN+HEPATORENAL SYNDROME+COMA HEPATIC+HEPATIC CONGESTION+HEPATIC NECROSIS+JAUNDICE+BILIRUBIN EXCRETION DISORDER+LIVER DISORDER+HEPATIC INFARCTION+LIVER FUNCTION TEST ABNORMAL+HEPATIC ENZYME INCREASED+HEPATITIS+HEPATOMEGALY+HEPATOTOXICITY+HEPATIC CIRRHOSIS+HEPATIC FIBROSIS+HEPATIC STEATOSIS+HEPATIC FAILURE+LIVER INJURY+HYPERBILIRUBINAEMIA+ICTERUS INDEX INCREASED+JAUNDICE HEPATOCELLULAR+MIXED LIVER INJURY+OCULAR ICTERUS+YELLOW SKIN+ALANINE AMINOTRANSFERASE ABNORMAL+ALANINE AMINOTRANSFERASE INCREASED+ASPARTATE AMINOTRANSFERASE ABNORMAL+ASPARTATE AMINOTRANSFERASE INCREASED+BILIRUBIN CONJUGATED ABNORMAL+BILIRUBIN CONJUGATED INCREASED+BIOPSY LIVER ABNORMAL+BLOOD BILIRUBIN ABNORMAL+BLOOD BILIRUBIN INCREASED+BLOOD BILIRUBIN UNCONJUGATED INCREASED+HEPATIC ENZYME ABNORMAL+HEPATIC ENZYME DECREASED+HEPATIC FUNCTION ABNORMAL+HYPERTRANSAMINASAEMIA+TRANSAMINASES ABNORMAL|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:12904107",
+      "kind": "literature",
+      "summary": "Drug-induced cholestasis. (Expert opinion on drug safety, 2003)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "12904107",
+        "title": "Drug-induced cholestasis.",
+        "abstract": "Drugs may cause several overlapping syndromes of cholestasis, the pathophysiological syndrome resulting from impaired bile flow. These reactions comprise approximately 17% of all hepatic adverse drug reactions (ADRs) and they may be severe. Causes of 'pure' (bland) cholestasis include oestrogens and anabolic steroids; rarer associations are with antimicrobials and NSAIDs. 'Cholestatic hepatitis' is a common drug reaction in which liver injury and inflammation cause significant elevation of serum alanine aminotransferase (ALT) as well as cholestasis. Chlorpromazine and ketoconazole are classic examples, but it is now exemplified by amoxycillin-clavulanate and other oxy-penicillins. Chronic cholestasis results from small bile duct injury leading to the vanishing bile duct syndrome (VBDS), a disorder mimicking primary biliary cirrhosis, or from injury to larger bile ducts causing secondary sclerosing cholangitis. Whilst there is increasing evidence of a genetic predisposition to cholestatic drug reactions, there are currently no pretreatment tests to predict drug safety. Prevention of severe reactions therefore relies on early detection of liver injury and prompt drug withdrawal. Symptomatic management includes relief of pruritus and correction of fat-soluble vitamin deficiency. In small cohort studies, ursodeoxycholic acid (UDCA) arrested progressive cholestasis in two-thirds of cases, but evidence for use of corticosteroids is anecdotal. This review considers diagnosis, pathogenesis, prevention and management of drug-induced cholestasis, with particular reference to frequently- and newly-described causes.",
+        "journal": "Expert opinion on drug safety",
+        "year": "2003",
+        "evidence_id": "PMID:12904107"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:16031696",
+      "kind": "literature",
+      "summary": "Canine hyperadrenocorticism. (New Zealand veterinary journal, 1993)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "16031696",
+        "title": "Canine hyperadrenocorticism.",
+        "abstract": "Hyperadrenocorticism is a common endocrinopathy which results from the excessive production of cortisol by the adrenal cortex. In the majority of cases, this increased secretion of cortisol results from stimulation of the adrenal cortex by adrenocorticotrophic hormone secreted from the pituitary gland. In a smaller number of cases adrenal tumours are present. Clinical signs are variable but commonly include polydipsia and polyuria, polyphagia, obesity, a pendulous abdomen, hepatomegaly, alopecia, lethargy, weakness and anoestrus. Haematology, serum chemistry analysis and urinalysis should be performed on a dog with suspected hyperadrenocorticism. Finding a significant number of changes that are consistent with hyperadrenocorticism often allows a presumptive diagnosis to be made. Other tests can then be used to confirm the diagnosis and to help localise the cause, including liver biopsy, radiology, ultrasonography, gamma camera imaging, computed tomography, and measurement of blood and urine hormone levels. The ACTH stimulation test, low dose dexamethasone suppression test and measurement of the urine cortisol:creatinine ratio are used to assess whether hyperadrenocorticism is present. The high dose dexamethasone suppression test, measurement of plasma ACTH, corticotropin-releasing hormone stimulation test, and a modification of the urinary cortisol:creatinine ratio test are then implemented to determine the aetiology. The treatment of choice for adrenal neoplasia is surgical removal of the affected adrenal. On the other hand, pituitary hyperplasia or neoplasia may be treated either surgically, by bilateral adrenalectomy or hypophysectomy, or medically. The drug which is chosen most commonly for medical management is 1,1-dichloro-2(O-chlorophenyl)-2-(P-chlorophenyl) ethane (op'-DDD), which can be used to suppress adrenal function or to completely destroy the adrenal cortex. The antifungal agent ketoconazole also suppresses adrenal steroid synthesis and provides an alternative form of medical treatment for hyperadrenocorticoid dogs.",
+        "journal": "New Zealand veterinary journal",
+        "year": "1993",
+        "evidence_id": "PMID:16031696"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:9303518",
+      "kind": "literature",
+      "summary": "Ketoconazole-induced hepatotoxicity. (Hepatology (Baltimore, Md.), 1997)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "9303518",
+        "title": "Ketoconazole-induced hepatotoxicity.",
+        "abstract": "",
+        "journal": "Hepatology (Baltimore, Md.)",
+        "year": "1997",
+        "evidence_id": "PMID:9303518"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:1535078",
+      "kind": "literature",
+      "summary": "Ketoconazole and hepatitis. (Journal of the American Academy of Dermatology, 1992)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "1535078",
+        "title": "Ketoconazole and hepatitis.",
+        "abstract": "",
+        "journal": "Journal of the American Academy of Dermatology",
+        "year": "1992",
+        "evidence_id": "PMID:1535078"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:1576399",
+      "kind": "literature",
+      "summary": "Comment: ketoconazole hepatotoxicity. (The Annals of pharmacotherapy, 1992)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "1576399",
+        "title": "Comment: ketoconazole hepatotoxicity.",
+        "abstract": "",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "1992",
+        "evidence_id": "PMID:1576399"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The evidence from the FAERS reports [E2] indicates that ketoconazole is associated with liver damage events such as hepatic toxicity, which were not listed on the label [E1]. The statistical signal from the reports [E2] is strong, with a PRR of 3.81 and a ROR of 4.19, both of which are significant. Additionally, the paper [E6] Ketoconazole-induced hepatotoxicity supports the potential for ketoconazole to cause liver damage, suggesting that this side effect is a new signal that should be considered for inclusion on the label.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "BILIARY TRACT DISORDER",
+          "HEPATIC PAIN",
+          "HEPATORENAL SYNDROME",
+          "COMA HEPATIC",
+          "HEPATIC CONGESTION",
+          "HEPATIC NECROSIS",
+          "JAUNDICE",
+          "BILIRUBIN EXCRETION DISORDER",
+          "LIVER DISORDER",
+          "HEPATIC INFARCTION",
+          "LIVER FUNCTION TEST ABNORMAL",
+          "HEPATIC ENZYME INCREASED",
+          "HEPATITIS",
+          "HEPATOMEGALY",
+          "HEPATOTOXICITY",
+          "HEPATIC CIRRHOSIS",
+          "HEPATIC FIBROSIS",
+          "HEPATIC STEATOSIS",
+          "HEPATIC FAILURE",
+          "LIVER INJURY",
+          "HYPERBILIRUBINAEMIA",
+          "ICTERUS INDEX INCREASED",
+          "JAUNDICE HEPATOCELLULAR",
+          "MIXED LIVER INJURY",
+          "OCULAR ICTERUS",
+          "YELLOW SKIN",
+          "ALANINE AMINOTRANSFERASE ABNORMAL",
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          "ASPARTATE AMINOTRANSFERASE ABNORMAL",
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          "BILIRUBIN CONJUGATED ABNORMAL",
+          "BILIRUBIN CONJUGATED INCREASED",
+          "BIOPSY LIVER ABNORMAL",
+          "BLOOD BILIRUBIN ABNORMAL",
+          "BLOOD BILIRUBIN INCREASED",
+          "BLOOD BILIRUBIN UNCONJUGATED INCREASED",
+          "HEPATIC ENZYME ABNORMAL",
+          "HEPATIC ENZYME DECREASED",
+          "HEPATIC FUNCTION ABNORMAL",
+          "HYPERTRANSAMINASAEMIA",
+          "TRANSAMINASES ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

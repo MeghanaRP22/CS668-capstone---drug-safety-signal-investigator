@@ -1,0 +1,219 @@
+{
+  "drug": "olmesartan",
+  "event": "sprue-like enteropathy",
+  "event_terms": [
+    "INTESTINAL VILLI ATROPHY",
+    "MALABSORPTION",
+    "COELIAC DISEASE"
+  ],
+  "as_of": "20120630",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:olmesartan|20120630",
+      "kind": "label",
+      "summary": "No label version for olmesartan was found in force on 20120630",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "olmesartan",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "INTESTINAL VILLI ATROPHY",
+            "on_label": null
+          },
+          {
+            "term": "MALABSORPTION",
+            "on_label": null
+          },
+          {
+            "term": "COELIAC DISEASE",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:olmesartan|20120630"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "faers",
+      "summary": "61 FAERS reports of olmesartan + INTESTINAL VILLI ATROPHY/MALABSORPTION/COELIAC DISEASE by 20120630; PRR 8.17, ROR 8.21 (95% CI 6.36-10.60), chi-square 372.6",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 61,
+        "b": 11435,
+        "c": 1929,
+        "d": 2969905,
+        "evidence_id": "FAERS:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+        "stats": {
+          "a": 61,
+          "b": 11435,
+          "c": 1929,
+          "d": 2969905,
+          "prr": 8.174767304732043,
+          "ror": 8.213041096213344,
+          "ror_low": 6.360921706643536,
+          "ror_high": 10.604444946655802,
+          "chi2": 372.59671030541256,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of olmesartan + event up to 20120630 (last years: 2009: 14, 2010: 21, 2011: 12, 2012: 1)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 2
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 3
+          },
+          {
+            "year": 2007,
+            "reports": 2
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 14
+          },
+          {
+            "year": 2010,
+            "reports": 21
+          },
+          {
+            "year": 2011,
+            "reports": 12
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:olmesartan|INTESTINAL VILLI ATROPHY+MALABSORPTION+COELIAC DISEASE|20120630",
+      "kind": "literature",
+      "summary": "No PubMed papers found for olmesartan + event by 20120630",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": "20120630",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120630",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Olmesartan has no label version in force on 20120630 [E1]. There are 61 FAERS reports of olmesartan + intestinal villi atrophy/malabsorption/coeliac disease by 20120630 [E2], with a PRR of 8.17 and ROR of 8.21 [E2], indicating a statistical signal [E2]. No relevant PubMed papers were found by 20120630 [E4].",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "olmesartan",
+        "event_terms": [
+          "INTESTINAL VILLI ATROPHY",
+          "MALABSORPTION",
+          "COELIAC DISEASE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

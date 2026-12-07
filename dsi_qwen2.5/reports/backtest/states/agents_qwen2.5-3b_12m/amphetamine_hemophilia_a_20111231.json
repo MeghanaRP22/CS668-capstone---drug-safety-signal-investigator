@@ -1,0 +1,388 @@
+{
+  "drug": "amphetamine",
+  "event": "hemophilia a",
+  "event_terms": [
+    "FACTOR VIII DEFICIENCY",
+    "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 600,
+    "c": 45,
+    "d": 2639664,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.010228574506225725,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20070119): FACTOR VIII DEFICIENCY NOT on the label; HAEMOPHILIA A WITH ANTI FACTOR VIII NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070119",
+        "terms": [
+          {
+            "term": "FACTOR VIII DEFICIENCY",
+            "on_label": false
+          },
+          {
+            "term": "HAEMOPHILIA A WITH ANTI FACTOR VIII",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:amphetamine|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of amphetamine + FACTOR VIII DEFICIENCY/HAEMOPHILIA A WITH ANTI FACTOR VIII by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 600,
+        "c": 45,
+        "d": 2639664,
+        "evidence_id": "FAERS:amphetamine|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+        "stats": {
+          "a": 0,
+          "b": 600,
+          "c": 45,
+          "d": 2639664,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.010228574506225725,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:amphetamine|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of amphetamine + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:amphetamine|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:amphetamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for amphetamine by 20111231: COMPLETED SUICIDE (86), TOXICITY TO VARIOUS AGENTS (44), DEPRESSION (37), DRUG TOXICITY (36), CARDIAC ARREST (34)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 86
+          },
+          {
+            "event": "TOXICITY TO VARIOUS AGENTS",
+            "reports": 44
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 37
+          },
+          {
+            "event": "DRUG TOXICITY",
+            "reports": 36
+          },
+          {
+            "event": "CARDIAC ARREST",
+            "reports": 34
+          },
+          {
+            "event": "OVERDOSE",
+            "reports": 33
+          },
+          {
+            "event": "RESPIRATORY ARREST",
+            "reports": 33
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 31
+          },
+          {
+            "event": "DRUG ABUSE",
+            "reports": 31
+          },
+          {
+            "event": "PAIN",
+            "reports": 29
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 28
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 27
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 26
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 25
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 25
+          },
+          {
+            "event": "INTENTIONAL DRUG MISUSE",
+            "reports": 24
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 23
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 23
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 22
+          },
+          {
+            "event": "INJURY",
+            "reports": 22
+          }
+        ],
+        "evidence_id": "FAERS-TOP:amphetamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:amphetamine|FACTOR VIII DEFICIENCY+HAEMOPHILIA A WITH ANTI FACTOR VIII|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for amphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:amphetamine|hemophilia a|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for amphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "hemophilia a"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "HAEMOPHILIA A was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on amphetamine and hemophilia a were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Label agent shows HAEMOPHILIA A was not on the label in force on 20111231 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a), and reports were too few to judge in recent years [E2][E3]. No PubMed papers were found on amphetamine and hemophilia a by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradicts the statement"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "amphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "FACTOR VIII DEFICIENCY",
+          "HAEMOPHILIA A WITH ANTI FACTOR VIII"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "hemophilia a"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

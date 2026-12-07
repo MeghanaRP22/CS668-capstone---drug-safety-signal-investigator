@@ -1,0 +1,458 @@
+{
+  "drug": "oxcarbazepine",
+  "event": "hypothyroidism",
+  "event_terms": [
+    "GENERALISED RESISTANCE TO THYROID HORMONE",
+    "HYPOTHYROIDIC GOITRE",
+    "HYPOTHYROIDISM",
+    "MYXOEDEMA",
+    "MYXOEDEMA COMA",
+    "POST PROCEDURAL HYPOTHYROIDISM",
+    "PRIMARY HYPOTHYROIDISM",
+    "SECONDARY HYPOTHYROIDISM",
+    "TERTIARY HYPOTHYROIDISM",
+    "THYROID ATROPHY"
+  ],
+  "as_of": "20120131",
+  "stats": {
+    "a": 9,
+    "b": 1636,
+    "c": 4914,
+    "d": 2702340,
+    "prr": 3.0141888506630146,
+    "ror": 3.02526935167522,
+    "ror_low": 1.5703126357181063,
+    "ror_high": 5.828300965049589,
+    "chi2": 12.113446410305487,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (7 -> 7 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b:v18",
+      "kind": "label",
+      "summary": "Label in force on 20120131 (published 20110826): GENERALISED RESISTANCE TO THYROID HORMONE NOT on the label; HYPOTHYROIDIC GOITRE NOT on the label; HYPOTHYROIDISM NOT on the label; MYXOEDEMA NOT on the label; MYXOEDEMA COMA NOT on the label; POST PROCEDURAL HYPOTHYROIDISM NOT on the label; PRIMARY HYPOTHYROIDISM NOT on the label; SECONDARY HYPOTHYROIDISM NOT on the label; TERTIARY HYPOTHYROIDISM NOT on the label; THYROID ATROPHY NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "oxcarbazepine",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110826",
+        "terms": [
+          {
+            "term": "GENERALISED RESISTANCE TO THYROID HORMONE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDIC GOITRE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA COMA",
+            "on_label": false
+          },
+          {
+            "term": "POST PROCEDURAL HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "PRIMARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "SECONDARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "TERTIARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "THYROID ATROPHY",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b:v18"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:oxcarbazepine|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20120131",
+      "kind": "faers",
+      "summary": "9 FAERS reports of oxcarbazepine + GENERALISED RESISTANCE TO THYROID HORMONE/HYPOTHYROIDIC GOITRE/HYPOTHYROIDISM/MYXOEDEMA/MYXOEDEMA COMA/POST PROCEDURAL HYPOTHYROIDISM/PRIMARY HYPOTHYROIDISM/SECONDARY HYPOTHYROIDISM/TERTIARY HYPOTHYROIDISM/THYROID ATROPHY by 20120131; PRR 3.01, ROR 3.03 (95% CI 1.57-5.83), chi-square 12.1",
+      "added_by": "data",
+      "data": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "a": 9,
+        "b": 1636,
+        "c": 4914,
+        "d": 2702340,
+        "evidence_id": "FAERS:oxcarbazepine|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20120131",
+        "stats": {
+          "a": 9,
+          "b": 1636,
+          "c": 4914,
+          "d": 2702340,
+          "prr": 3.0141888506630146,
+          "ror": 3.02526935167522,
+          "ror_low": 1.5703126357181063,
+          "ror_high": 5.828300965049589,
+          "chi2": 12.113446410305487,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:oxcarbazepine|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20120131",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of oxcarbazepine + event up to 20120131 (last years: 2009: 3, 2010: 4, 2011: 6, 2012: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20120131",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 3
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 7
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 6
+          },
+          {
+            "year": 2009,
+            "reports": 3
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 6
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:oxcarbazepine|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20120131"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:oxcarbazepine|20120131",
+      "kind": "faers",
+      "summary": "Most reported events for oxcarbazepine by 20120131: CONVULSION (975), HYPONATRAEMIA (424), DIZZINESS (423), NAUSEA (368), HEADACHE (332)",
+      "added_by": "data",
+      "data": {
+        "drug": "oxcarbazepine",
+        "as_of_used": "20120131",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 975
+          },
+          {
+            "event": "HYPONATRAEMIA",
+            "reports": 424
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 423
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 368
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 332
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 328
+          },
+          {
+            "event": "VOMITING",
+            "reports": 321
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 306
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 305
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 294
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 285
+          },
+          {
+            "event": "FALL",
+            "reports": 260
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 246
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 245
+          },
+          {
+            "event": "RASH",
+            "reports": 239
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 237
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 236
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 236
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 209
+          },
+          {
+            "event": "TREMOR",
+            "reports": 209
+          }
+        ],
+        "evidence_id": "FAERS-TOP:oxcarbazepine|20120131"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:7635100",
+      "kind": "literature",
+      "summary": "Thyroid and myocardial function after replacement of carbamazepine by oxcarbazepine. (Epilepsia, 1995)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "7635100",
+        "title": "Thyroid and myocardial function after replacement of carbamazepine by oxcarbazepine.",
+        "abstract": "We determined changes in serum concentrations of thyroid hormones during carbamazepine (CBZ) therapy during a 5-year prospective follow-up study of 20 patients with newly diagnosed epilepsy. In addition, we evaluated the effects of replacing CBZ with oxcarbazepine (OCBZ) in 12 male patients with epilepsy in a 6-month prospective follow-up study. Circulating thyroxine and free thyroxine levels decreased after 2-month CBZ treatment and remained at a low level during the 5-year follow-up. There were no associated changes in serum thyrotropin (TSH) concentrations. When CBZ was replaced by OCBZ, the function of the liver's P450 enzyme system normalized, as shown by an increase in antipyrineT1/2, and a decrease in antipyrineCL. Serum total and free thyroxine levels increased, and thereafter serum TSH levels decreased. Indexes of diastolic heart function improved concomitantly, which may reflect subclinical hypothyroidism at the cellular level during CBZ treatment. We conclude that normal thyroid function can be restored in patients with epilepsy by replacing CBZ with OCBZ.",
+        "journal": "Epilepsia",
+        "year": "1995",
+        "evidence_id": "PMID:7635100"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:16504798",
+      "kind": "literature",
+      "summary": "Central hypothyroidism with oxcarbazepine therapy. (Pediatric neurology, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16504798",
+        "title": "Central hypothyroidism with oxcarbazepine therapy.",
+        "abstract": "Abnormalities in thyroid function with the use of several antiepileptic medications are thought to result from increased metabolism of thyroid hormone and interference with the hypothalamic-pituitary axis. Oxcarbazepine was developed to attempt to reduce the side effects that have traditionally been observed with antiepileptic drugs that induce the hepatic enzyme system. Increased metabolism of thyroid hormone should not occur in patients on oxcarbazepine as the hepatic enzyme system has minimal involvement in the metabolism of this medication. This report describes three patients who developed central hypothyroidism associated with oxcarbazepine treatment, suggesting that oxcarbazepine interferes with the hypothalamic-pituitary axis.",
+        "journal": "Pediatric neurology",
+        "year": "2006",
+        "evidence_id": "PMID:16504798"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hypothyroidism was not on the label in force on 20120131 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 9 reports, ROR 3.03 (95% CI 1.57-5.83) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "Central hypothyroidism with oxcarbazepine therapy was reported in a 2006 study [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Oxcarbazepine was not on the label in force on 20120131 [E1]. There were 9 reports, ROR 3.03 (95% CI 1.57-5.83), and reports were stable in recent years [E2][E3]. Central hypothyroidism with oxcarbazepine therapy was reported in a 2006 study [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "oxcarbazepine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "oxcarbazepine",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

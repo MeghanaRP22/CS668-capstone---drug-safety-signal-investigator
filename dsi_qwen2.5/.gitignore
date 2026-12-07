@@ -218,3 +218,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+.venv/
+*.pyc
+data/
+cache/
+.ipynb_checkpoints/
+setup_dsi1.py
+.DS_Store
+*.zip
+finetune/raw_calls.jsonl
+finetune/done.txt
+finetune/run_log.txt
+finetune/*.gguf
+finetune/dsi-qwen-lora/
+reports/backtest/*_run_log.txt
+
+# Private working files (never commit)
+finetune/train_readable.csv
+history.txt
+backtest_context.txt
+eda_figures/
+app/streamlit_app_backup.py

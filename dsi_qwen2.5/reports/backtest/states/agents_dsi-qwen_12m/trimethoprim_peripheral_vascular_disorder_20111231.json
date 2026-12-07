@@ -1,0 +1,398 @@
+{
+  "drug": "trimethoprim",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 23,
+    "b": 13985,
+    "c": 3383,
+    "d": 2622918,
+    "prr": 1.2746595501443116,
+    "ror": 1.2751112605235266,
+    "ror_low": 0.8458795428193404,
+    "ror_high": 1.922151611912374,
+    "chi2": 1.3537578768138563,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (10 -> 8 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20100930): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "trimethoprim",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100930",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:trimethoprim|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "23 FAERS reports of trimethoprim + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 1.27, ROR 1.28 (95% CI 0.85-1.92), chi-square 1.4",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 23,
+        "b": 13985,
+        "c": 3383,
+        "d": 2622918,
+        "evidence_id": "FAERS:trimethoprim|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 23,
+          "b": 13985,
+          "c": 3383,
+          "d": 2622918,
+          "prr": 1.2746595501443116,
+          "ror": 1.2751112605235266,
+          "ror_low": 0.8458795428193404,
+          "ror_high": 1.922151611912374,
+          "chi2": 1.3537578768138563,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:trimethoprim|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of trimethoprim + event up to 20111231 (last years: 2008: 2, 2009: 8, 2010: 3, 2011: 5)",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 8
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          }
+        ],
+        "evidence_id": "FAERS-TREND:trimethoprim|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:trimethoprim|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for trimethoprim by 20111231: PYREXIA (1332), NAUSEA (1021), VOMITING (872), DIARRHOEA (785), RENAL FAILURE ACUTE (749)",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PYREXIA",
+            "reports": 1332
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 1021
+          },
+          {
+            "event": "VOMITING",
+            "reports": 872
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 785
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 749
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 668
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 612
+          },
+          {
+            "event": "RASH",
+            "reports": 591
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 575
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 529
+          },
+          {
+            "event": "PAIN",
+            "reports": 516
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 505
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 505
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 497
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 481
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 474
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 457
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 451
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 450
+          },
+          {
+            "event": "BLOOD CREATININE INCREASED",
+            "reports": 422
+          }
+        ],
+        "evidence_id": "FAERS-TOP:trimethoprim|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:12487385",
+      "kind": "literature",
+      "summary": "Trimethoprim-sulfamethoxazole (TMP/SMX) potentiates indinavir nephrotoxicity. (Antiviral therapy, 2002)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12487385",
+        "title": "Trimethoprim-sulfamethoxazole (TMP/SMX) potentiates indinavir nephrotoxicity.",
+        "abstract": "Indinavir is a widely prescribed protease inhibitor in the treatment of HIV infection. It has been associated with nephrolithiasis, crystalluria and tubulointerstitial nephritis. Nelfinavir is another protease inhibitor used successfully in AIDS treatment. The objective of this study was to evaluate the effect of both indinavir and nelfinavir individually, and in association with trimethoprim-sulfamethoxazole (TMP/SMX), on renal function in Wistar rats. Doses of indinavir (80 mg/kg body weight [BW] daily), nelfinavir (75 mg/kg BW daily) and TMP/SMX (100 mg TMP/kg BW daily) were given by gavage for 15 days. Seven groups were studied: control, vehicle, TMP/SMX, indinavir, indinavir+TMP/SMX, nelfinavir, and nelfinavir+TMP/SMX. No changes were observed in body weight, urine volume and blood pressure. The vehicle group did not differ from the control group. TMP/SMX induced a small decrease in inulin clearance with no tubular alterations. Indinavir decreased inulin clearance (indinavir: 0.48 +0.03 vs control: 0.93 +/- 0.08, P < 0.001) and renal blood flow (indinavir: 6.2 +/- 0.2 vs control: 8.0 +/- 0.3, P < 0.05). These effects were potentiated by TMP/SMX, which produced high vasoconstriction associated with alterations in tubular functions, characterised by increased fractional excretion of sodium (indinavir+TMP/SMX: 1.14 +/- 0.16 vs control: 0.39 +/- 0.07, P < 0.01). Nelfinavir either alone or in combination with TMP/SMX did not change the renal function of the rats. These results suggest that indinavir nephrotoxicity in rats is potentiated by TMP/SMX and that nelfinavir alone or in combination with TMP/SMX is not nephrotoxic.",
+        "journal": "Antiviral therapy",
+        "year": "2002",
+        "evidence_id": "PMID:12487385"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 23 reports, ROR 1.28 (95% CI 0.85-1.92) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2011-12-31 studied peripheral vascular disorder as a side effect of trimethoprim; they concerned treatment or other topics [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 23 reports, ROR 1.28 (95% CI 0.85-1.92), and reports were stable in recent years [E2][E3]. None of the 1 paper(s) checked by 2011-12-31 studied peripheral vascular disorder as a side effect of trimethoprim; they concerned treatment or other topics [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned",
+        "warning: sentence 3 not supported by its evidence: The sentence states that no paper(s) studied peripheral vascular disorder as a side effect of trimethoprim, but the evidence only mentions indinavir nephrotoxicity and does not address peripheral vascular disorder."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "trimethoprim",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

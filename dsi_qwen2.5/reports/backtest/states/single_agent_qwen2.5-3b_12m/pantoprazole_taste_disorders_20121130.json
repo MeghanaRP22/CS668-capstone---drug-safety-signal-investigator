@@ -1,0 +1,231 @@
+{
+  "drug": "pantoprazole",
+  "event": "taste disorders",
+  "event_terms": [
+    "AGEUSIA",
+    "DYSGEUSIA",
+    "HYPOGEUSIA",
+    "HYPERGEUSIA"
+  ],
+  "as_of": "20121130",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20121012): AGEUSIA NOT on the label; DYSGEUSIA NOT on the label; HYPOGEUSIA NOT on the label; HYPERGEUSIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20121012",
+        "terms": [
+          {
+            "term": "AGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "DYSGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPOGEUSIA",
+            "on_label": false
+          },
+          {
+            "term": "HYPERGEUSIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v23"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "faers",
+      "summary": "302 FAERS reports of pantoprazole + AGEUSIA/DYSGEUSIA/HYPOGEUSIA/HYPERGEUSIA by 20121130; PRR 1.08, ROR 1.08 (95% CI 0.96-1.21), chi-square 1.7",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 302,
+        "b": 36809,
+        "c": 24563,
+        "d": 3226587,
+        "evidence_id": "FAERS:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+        "stats": {
+          "a": 302,
+          "b": 36809,
+          "c": 24563,
+          "d": 3226587,
+          "prr": 1.077109570750904,
+          "ror": 1.0777422173962017,
+          "ror_low": 0.9616810900325453,
+          "ror_high": 1.207810259759577,
+          "chi2": 1.6594076142317131,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pantoprazole + event up to 20121130 (last years: 2009: 14, 2010: 48, 2011: 54, 2012: 48)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 18
+          },
+          {
+            "year": 2005,
+            "reports": 26
+          },
+          {
+            "year": 2006,
+            "reports": 47
+          },
+          {
+            "year": 2007,
+            "reports": 31
+          },
+          {
+            "year": 2008,
+            "reports": 16
+          },
+          {
+            "year": 2009,
+            "reports": 14
+          },
+          {
+            "year": 2010,
+            "reports": 48
+          },
+          {
+            "year": 2011,
+            "reports": 54
+          },
+          {
+            "year": 2012,
+            "reports": 48
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:pantoprazole|AGEUSIA+DYSGEUSIA+HYPOGEUSIA+HYPERGEUSIA|20121130",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20121130",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": "20121130",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121130",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Pantoprazole's label does not list any taste disorders. The FAERS reports do not meet the statistical signal criteria, and no relevant PubMed papers were found by 20121130. Therefore, there is insufficient evidence to categorize this as a new signal or known side effect.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "AGEUSIA",
+          "DYSGEUSIA",
+          "HYPOGEUSIA",
+          "HYPERGEUSIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

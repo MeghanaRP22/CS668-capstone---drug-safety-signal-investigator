@@ -1,0 +1,468 @@
+drug,event,positive,anchor,source,source_drug,source_outcome
+Mebendazole,Acute myocardial infarction,0,2012-05-01,OMOP,Mebendazole,OMOP Acute myocardial Infarction  1
+Droperidol,Acute liver injury,0,2007-04-01,OMOP,Droperidol,OMOP Acute Liver Failure 1
+Alatrofloxacin,Acute liver injury,1,2007-06-01,OMOP,alatrofloxacin,OMOP Acute Liver Failure 1
+Eszopiclone,Upper gastrointestinal bleeding,0,2011-02-01,EU-ADR,Eszopiclone,HOI Upper GI #3
+Ergotamine,Acute kidney injury,0,2011-05-01,OMOP,Ergotamine,OMOP Acute Renal Failure 1
+Oxaprozin,Acute liver injury,1,2007-04-01,OMOP,oxaprozin,OMOP Acute Liver Failure 1
+Miconazole,Acute myocardial infarction,0,2007-02-01,OMOP,Miconazole,OMOP Acute myocardial Infarction  1
+Miconazole,Upper gastrointestinal bleeding,0,2012-03-01,OMOP,Miconazole,HOI Upper GI #3
+Lithium citrate,Upper gastrointestinal bleeding,0,2009-08-01,OMOP,lithium citrate,HOI Upper GI #3
+Primidone,Acute liver injury,0,2008-08-01,OMOP,Primidone,OMOP Acute Liver Failure 1
+Metaxalone,Upper gastrointestinal bleeding,0,2013-07-01,OMOP,metaxalone,HOI Upper GI #3
+Fluvastatin,Aplastic anemia,0,2011-04-01,EU-ADR,fluvastatin,OMOP Aplastic Anemia 1
+Zidovudine,Acute liver injury,1,2010-07-01,OMOP,Zidovudine,OMOP Acute Liver Failure 1
+Tinidazole,Acute liver injury,0,2011-12-01,OMOP,Tinidazole,OMOP Acute Liver Failure 1
+Thiothixene,Acute myocardial infarction,0,2010-09-01,OMOP,Thiothixene,OMOP Acute myocardial Infarction  1
+Chlorazepate,Acute kidney injury,0,2013-04-01,OMOP,Chlorazepate,OMOP Acute Renal Failure 1
+Scopolamine,Acute kidney injury,0,2010-07-01,OMOP,Scopolamine,OMOP Acute Renal Failure 1
+Nortriptyline,Acute kidney injury,0,2013-08-01,OMOP,Nortriptyline,OMOP Acute Renal Failure 1
+Valproate,Acute liver injury,1,2009-12-01,EU-ADR+OMOP,Valproate,OMOP Acute Liver Failure 1
+Tiotropium,Stevens-Johnson syndrome,0,2011-03-01,EU-ADR,tiotropium,Stevens-Johnson Syndrome #1
+Irbesartan,Cardiac valve disease,0,2012-03-01,EU-ADR,irbesartan,Cardiac Valve Fibrosis #1
+Eletriptan,Acute kidney injury,0,2013-08-01,OMOP,eletriptan,OMOP Acute Renal Failure 1
+Prochlorperazine,Acute kidney injury,0,2013-09-01,OMOP,Prochlorperazine,OMOP Acute Renal Failure 1
+Darifenacin,Acute kidney injury,0,2011-07-01,OMOP,darifenacin,OMOP Acute Renal Failure 1
+Telmisartan,Acute kidney injury,1,2010-12-01,OMOP,telmisartan,OMOP Acute Renal Failure 1
+Tamsulosin,Neutropenia or agranulocytosis,0,2013-12-01,EU-ADR,tamsulosin,Leukopenia Including Neutropenia and Agranulocytosis
+Ketorolac,Acute liver injury,1,2008-10-01,OMOP,Ketorolac,OMOP Acute Liver Failure 1
+Urea,Acute myocardial infarction,0,2007-12-01,OMOP,Urea,OMOP Acute myocardial Infarction  1
+Cyclosporine,Acute kidney injury,1,2008-05-01,OMOP,Cyclosporine,OMOP Acute Renal Failure 1
+Piroxicam,Acute myocardial infarction,1,2012-10-01,OMOP,Piroxicam,OMOP Acute myocardial Infarction  1
+Ketoprofen,Acute kidney injury,1,2008-03-01,OMOP,Ketoprofen,OMOP Acute Renal Failure 1
+Sertraline,Upper gastrointestinal bleeding,1,2012-07-01,OMOP,Sertraline,HOI Upper GI #3
+Thiothixene,Acute kidney injury,0,2011-05-01,OMOP,Thiothixene,OMOP Acute Renal Failure 1
+Caspofungin,Acute liver injury,1,2012-05-01,OMOP,Caspofungin,OMOP Acute Liver Failure 1
+Captopril,Acute kidney injury,1,2009-02-01,EU-ADR+OMOP,Captopril,OMOP Acute Renal Failure 1
+Nitroglycerin,Rhabdomyolysis,0,2014-01-01,EU-ADR,Nitroglycerin,Rhabdomyolysis #1
+Piroxicam,Acute kidney injury,1,2012-06-01,OMOP,Piroxicam,OMOP Acute Renal Failure 1
+Rosiglitazone,Upper gastrointestinal bleeding,0,2011-11-01,OMOP,rosiglitazone,HOI Upper GI #3
+Lipase,Acute liver injury,0,2012-06-01,OMOP,Lipase,OMOP Acute Liver Failure 1
+Nifedipine,Acute myocardial infarction,1,2013-05-01,OMOP,Nifedipine,OMOP Acute myocardial Infarction  1
+Didanosine,Acute liver injury,1,2007-10-01,OMOP,Didanosine,OMOP Acute Liver Failure 1
+Oxybutynin,Upper gastrointestinal bleeding,0,2011-09-01,OMOP,oxybutynin,HOI Upper GI #3
+Sulindac,Acute liver injury,1,2007-11-01,OMOP,Sulindac,OMOP Acute Liver Failure 1
+Tamoxifen,Acute liver injury,1,2008-09-01,OMOP,Tamoxifen,OMOP Acute Liver Failure 1
+Simvastatin,Upper gastrointestinal bleeding,0,2012-10-01,EU-ADR,Simvastatin,HOI Upper GI #3
+Goserelin,Upper gastrointestinal bleeding,0,2007-08-01,EU-ADR,Goserelin,HOI Upper GI #3
+Fexofenadine,Upper gastrointestinal bleeding,0,2011-01-01,EU-ADR,fexofenadine,HOI Upper GI #3
+Darifenacin,Acute myocardial infarction,0,2007-07-01,OMOP,darifenacin,OMOP Acute myocardial Infarction  1
+Itraconazole,Upper gastrointestinal bleeding,0,2008-08-01,OMOP,Itraconazole,HOI Upper GI #3
+Dicyclomine,Acute liver injury,0,2012-05-01,OMOP,Dicyclomine,OMOP Acute Liver Failure 1
+Aspirin,Anaphylaxis,1,2013-03-01,EU-ADR,Aspirin,Anaphylaxis #1
+Lamivudine,Acute liver injury,1,2013-12-01,OMOP,Lamivudine,OMOP Acute Liver Failure 1
+Nelfinavir,Acute kidney injury,0,2011-04-01,OMOP,Nelfinavir,OMOP Acute Renal Failure 1
+Zidovudine,Upper gastrointestinal bleeding,0,2008-01-01,OMOP,Zidovudine,HOI Upper GI #3
+Stavudine,Acute myocardial infarction,0,2008-07-01,OMOP,Stavudine,OMOP Acute myocardial Infarction  1
+Disulfiram,Acute liver injury,1,2013-03-01,OMOP,Disulfiram,OMOP Acute Liver Failure 1
+Aspirin,Upper gastrointestinal bleeding,1,2013-04-01,EU-ADR,Aspirin,HOI Upper GI #3
+Cosyntropin,Acute myocardial infarction,0,2013-07-01,OMOP,Cosyntropin,OMOP Acute myocardial Infarction  1
+Piroxicam,Acute liver injury,1,2008-06-01,OMOP,Piroxicam,OMOP Acute Liver Failure 1
+Thiabendazole,Acute liver injury,1,2009-06-01,OMOP,Thiabendazole,OMOP Acute Liver Failure 1
+Vitamin A,Acute kidney injury,0,2011-08-01,OMOP,Vitamin A,OMOP Acute Renal Failure 1
+Ketotifen,Upper gastrointestinal bleeding,0,2008-08-01,OMOP,Ketotifen,HOI Upper GI #3
+Captopril,Acute liver injury,1,2011-01-01,OMOP,Captopril,OMOP Acute Liver Failure 1
+Tolmetin,Acute liver injury,1,2010-03-01,OMOP,Tolmetin,OMOP Acute Liver Failure 1
+Tinidazole,Acute kidney injury,0,2012-12-01,OMOP,Tinidazole,OMOP Acute Renal Failure 1
+Carbamazepine,Aplastic anemia,1,2013-02-01,EU-ADR,Carbamazepine,OMOP Aplastic Anemia 1
+Flurbiprofen,Acute myocardial infarction,1,2013-09-01,OMOP,Flurbiprofen,OMOP Acute myocardial Infarction  1
+Acarbose,Acute kidney injury,0,2011-04-01,OMOP,Acarbose,OMOP Acute Renal Failure 1
+Methocarbamol,Acute myocardial infarction,0,2012-02-01,OMOP,Methocarbamol,OMOP Acute myocardial Infarction  1
+Factor VIIa,Acute myocardial infarction,1,2008-09-01,OMOP,Factor VIIa,OMOP Acute myocardial Infarction  1
+Prilocaine,Acute myocardial infarction,0,2007-02-01,OMOP,Prilocaine,OMOP Acute myocardial Infarction  1
+Flutamide,Acute liver injury,1,2011-12-01,OMOP,Flutamide,OMOP Acute Liver Failure 1
+Hyoscyamine,Acute kidney injury,0,2008-02-01,OMOP,Hyoscyamine,OMOP Acute Renal Failure 1
+Nitroglycerin,Acute liver injury,0,2012-01-01,EU-ADR,Nitroglycerin,OMOP Acute Liver Failure 1
+Phentolamine,Acute liver injury,0,2011-12-01,OMOP,Phentolamine,OMOP Acute Liver Failure 1
+Indomethacin,Acute myocardial infarction,1,2010-10-01,OMOP,Indomethacin,OMOP Acute myocardial Infarction  1
+Imatinib,Acute liver injury,1,2011-02-01,OMOP,imatinib,OMOP Acute Liver Failure 1
+Amylases,Acute kidney injury,0,2013-10-01,OMOP,Amylases,OMOP Acute Renal Failure 1
+Sulfisoxazole,Acute myocardial infarction,0,2011-08-01,OMOP,Sulfisoxazole,OMOP Acute myocardial Infarction  1
+Enalaprilat,Acute kidney injury,1,2012-05-01,OMOP,Enalaprilat,OMOP Acute Renal Failure 1
+Loratadine,Acute kidney injury,0,2011-05-01,OMOP,Loratadine,OMOP Acute Renal Failure 1
+Rosiglitazone,Acute myocardial infarction,1,2012-06-01,EU-ADR,rosiglitazone,OMOP Acute myocardial Infarction  1
+Nevirapine,Acute myocardial infarction,0,2008-06-01,OMOP,Nevirapine,OMOP Acute myocardial Infarction  1
+Infliximab,Acute kidney injury,0,2010-12-01,OMOP,infliximab,OMOP Acute Renal Failure 1
+Allopurinol,Acute kidney injury,1,2008-01-01,OMOP,Allopurinol,OMOP Acute Renal Failure 1
+Moexipril,Acute liver injury,1,2013-12-01,OMOP,moexipril,OMOP Acute Liver Failure 1
+Lipase,Acute myocardial infarction,0,2010-08-01,OMOP,Lipase,OMOP Acute myocardial Infarction  1
+Fluoxetine,Upper gastrointestinal bleeding,1,2012-07-01,OMOP,Fluoxetine,HOI Upper GI #3
+Acarbose,Acute myocardial infarction,0,2014-01-01,OMOP,Acarbose,OMOP Acute myocardial Infarction  1
+Methotrexate,Cardiac valve disease,0,2009-04-01,EU-ADR,Methotrexate,Cardiac Valve Fibrosis #1
+Carteolol,Acute liver injury,0,2009-04-01,EU-ADR,Carteolol,OMOP Acute Liver Failure 1
+Moexipril,Acute kidney injury,1,2010-10-01,OMOP,moexipril,OMOP Acute Renal Failure 1
+Sitagliptin,Upper gastrointestinal bleeding,0,2009-09-01,OMOP,sitagliptin,HOI Upper GI #3
+Entecavir,Upper gastrointestinal bleeding,0,2007-12-01,OMOP,entecavir,HOI Upper GI #3
+Sucralfate,Acute myocardial infarction,0,2011-04-01,OMOP,Sucralfate,OMOP Acute myocardial Infarction  1
+Benzonatate,Acute myocardial infarction,0,2008-08-01,OMOP,benzonatate,OMOP Acute myocardial Infarction  1
+Valdecoxib,Upper gastrointestinal bleeding,1,2009-01-01,OMOP,valdecoxib,HOI Upper GI #3
+Phentermine,Acute liver injury,0,2008-06-01,OMOP,Phentermine,OMOP Acute Liver Failure 1
+Griseofulvin,Acute kidney injury,0,2008-03-01,OMOP,Griseofulvin,OMOP Acute Renal Failure 1
+Rizatriptan,Acute myocardial infarction,1,2007-07-01,OMOP,rizatriptan,OMOP Acute myocardial Infarction  1
+Cosyntropin,Acute liver injury,0,2010-02-01,OMOP,Cosyntropin,OMOP Acute Liver Failure 1
+Felbamate,Acute liver injury,1,2009-07-01,OMOP,felbamate,OMOP Acute Liver Failure 1
+Amylases,Acute myocardial infarction,0,2013-04-01,OMOP,Amylases,OMOP Acute myocardial Infarction  1
+Benzonatate,Upper gastrointestinal bleeding,0,2012-11-01,OMOP,benzonatate,HOI Upper GI #3
+Sitagliptin,Acute liver injury,0,2012-03-01,OMOP,sitagliptin,OMOP Acute Liver Failure 1
+Amoxapine,Acute myocardial infarction,1,2007-09-01,OMOP,Amoxapine,OMOP Acute myocardial Infarction  1
+Droperidol,Acute myocardial infarction,0,2012-01-01,OMOP,Droperidol,OMOP Acute myocardial Infarction  1
+Atenolol,Stevens-Johnson syndrome,0,2011-04-01,EU-ADR,Atenolol,Stevens-Johnson Syndrome #1
+Clindamycin,Acute myocardial infarction,0,2010-04-01,OMOP,Clindamycin,OMOP Acute myocardial Infarction  1
+Moexipril,Upper gastrointestinal bleeding,0,2008-05-01,OMOP,moexipril,HOI Upper GI #3
+Carbamazepine,Neutropenia or agranulocytosis,1,2007-09-01,EU-ADR,Carbamazepine,Leukopenia Including Neutropenia and Agranulocytosis
+Thiabendazole,Upper gastrointestinal bleeding,0,2011-09-01,OMOP,Thiabendazole,HOI Upper GI #3
+Chlorambucil,Acute kidney injury,0,2011-08-01,OMOP,Chlorambucil,OMOP Acute Renal Failure 1
+Estradiol,Cardiac valve disease,0,2010-01-01,EU-ADR,Estradiol,Cardiac Valve Fibrosis #1
+Dorzolamide,Upper gastrointestinal bleeding,0,2010-02-01,EU-ADR,dorzolamide,HOI Upper GI #3
+Timolol,Aplastic anemia,0,2007-04-01,EU-ADR,Timolol,OMOP Aplastic Anemia 1
+Dacarbazine,Acute kidney injury,0,2011-07-01,OMOP,Dacarbazine,OMOP Acute Renal Failure 1
+Capreomycin,Acute kidney injury,1,2013-11-01,OMOP,Capreomycin,OMOP Acute Renal Failure 1
+Hyoscyamine,Acute liver injury,0,2010-12-01,OMOP,Hyoscyamine,OMOP Acute Liver Failure 1
+Simethicone,Acute myocardial infarction,0,2010-01-01,OMOP,Simethicone,OMOP Acute myocardial Infarction  1
+Fluticasone,Upper gastrointestinal bleeding,0,2011-05-01,OMOP,fluticasone,HOI Upper GI #3
+Prilocaine,Upper gastrointestinal bleeding,0,2008-09-01,OMOP,Prilocaine,HOI Upper GI #3
+Ticlopidine,Aplastic anemia,1,2008-01-01,EU-ADR,Ticlopidine,OMOP Aplastic Anemia 1
+Thyroxine,Anaphylaxis,0,2010-11-01,EU-ADR,Thyroxine,Anaphylaxis #1
+Ketorolac,Acute kidney injury,1,2012-03-01,OMOP,Ketorolac,OMOP Acute Renal Failure 1
+Fluconazole,Acute liver injury,1,2008-06-01,OMOP,Fluconazole,OMOP Acute Liver Failure 1
+Primidone,Acute myocardial infarction,0,2012-02-01,OMOP,Primidone,OMOP Acute myocardial Infarction  1
+Sulfasalazine,Acute liver injury,1,2010-06-01,EU-ADR,Sulfasalazine,OMOP Acute Liver Failure 1
+Lactulose,Acute kidney injury,0,2012-11-01,OMOP,Lactulose,OMOP Acute Renal Failure 1
+Diclofenac,Anaphylaxis,1,2010-10-01,EU-ADR,Diclofenac,Anaphylaxis #1
+Furosemide,Stevens-Johnson syndrome,1,2009-02-01,EU-ADR,Furosemide,Stevens-Johnson Syndrome #1
+Ofloxacin,Acute liver injury,1,2010-10-01,OMOP,Ofloxacin,OMOP Acute Liver Failure 1
+Thiabendazole,Acute kidney injury,0,2008-10-01,OMOP,Thiabendazole,OMOP Acute Renal Failure 1
+Ferrous gluconate,Upper gastrointestinal bleeding,0,2007-02-01,OMOP,ferrous gluconate,HOI Upper GI #3
+Sitagliptin,Acute myocardial infarction,0,2012-06-01,OMOP,sitagliptin,OMOP Acute myocardial Infarction  1
+Pemoline,Acute myocardial infarction,0,2009-05-01,OMOP,Pemoline,OMOP Acute myocardial Infarction  1
+Nortriptyline,Acute liver injury,1,2013-06-01,OMOP,Nortriptyline,OMOP Acute Liver Failure 1
+Neostigmine,Acute kidney injury,0,2011-05-01,OMOP,Neostigmine,OMOP Acute Renal Failure 1
+Infliximab,Acute liver injury,1,2012-02-01,OMOP,infliximab,OMOP Acute Liver Failure 1
+Methimazole,Aplastic anemia,1,2009-06-01,EU-ADR,Methimazole,OMOP Aplastic Anemia 1
+Cosyntropin,Upper gastrointestinal bleeding,0,2007-11-01,OMOP,Cosyntropin,HOI Upper GI #3
+Etodolac,Upper gastrointestinal bleeding,1,2008-12-01,OMOP,Etodolac,HOI Upper GI #3
+Nelfinavir,Acute myocardial infarction,0,2012-01-01,OMOP,Nelfinavir,OMOP Acute myocardial Infarction  1
+Flavoxate,Acute myocardial infarction,0,2010-06-01,OMOP,Flavoxate,OMOP Acute myocardial Infarction  1
+Stavudine,Acute liver injury,1,2011-11-01,OMOP,Stavudine,OMOP Acute Liver Failure 1
+Latanoprost,Aplastic anemia,0,2010-12-01,EU-ADR,latanoprost,OMOP Aplastic Anemia 1
+Methocarbamol,Upper gastrointestinal bleeding,0,2009-03-01,OMOP,Methocarbamol,HOI Upper GI #3
+Captopril,Aplastic anemia,1,2008-02-01,EU-ADR,Captopril,OMOP Aplastic Anemia 1
+Mefenamate,Upper gastrointestinal bleeding,1,2007-05-01,OMOP,Mefenamate,HOI Upper GI #3
+Estradiol,Rhabdomyolysis,0,2011-07-01,EU-ADR,Estradiol,Rhabdomyolysis #1
+Levodopa,Acute kidney injury,0,2008-11-01,EU-ADR,Levodopa,OMOP Acute Renal Failure 1
+Meloxicam,Upper gastrointestinal bleeding,1,2012-02-01,OMOP,meloxicam,HOI Upper GI #3
+Chlorazepate,Acute myocardial infarction,0,2011-12-01,OMOP,Chlorazepate,OMOP Acute myocardial Infarction  1
+Simvastatin,Rhabdomyolysis,1,2012-07-01,EU-ADR,Simvastatin,Rhabdomyolysis #1
+Sulindac,Acute myocardial infarction,1,2009-05-01,OMOP,Sulindac,OMOP Acute myocardial Infarction  1
+Methimazole,Neutropenia or agranulocytosis,1,2008-03-01,EU-ADR,Methimazole,Leukopenia Including Neutropenia and Agranulocytosis
+Lamotrigine,Stevens-Johnson syndrome,1,2012-08-01,EU-ADR,lamotrigine,Stevens-Johnson Syndrome #1
+Dicyclomine,Acute myocardial infarction,0,2013-04-01,OMOP,Dicyclomine,OMOP Acute myocardial Infarction  1
+Felodipine,Stevens-Johnson syndrome,0,2009-07-01,EU-ADR,Felodipine,Stevens-Johnson Syndrome #1
+Allopurinol,Acute liver injury,1,2011-09-01,OMOP,Allopurinol,OMOP Acute Liver Failure 1
+Methenamine,Acute liver injury,0,2011-11-01,OMOP,Methenamine,OMOP Acute Liver Failure 1
+Bromfenac,Upper gastrointestinal bleeding,0,2009-01-01,OMOP,bromfenac,HOI Upper GI #3
+Dacarbazine,Upper gastrointestinal bleeding,0,2010-09-01,OMOP,Dacarbazine,HOI Upper GI #3
+Benzocaine,Upper gastrointestinal bleeding,0,2008-07-01,OMOP,Benzocaine,HOI Upper GI #3
+Simethicone,Upper gastrointestinal bleeding,0,2011-11-01,OMOP,Simethicone,HOI Upper GI #3
+Prochlorperazine,Upper gastrointestinal bleeding,0,2013-01-01,OMOP,Prochlorperazine,HOI Upper GI #3
+Citalopram,Upper gastrointestinal bleeding,1,2013-03-01,OMOP,Citalopram,HOI Upper GI #3
+Pioglitazone,Acute liver injury,1,2012-08-01,OMOP,pioglitazone,OMOP Acute Liver Failure 1
+Diflunisal,Acute myocardial infarction,1,2012-02-01,OMOP,Diflunisal,OMOP Acute myocardial Infarction  1
+Naproxen,Upper gastrointestinal bleeding,1,2013-11-01,OMOP,Naproxen,HOI Upper GI #3
+Potassium Chloride,Upper gastrointestinal bleeding,1,2007-04-01,OMOP,Potassium Chloride,HOI Upper GI #3
+Allopurinol,Aplastic anemia,1,2011-07-01,EU-ADR,Allopurinol,OMOP Aplastic Anemia 1
+Lithium Carbonate,Acute kidney injury,1,2009-06-01,EU-ADR,Lithium Carbonate,OMOP Acute Renal Failure 1
+Darbepoetin alfa,Acute myocardial infarction,1,2012-04-01,OMOP,darbepoetin alfa,OMOP Acute myocardial Infarction  1
+Primidone,Acute kidney injury,0,2008-12-01,OMOP,Primidone,OMOP Acute Renal Failure 1
+Estropipate,Acute myocardial infarction,1,2010-11-01,OMOP,estropipate,OMOP Acute myocardial Infarction  1
+Didanosine,Acute myocardial infarction,0,2008-01-01,OMOP,Didanosine,OMOP Acute myocardial Infarction  1
+Ketorolac,Acute myocardial infarction,1,2012-08-01,OMOP,Ketorolac,OMOP Acute myocardial Infarction  1
+Fluvoxamine,Cardiac valve disease,0,2008-03-01,EU-ADR,Fluvoxamine,Cardiac Valve Fibrosis #1
+Fluticasone,Acute liver injury,0,2011-04-01,OMOP,fluticasone,OMOP Acute Liver Failure 1
+Isoniazid,Acute liver injury,1,2012-03-01,OMOP,isoniazid,OMOP Acute Liver Failure 1
+Ferrous sulfate,Acute myocardial infarction,0,2011-07-01,EU-ADR,ferrous sulfate,OMOP Acute myocardial Infarction  1
+Ciprofloxacin,Acute kidney injury,1,2009-01-01,EU-ADR,Ciprofloxacin,OMOP Acute Renal Failure 1
+Ergotamine,Acute liver injury,0,2012-12-01,OMOP,Ergotamine,OMOP Acute Liver Failure 1
+Paromomycin,Acute liver injury,0,2009-05-01,OMOP,Paromomycin,OMOP Acute Liver Failure 1
+Zafirlukast,Acute kidney injury,0,2012-10-01,OMOP,zafirlukast,OMOP Acute Renal Failure 1
+Tetrahydrocannabinol,Acute liver injury,0,2008-02-01,OMOP,Tetrahydrocannabinol,OMOP Acute Liver Failure 1
+Scopolamine,Acute myocardial infarction,0,2012-06-01,OMOP,Scopolamine,OMOP Acute myocardial Infarction  1
+Orlistat,Acute liver injury,1,2012-12-01,OMOP,orlistat,OMOP Acute Liver Failure 1
+Lithium citrate,Acute liver injury,0,2013-08-01,OMOP,lithium citrate,OMOP Acute Liver Failure 1
+Paromomycin,Acute myocardial infarction,0,2007-05-01,OMOP,Paromomycin,OMOP Acute myocardial Infarction  1
+Imipramine,Acute myocardial infarction,1,2013-11-01,OMOP,Imipramine,OMOP Acute myocardial Infarction  1
+Almotriptan,Acute kidney injury,0,2009-08-01,OMOP,almotriptan,OMOP Acute Renal Failure 1
+Frovatriptan,Acute myocardial infarction,1,2011-05-01,OMOP,frovatriptan,OMOP Acute myocardial Infarction  1
+Propantheline,Acute liver injury,0,2010-07-01,OMOP,Propantheline,OMOP Acute Liver Failure 1
+Almotriptan,Acute myocardial infarction,1,2012-12-01,OMOP,almotriptan,OMOP Acute myocardial Infarction  1
+Carbamazepine,Acute liver injury,1,2007-10-01,EU-ADR+OMOP,Carbamazepine,OMOP Acute Liver Failure 1
+Methenamine,Acute myocardial infarction,0,2010-10-01,OMOP,Methenamine,OMOP Acute myocardial Infarction  1
+Sotalol,Neutropenia or agranulocytosis,0,2009-03-01,EU-ADR,Sotalol,Leukopenia Including Neutropenia and Agranulocytosis
+Phentermine,Upper gastrointestinal bleeding,0,2007-09-01,OMOP,Phentermine,HOI Upper GI #3
+Atorvastatin,Rhabdomyolysis,1,2009-06-01,EU-ADR,atorvastatin,Rhabdomyolysis #1
+Gatifloxacin,Acute liver injury,0,2009-04-01,OMOP,gatifloxacin,OMOP Acute Liver Failure 1
+Gemfibrozil,Acute myocardial infarction,0,2008-04-01,EU-ADR,Gemfibrozil,OMOP Acute myocardial Infarction  1
+Fenoprofen,Acute myocardial infarction,1,2012-04-01,OMOP,Fenoprofen,OMOP Acute myocardial Infarction  1
+Mometasone,Acute kidney injury,0,2011-03-01,EU-ADR,Mometasone,OMOP Acute Renal Failure 1
+Valacyclovir,Acute myocardial infarction,0,2009-12-01,EU-ADR,valacyclovir,OMOP Acute myocardial Infarction  1
+Methyldopa,Acute liver injury,1,2012-03-01,OMOP,Methyldopa,OMOP Acute Liver Failure 1
+Sodium phosphate,Acute myocardial infarction,0,2013-01-01,OMOP,"Sodium Phosphate, Monobasic",OMOP Acute myocardial Infarction  1
+Dicyclomine,Acute kidney injury,0,2013-06-01,OMOP,Dicyclomine,OMOP Acute Renal Failure 1
+Rizatriptan,Acute kidney injury,0,2010-01-01,OMOP,rizatriptan,OMOP Acute Renal Failure 1
+Ferrous gluconate,Acute myocardial infarction,0,2010-02-01,OMOP,ferrous gluconate,OMOP Acute myocardial Infarction  1
+Enalaprilat,Acute myocardial infarction,1,2009-05-01,OMOP,Enalaprilat,OMOP Acute myocardial Infarction  1
+Doxazosin,Rhabdomyolysis,0,2010-10-01,EU-ADR,Doxazosin,Rhabdomyolysis #1
+Metaxalone,Acute kidney injury,0,2009-11-01,OMOP,metaxalone,OMOP Acute Renal Failure 1
+Ramipril,Acute liver injury,1,2009-09-01,OMOP,Ramipril,OMOP Acute Liver Failure 1
+Fluticasone,Acute myocardial infarction,0,2011-04-01,OMOP,fluticasone,OMOP Acute myocardial Infarction  1
+Disulfiram,Acute kidney injury,0,2013-12-01,OMOP,Disulfiram,OMOP Acute Renal Failure 1
+Levodopa,Acute liver injury,0,2010-11-01,EU-ADR,Levodopa,OMOP Acute Liver Failure 1
+Desipramine,Acute myocardial infarction,1,2010-06-01,OMOP,Desipramine,OMOP Acute myocardial Infarction  1
+Propantheline,Upper gastrointestinal bleeding,0,2012-09-01,OMOP,Propantheline,HOI Upper GI #3
+Endopeptidases,Acute myocardial infarction,0,2009-09-01,OMOP,Endopeptidases,OMOP Acute myocardial Infarction  1
+Zafirlukast,Acute liver injury,1,2012-07-01,OMOP,zafirlukast,OMOP Acute Liver Failure 1
+Urea,Acute kidney injury,0,2008-03-01,OMOP,Urea,OMOP Acute Renal Failure 1
+Darifenacin,Upper gastrointestinal bleeding,0,2007-11-01,OMOP,darifenacin,HOI Upper GI #3
+Tolcapone,Acute liver injury,1,2013-09-01,OMOP,tolcapone,OMOP Acute Liver Failure 1
+Urea,Upper gastrointestinal bleeding,0,2009-11-01,OMOP,Urea,HOI Upper GI #3
+Tetrahydrocannabinol,Acute myocardial infarction,0,2011-04-01,OMOP,Tetrahydrocannabinol,OMOP Acute myocardial Infarction  1
+Thyroxine,Neutropenia or agranulocytosis,0,2010-06-01,EU-ADR,Thyroxine,Leukopenia Including Neutropenia and Agranulocytosis
+Lipase,Upper gastrointestinal bleeding,0,2013-11-01,OMOP,Lipase,HOI Upper GI #3
+Scopolamine,Upper gastrointestinal bleeding,0,2013-07-01,OMOP,Scopolamine,HOI Upper GI #3
+Amoxicillin,Acute myocardial infarction,0,2008-05-01,EU-ADR,Amoxicillin,OMOP Acute myocardial Infarction  1
+Nifedipine,Acute liver injury,1,2008-09-01,OMOP,Nifedipine,OMOP Acute Liver Failure 1
+Penicillamine,Acute liver injury,1,2012-06-01,OMOP,Penicillamine,OMOP Acute Liver Failure 1
+Zafirlukast,Acute myocardial infarction,0,2013-03-01,OMOP,zafirlukast,OMOP Acute myocardial Infarction  1
+Indomethacin,Upper gastrointestinal bleeding,1,2013-07-01,EU-ADR+OMOP,Indomethacin,HOI Upper GI #3
+Phentolamine,Upper gastrointestinal bleeding,0,2013-04-01,OMOP,Phentolamine,HOI Upper GI #3
+Endopeptidases,Upper gastrointestinal bleeding,0,2011-04-01,OMOP,Endopeptidases,HOI Upper GI #3
+Stavudine,Upper gastrointestinal bleeding,0,2011-07-01,OMOP,Stavudine,HOI Upper GI #3
+Cosyntropin,Acute kidney injury,0,2011-11-01,OMOP,Cosyntropin,OMOP Acute Renal Failure 1
+Oxybutynin,Acute myocardial infarction,0,2008-07-01,OMOP,oxybutynin,OMOP Acute myocardial Infarction  1
+Furosemide,Cardiac valve disease,0,2007-09-01,EU-ADR,Furosemide,Cardiac Valve Fibrosis #1
+Carbamazepine,Stevens-Johnson syndrome,1,2013-09-01,EU-ADR,Carbamazepine,Stevens-Johnson Syndrome #1
+Levofloxacin,Acute liver injury,1,2009-06-01,OMOP,Levofloxacin,OMOP Acute Liver Failure 1
+Sulfisoxazole,Acute liver injury,1,2009-08-01,OMOP,Sulfisoxazole,OMOP Acute Liver Failure 1
+Pravastatin,Rhabdomyolysis,1,2011-10-01,EU-ADR,Pravastatin,Rhabdomyolysis #1
+Ketorolac,Upper gastrointestinal bleeding,1,2007-04-01,OMOP,Ketorolac,HOI Upper GI #3
+Levonorgestrel,Acute myocardial infarction,1,2012-10-01,EU-ADR,Levonorgestrel,OMOP Acute myocardial Infarction  1
+Thiabendazole,Acute myocardial infarction,0,2008-10-01,OMOP,Thiabendazole,OMOP Acute myocardial Infarction  1
+Penicillin V,Acute myocardial infarction,0,2009-11-01,OMOP,Penicillin V,OMOP Acute myocardial Infarction  1
+Penicillin V,Upper gastrointestinal bleeding,0,2012-11-01,OMOP,Penicillin V,HOI Upper GI #3
+Celecoxib,Acute liver injury,1,2012-10-01,OMOP,celecoxib,OMOP Acute Liver Failure 1
+Penicillamine,Acute myocardial infarction,0,2009-08-01,OMOP,Penicillamine,OMOP Acute myocardial Infarction  1
+Darunavir,Acute liver injury,1,2013-03-01,OMOP,darunavir,OMOP Acute Liver Failure 1
+Salmeterol,Acute myocardial infarction,0,2007-05-01,OMOP,salmeterol,OMOP Acute myocardial Infarction  1
+Rifampin,Acute liver injury,1,2009-02-01,OMOP,Rifampin,OMOP Acute Liver Failure 1
+Chlorothiazide,Acute myocardial infarction,0,2009-09-01,OMOP,Chlorothiazide,OMOP Acute myocardial Infarction  1
+Benzocaine,Acute liver injury,0,2013-01-01,OMOP,Benzocaine,OMOP Acute Liver Failure 1
+Flavoxate,Acute kidney injury,0,2013-08-01,OMOP,Flavoxate,OMOP Acute Renal Failure 1
+Adenosine,Acute liver injury,0,2012-06-01,OMOP,Adenosine,OMOP Acute Liver Failure 1
+Etodolac,Acute myocardial infarction,1,2007-12-01,OMOP,Etodolac,OMOP Acute myocardial Infarction  1
+Penicillin V,Acute kidney injury,0,2013-05-01,OMOP,Penicillin V,OMOP Acute Renal Failure 1
+Entecavir,Acute kidney injury,0,2011-04-01,OMOP,entecavir,OMOP Acute Renal Failure 1
+Naproxen,Acute kidney injury,1,2008-12-01,OMOP,Naproxen,OMOP Acute Renal Failure 1
+Acyclovir,Acute kidney injury,1,2013-04-01,OMOP,Acyclovir,OMOP Acute Renal Failure 1
+Voriconazole,Acute liver injury,1,2008-09-01,OMOP,voriconazole,OMOP Acute Liver Failure 1
+Frovatriptan,Acute kidney injury,0,2013-11-01,OMOP,frovatriptan,OMOP Acute Renal Failure 1
+Lactulose,Upper gastrointestinal bleeding,0,2010-04-01,OMOP,Lactulose,HOI Upper GI #3
+Ipratropium,Stevens-Johnson syndrome,0,2012-04-01,EU-ADR,Ipratropium,Stevens-Johnson Syndrome #1
+Entecavir,Acute myocardial infarction,0,2012-05-01,OMOP,entecavir,OMOP Acute myocardial Infarction  1
+Etodolac,Acute liver injury,1,2008-09-01,OMOP,Etodolac,OMOP Acute Liver Failure 1
+Lipase,Acute kidney injury,0,2012-11-01,OMOP,Lipase,OMOP Acute Renal Failure 1
+Acetazolamide,Acute liver injury,1,2008-02-01,OMOP,Acetazolamide,OMOP Acute Liver Failure 1
+Mebendazole,Upper gastrointestinal bleeding,0,2010-11-01,OMOP,Mebendazole,HOI Upper GI #3
+Posaconazole,Acute liver injury,1,2012-09-01,OMOP,posaconazole,OMOP Acute Liver Failure 1
+Oxaprozin,Acute myocardial infarction,1,2007-03-01,OMOP,oxaprozin,OMOP Acute myocardial Infarction  1
+Acetazolamide,Acute myocardial infarction,0,2010-12-01,OMOP,Acetazolamide,OMOP Acute myocardial Infarction  1
+Ferrous sulfate,Acute kidney injury,0,2008-08-01,EU-ADR,ferrous sulfate,OMOP Acute Renal Failure 1
+Amylases,Acute liver injury,0,2013-10-01,OMOP,Amylases,OMOP Acute Liver Failure 1
+Methimazole,Acute myocardial infarction,0,2007-12-01,OMOP,Methimazole,OMOP Acute myocardial Infarction  1
+Chlorambucil,Upper gastrointestinal bleeding,0,2012-01-01,OMOP,Chlorambucil,HOI Upper GI #3
+Mefenamate,Acute kidney injury,1,2007-05-01,OMOP,Mefenamate,OMOP Acute Renal Failure 1
+Neostigmine,Upper gastrointestinal bleeding,0,2008-10-01,OMOP,Neostigmine,HOI Upper GI #3
+Ferrous gluconate,Acute liver injury,0,2009-11-01,OMOP,ferrous gluconate,OMOP Acute Liver Failure 1
+Busulfan,Acute liver injury,1,2013-04-01,OMOP,Busulfan,OMOP Acute Liver Failure 1
+Insulin human,Acute myocardial infarction,0,2008-05-01,EU-ADR,"Regular Insulin, Human",OMOP Acute myocardial Infarction  1
+Abacavir,Upper gastrointestinal bleeding,0,2008-09-01,OMOP,abacavir,HOI Upper GI #3
+Methocarbamol,Acute kidney injury,0,2009-07-01,OMOP,Methocarbamol,OMOP Acute Renal Failure 1
+Methimazole,Acute liver injury,1,2010-12-01,OMOP,Methimazole,OMOP Acute Liver Failure 1
+Ramelteon,Acute kidney injury,0,2008-03-01,OMOP,ramelteon,OMOP Acute Renal Failure 1
+Tipranavir,Acute myocardial infarction,0,2012-08-01,OMOP,tipranavir,OMOP Acute myocardial Infarction  1
+Desloratadine,Aplastic anemia,0,2010-09-01,EU-ADR,desloratadine,OMOP Aplastic Anemia 1
+Tolmetin,Acute myocardial infarction,1,2012-07-01,OMOP,Tolmetin,OMOP Acute myocardial Infarction  1
+Valdecoxib,Acute myocardial infarction,1,2007-07-01,EU-ADR,valdecoxib,OMOP Acute myocardial Infarction  1
+Neostigmine,Acute liver injury,0,2007-12-01,OMOP,Neostigmine,OMOP Acute Liver Failure 1
+Droperidol,Upper gastrointestinal bleeding,0,2010-11-01,OMOP,Droperidol,HOI Upper GI #3
+Bromfenac,Acute myocardial infarction,0,2013-01-01,OMOP,bromfenac,OMOP Acute myocardial Infarction  1
+Flavoxate,Acute liver injury,0,2013-02-01,OMOP,Flavoxate,OMOP Acute Liver Failure 1
+Propafenone,Stevens-Johnson syndrome,0,2007-09-01,EU-ADR,Propafenone,Stevens-Johnson Syndrome #1
+Efavirenz,Acute liver injury,1,2008-11-01,OMOP,efavirenz,OMOP Acute Liver Failure 1
+Naproxen,Acute liver injury,1,2011-09-01,OMOP,Naproxen,OMOP Acute Liver Failure 1
+Conjugated estrogens,Acute myocardial infarction,1,2010-09-01,OMOP,"Estrogens, Conjugated (USP)",OMOP Acute myocardial Infarction  1
+Ramelteon,Acute myocardial infarction,0,2013-01-01,OMOP,ramelteon,OMOP Acute myocardial Infarction  1
+Chlorambucil,Acute myocardial infarction,0,2010-06-01,OMOP,Chlorambucil,OMOP Acute myocardial Infarction  1
+Propylthiouracil,Acute liver injury,1,2013-01-01,OMOP,Propylthiouracil,OMOP Acute Liver Failure 1
+Lactulose,Acute myocardial infarction,0,2012-09-01,OMOP,Lactulose,OMOP Acute myocardial Infarction  1
+Nevirapine,Acute liver injury,1,2008-11-01,OMOP,Nevirapine,OMOP Acute Liver Failure 1
+Glimepiride,Rhabdomyolysis,0,2013-06-01,EU-ADR,glimepiride,Rhabdomyolysis #1
+Oxazepam,Anaphylaxis,0,2008-03-01,EU-ADR,Oxazepam,Anaphylaxis #1
+Ibuprofen,Upper gastrointestinal bleeding,1,2013-08-01,EU-ADR+OMOP,Ibuprofen,HOI Upper GI #3
+Tetrahydrocannabinol,Upper gastrointestinal bleeding,0,2012-04-01,OMOP,Tetrahydrocannabinol,HOI Upper GI #3
+Enalaprilat,Acute liver injury,1,2007-09-01,OMOP,Enalaprilat,OMOP Acute Liver Failure 1
+Trovafloxacin,Acute liver injury,1,2009-07-01,OMOP,trovafloxacin,OMOP Acute Liver Failure 1
+Sulfasalazine,Acute myocardial infarction,0,2007-11-01,OMOP,Sulfasalazine,OMOP Acute myocardial Infarction  1
+Nortriptyline,Acute myocardial infarction,1,2012-02-01,OMOP,Nortriptyline,OMOP Acute myocardial Infarction  1
+Thiothixene,Upper gastrointestinal bleeding,0,2011-07-01,OMOP,Thiothixene,HOI Upper GI #3
+Fexofenadine,Acute kidney injury,0,2012-10-01,EU-ADR,fexofenadine,OMOP Acute Renal Failure 1
+Dacarbazine,Acute liver injury,1,2008-11-01,OMOP,Dacarbazine,OMOP Acute Liver Failure 1
+Ketotifen,Acute liver injury,0,2012-09-01,OMOP,Ketotifen,OMOP Acute Liver Failure 1
+Methenamine,Acute kidney injury,0,2010-10-01,OMOP,Methenamine,OMOP Acute Renal Failure 1
+Terazosin,Acute liver injury,0,2012-01-01,EU-ADR,Terazosin,OMOP Acute Liver Failure 1
+Clonidine,Anaphylaxis,0,2012-05-01,EU-ADR,Clonidine,Anaphylaxis #1
+Quinapril,Acute liver injury,1,2012-03-01,OMOP,quinapril,OMOP Acute Liver Failure 1
+Salmeterol,Upper gastrointestinal bleeding,0,2007-10-01,OMOP,salmeterol,HOI Upper GI #3
+Darbepoetin alfa,Acute kidney injury,0,2008-09-01,OMOP,darbepoetin alfa,OMOP Acute Renal Failure 1
+Zolmitriptan,Acute myocardial infarction,1,2010-01-01,OMOP,zolmitriptan,OMOP Acute myocardial Infarction  1
+Gatifloxacin,Acute myocardial infarction,0,2011-10-01,OMOP,gatifloxacin,OMOP Acute myocardial Infarction  1
+Diflunisal,Upper gastrointestinal bleeding,1,2007-10-01,OMOP,Diflunisal,HOI Upper GI #3
+Candesartan,Acute kidney injury,1,2013-03-01,OMOP,candesartan,OMOP Acute Renal Failure 1
+Acetaminophen,Acute kidney injury,1,2007-11-01,EU-ADR,Acetaminophen,OMOP Acute Renal Failure 1
+Allopurinol,Stevens-Johnson syndrome,1,2007-10-01,EU-ADR,Allopurinol,Stevens-Johnson Syndrome #1
+Lamotrigine,Acute liver injury,1,2009-11-01,OMOP,lamotrigine,OMOP Acute Liver Failure 1
+Rofecoxib,Acute myocardial infarction,1,2008-02-01,EU-ADR,rofecoxib,OMOP Acute myocardial Infarction  1
+Diltiazem,Acute liver injury,1,2007-09-01,OMOP,Diltiazem,OMOP Acute Liver Failure 1
+Ergotamine,Upper gastrointestinal bleeding,0,2010-01-01,OMOP,Ergotamine,HOI Upper GI #3
+Salsalate,Acute myocardial infarction,1,2011-10-01,OMOP,Salsalate,OMOP Acute myocardial Infarction  1
+Ketotifen,Acute myocardial infarction,0,2010-12-01,OMOP,Ketotifen,OMOP Acute myocardial Infarction  1
+Isosorbide,Neutropenia or agranulocytosis,0,2010-05-01,EU-ADR,Isosorbide,Leukopenia Including Neutropenia and Agranulocytosis
+Griseofulvin,Upper gastrointestinal bleeding,0,2013-02-01,OMOP,Griseofulvin,HOI Upper GI #3
+Temazepam,Acute kidney injury,0,2008-08-01,OMOP,Temazepam,OMOP Acute Renal Failure 1
+Paromomycin,Acute kidney injury,0,2009-02-01,OMOP,Paromomycin,OMOP Acute Renal Failure 1
+Moexipril,Acute myocardial infarction,1,2007-12-01,OMOP,moexipril,OMOP Acute myocardial Infarction  1
+Amylases,Upper gastrointestinal bleeding,0,2007-09-01,OMOP,Amylases,HOI Upper GI #3
+Flutamide,Acute myocardial infarction,0,2013-01-01,OMOP,Flutamide,OMOP Acute myocardial Infarction  1
+Gatifloxacin,Acute kidney injury,0,2007-10-01,OMOP,gatifloxacin,OMOP Acute Renal Failure 1
+Dicyclomine,Upper gastrointestinal bleeding,0,2011-12-01,OMOP,Dicyclomine,HOI Upper GI #3
+Ibuprofen,Acute kidney injury,1,2007-11-01,EU-ADR+OMOP,Ibuprofen,OMOP Acute Renal Failure 1
+Interferon beta-1a,Acute liver injury,1,2008-04-01,OMOP,Interferon beta-1a,OMOP Acute Liver Failure 1
+Erythromycin,Acute liver injury,1,2008-07-01,OMOP,Erythromycin,OMOP Acute Liver Failure 1
+Tinidazole,Acute myocardial infarction,0,2011-10-01,OMOP,Tinidazole,OMOP Acute myocardial Infarction  1
+Tetrahydrocannabinol,Acute kidney injury,0,2009-06-01,OMOP,Tetrahydrocannabinol,OMOP Acute Renal Failure 1
+Ibuprofen,Acute liver injury,1,2009-04-01,OMOP,Ibuprofen,OMOP Acute Liver Failure 1
+Flurbiprofen,Upper gastrointestinal bleeding,1,2014-01-01,OMOP,Flurbiprofen,HOI Upper GI #3
+Propantheline,Acute myocardial infarction,0,2012-08-01,OMOP,Propantheline,OMOP Acute myocardial Infarction  1
+Escitalopram,Upper gastrointestinal bleeding,1,2011-09-01,OMOP,Escitalopram,HOI Upper GI #3
+Nabumetone,Acute myocardial infarction,1,2009-03-01,OMOP,nabumetone,OMOP Acute myocardial Infarction  1
+Phentolamine,Acute kidney injury,0,2010-11-01,OMOP,Phentolamine,OMOP Acute Renal Failure 1
+Epoetin Alfa,Upper gastrointestinal bleeding,0,2011-11-01,OMOP,Epoetin Alfa,HOI Upper GI #3
+Benzonatate,Acute liver injury,0,2011-07-01,OMOP,benzonatate,OMOP Acute Liver Failure 1
+Itraconazole,Acute liver injury,1,2007-12-01,OMOP,Itraconazole,OMOP Acute Liver Failure 1
+Bosentan,Acute liver injury,1,2013-03-01,OMOP,bosentan,OMOP Acute Liver Failure 1
+Captopril,Neutropenia or agranulocytosis,1,2012-12-01,EU-ADR,Captopril,Leukopenia Including Neutropenia and Agranulocytosis
+Tipranavir,Acute liver injury,1,2010-08-01,OMOP,tipranavir,OMOP Acute Liver Failure 1
+Nevirapine,Upper gastrointestinal bleeding,0,2007-05-01,OMOP,Nevirapine,HOI Upper GI #3
+Thioguanine,Acute liver injury,1,2012-07-01,OMOP,Thioguanine,OMOP Acute Liver Failure 1
+Norfloxacin,Acute liver injury,1,2008-08-01,OMOP,Norfloxacin,OMOP Acute Liver Failure 1
+Benzocaine,Acute kidney injury,0,2007-07-01,OMOP,Benzocaine,OMOP Acute Renal Failure 1
+Oxaprozin,Upper gastrointestinal bleeding,1,2014-01-01,OMOP,oxaprozin,HOI Upper GI #3
+Orlistat,Acute kidney injury,0,2008-09-01,OMOP,orlistat,OMOP Acute Renal Failure 1
+Miconazole,Acute liver injury,0,2013-08-01,OMOP,Miconazole,OMOP Acute Liver Failure 1
+Endopeptidases,Acute liver injury,0,2008-06-01,OMOP,Endopeptidases,OMOP Acute Liver Failure 1
+Etodolac,Acute kidney injury,1,2009-07-01,OMOP,Etodolac,OMOP Acute Renal Failure 1
+Disulfiram,Upper gastrointestinal bleeding,0,2011-11-01,OMOP,Disulfiram,HOI Upper GI #3
+Paromomycin,Upper gastrointestinal bleeding,0,2009-10-01,OMOP,Paromomycin,HOI Upper GI #3
+Phentermine,Acute kidney injury,0,2011-07-01,OMOP,Phentermine,OMOP Acute Renal Failure 1
+Sumatriptan,Acute myocardial infarction,1,2008-05-01,EU-ADR+OMOP,Sumatriptan,OMOP Acute myocardial Infarction  1
+Dipyridamole,Acute myocardial infarction,1,2010-05-01,OMOP,Dipyridamole,OMOP Acute myocardial Infarction  1
+Temazepam,Upper gastrointestinal bleeding,0,2008-07-01,OMOP,Temazepam,HOI Upper GI #3
+Adenosine,Upper gastrointestinal bleeding,0,2009-05-01,OMOP,Adenosine,HOI Upper GI #3
+Methotrexate,Acute liver injury,1,2010-09-01,OMOP,Methotrexate,OMOP Acute Liver Failure 1
+Bromocriptine,Acute myocardial infarction,1,2008-03-01,OMOP,Bromocriptine,OMOP Acute myocardial Infarction  1
+Indomethacin,Acute liver injury,1,2009-10-01,OMOP,Indomethacin,OMOP Acute Liver Failure 1
+Vitamin A,Acute myocardial infarction,0,2009-11-01,OMOP,Vitamin A,OMOP Acute myocardial Infarction  1
+Eletriptan,Acute myocardial infarction,1,2008-04-01,OMOP,eletriptan,OMOP Acute myocardial Infarction  1
+Amlodipine,Acute myocardial infarction,1,2011-08-01,OMOP,Amlodipine,OMOP Acute myocardial Infarction  1
+Cyclosporine,Acute liver injury,1,2012-07-01,OMOP,Cyclosporine,OMOP Acute Liver Failure 1
+Epoetin Alfa,Acute myocardial infarction,1,2008-11-01,OMOP,Epoetin Alfa,OMOP Acute myocardial Infarction  1
+Trandolapril,Acute liver injury,1,2008-04-01,OMOP,trandolapril,OMOP Acute Liver Failure 1
+Penicillin V,Acute liver injury,0,2010-07-01,OMOP,Penicillin V,OMOP Acute Liver Failure 1
+Lactulose,Acute liver injury,0,2007-05-01,OMOP,Lactulose,OMOP Acute Liver Failure 1
+Vitamin A,Upper gastrointestinal bleeding,0,2011-05-01,OMOP,Vitamin A,HOI Upper GI #3
+Nabumetone,Upper gastrointestinal bleeding,1,2012-03-01,OMOP,nabumetone,HOI Upper GI #3
+Endopeptidases,Acute kidney injury,0,2010-02-01,OMOP,Endopeptidases,OMOP Acute Renal Failure 1
+Atorvastatin,Neutropenia or agranulocytosis,0,2007-08-01,EU-ADR,atorvastatin,Leukopenia Including Neutropenia and Agranulocytosis
+Tinidazole,Upper gastrointestinal bleeding,0,2007-04-01,OMOP,Tinidazole,HOI Upper GI #3
+Acarbose,Upper gastrointestinal bleeding,0,2007-08-01,OMOP,Acarbose,HOI Upper GI #3
+Almotriptan,Acute liver injury,0,2008-01-01,OMOP,almotriptan,OMOP Acute Liver Failure 1
+Ketoprofen,Upper gastrointestinal bleeding,1,2009-11-01,OMOP,Ketoprofen,HOI Upper GI #3
+Scopolamine,Acute liver injury,0,2013-08-01,OMOP,Scopolamine,OMOP Acute Liver Failure 1
+Zalcitabine,Acute liver injury,1,2012-05-01,OMOP,Zalcitabine,OMOP Acute Liver Failure 1
+Prochlorperazine,Acute myocardial infarction,0,2008-05-01,OMOP,Prochlorperazine,OMOP Acute myocardial Infarction  1
+Fenoprofen,Acute kidney injury,1,2007-03-01,OMOP,Fenoprofen,OMOP Acute Renal Failure 1
+Ketotifen,Acute kidney injury,0,2009-04-01,OMOP,Ketotifen,OMOP Acute Renal Failure 1
+Lithium citrate,Acute myocardial infarction,0,2009-02-01,OMOP,lithium citrate,OMOP Acute myocardial Infarction  1
+Temazepam,Acute myocardial infarction,0,2009-10-01,OMOP,Temazepam,OMOP Acute myocardial Infarction  1
+Fenoprofen,Upper gastrointestinal bleeding,1,2013-05-01,OMOP,Fenoprofen,HOI Upper GI #3
+Tolmetin,Upper gastrointestinal bleeding,1,2007-10-01,OMOP,Tolmetin,HOI Upper GI #3
+Oxybutynin,Acute liver injury,0,2012-09-01,OMOP,oxybutynin,OMOP Acute Liver Failure 1
+Nefazodone,Acute liver injury,1,2008-01-01,OMOP,nefazodone,OMOP Acute Liver Failure 1
+Lamivudine,Upper gastrointestinal bleeding,0,2008-01-01,OMOP,Lamivudine,HOI Upper GI #3
+Adenosine,Acute kidney injury,0,2007-09-01,OMOP,Adenosine,OMOP Acute Renal Failure 1
+Mirtazapine,Anaphylaxis,0,2014-01-01,EU-ADR,Mirtazapine,Anaphylaxis #1
+Ciprofloxacin,Acute liver injury,1,2009-09-01,OMOP,Ciprofloxacin,OMOP Acute Liver Failure 1
+Mebendazole,Acute kidney injury,0,2012-08-01,OMOP,Mebendazole,OMOP Acute Renal Failure 1
+Darunavir,Acute kidney injury,0,2013-01-01,OMOP,darunavir,OMOP Acute Renal Failure 1
+Prilocaine,Acute kidney injury,0,2013-07-01,OMOP,Prilocaine,OMOP Acute Renal Failure 1
+Salmeterol,Acute liver injury,0,2013-01-01,OMOP,salmeterol,OMOP Acute Liver Failure 1
+Sucralfate,Upper gastrointestinal bleeding,0,2011-10-01,OMOP,Sucralfate,HOI Upper GI #3
+Hydrochlorothiazide,Acute kidney injury,1,2012-10-01,OMOP,Hydrochlorothiazide,OMOP Acute Renal Failure 1
+Meloxicam,Acute kidney injury,1,2010-01-01,OMOP,meloxicam,OMOP Acute Renal Failure 1
+Pioglitazone,Upper gastrointestinal bleeding,0,2011-07-01,OMOP,pioglitazone,HOI Upper GI #3
+Valproate,Neutropenia or agranulocytosis,1,2008-06-01,EU-ADR,Valproate,Leukopenia Including Neutropenia and Agranulocytosis
+Hyoscyamine,Acute myocardial infarction,0,2013-08-01,OMOP,Hyoscyamine,OMOP Acute myocardial Infarction  1
+Piroxicam,Upper gastrointestinal bleeding,1,2008-09-01,OMOP,Piroxicam,HOI Upper GI #3
+Estradiol,Acute myocardial infarction,1,2012-12-01,OMOP,Estradiol,OMOP Acute myocardial Infarction  1
+Metaxalone,Acute myocardial infarction,0,2009-02-01,OMOP,metaxalone,OMOP Acute myocardial Infarction  1
+Benzonatate,Acute kidney injury,0,2010-03-01,OMOP,benzonatate,OMOP Acute Renal Failure 1
+Imipramine,Acute kidney injury,0,2008-09-01,OMOP,Imipramine,OMOP Acute Renal Failure 1
+Timolol,Rhabdomyolysis,0,2010-09-01,EU-ADR,Timolol,Rhabdomyolysis #1
+Naratriptan,Acute myocardial infarction,1,2010-08-01,OMOP,naratriptan,OMOP Acute myocardial Infarction  1
+Griseofulvin,Acute liver injury,0,2007-02-01,OMOP,Griseofulvin,OMOP Acute Liver Failure 1
+Loratadine,Upper gastrointestinal bleeding,0,2009-03-01,OMOP,Loratadine,HOI Upper GI #3
+Doxazosin,Anaphylaxis,0,2011-03-01,EU-ADR,Doxazosin,Anaphylaxis #1
+Gemcitabine,Acute liver injury,1,2008-10-01,OMOP,gemcitabine,OMOP Acute Liver Failure 1
+Ferrous gluconate,Acute kidney injury,0,2009-01-01,OMOP,ferrous gluconate,OMOP Acute Renal Failure 1
+Oxaprozin,Acute kidney injury,1,2008-06-01,OMOP,oxaprozin,OMOP Acute Renal Failure 1
+Pemoline,Upper gastrointestinal bleeding,0,2010-03-01,OMOP,Pemoline,HOI Upper GI #3
+Heparin,Upper gastrointestinal bleeding,1,2008-09-01,EU-ADR,Heparin,HOI Upper GI #3
+Bromfenac,Acute kidney injury,0,2010-05-01,OMOP,bromfenac,OMOP Acute Renal Failure 1
+Miconazole,Acute kidney injury,0,2013-09-01,OMOP,Miconazole,OMOP Acute Renal Failure 1
+Acetaminophen,Anaphylaxis,1,2012-10-01,EU-ADR,Acetaminophen,Anaphylaxis #1
+Loratadine,Acute myocardial infarction,0,2009-07-01,OMOP,Loratadine,OMOP Acute myocardial Infarction  1
+Orlistat,Upper gastrointestinal bleeding,0,2012-12-01,OMOP,orlistat,HOI Upper GI #3
+Clindamycin,Upper gastrointestinal bleeding,1,2012-09-01,OMOP,Clindamycin,HOI Upper GI #3
+Abacavir,Acute liver injury,1,2010-07-01,OMOP,abacavir,OMOP Acute Liver Failure 1
+Thyroxine,Acute kidney injury,0,2009-03-01,EU-ADR,Thyroxine,OMOP Acute Renal Failure 1
+Sodium phosphate,Acute kidney injury,0,2012-08-01,OMOP,"Sodium Phosphate, Monobasic",OMOP Acute Renal Failure 1
+Simethicone,Acute kidney injury,0,2009-03-01,OMOP,Simethicone,OMOP Acute Renal Failure 1
+Ticlopidine,Neutropenia or agranulocytosis,1,2010-12-01,EU-ADR,Ticlopidine,Leukopenia Including Neutropenia and Agranulocytosis
+Chlorothiazide,Acute kidney injury,1,2010-04-01,OMOP,Chlorothiazide,OMOP Acute Renal Failure 1
+Flutamide,Acute kidney injury,0,2007-08-01,OMOP,Flutamide,OMOP Acute Renal Failure 1
+Sodium phosphate,Acute liver injury,0,2009-11-01,OMOP,"Sodium Phosphate, Monobasic",OMOP Acute Liver Failure 1
+Ketoprofen,Acute myocardial infarction,1,2010-09-01,OMOP,Ketoprofen,OMOP Acute myocardial Infarction  1
+Bortezomib,Acute liver injury,1,2008-05-01,OMOP,bortezomib,OMOP Acute Liver Failure 1
+Ramelteon,Upper gastrointestinal bleeding,0,2007-09-01,OMOP,ramelteon,HOI Upper GI #3
+Posaconazole,Acute myocardial infarction,0,2012-07-01,OMOP,posaconazole,OMOP Acute myocardial Infarction  1
+Ciprofloxacin,Anaphylaxis,1,2007-12-01,EU-ADR,Ciprofloxacin,Anaphylaxis #1
+Amoxicillin,Acute liver injury,1,2013-02-01,EU-ADR,Amoxicillin,OMOP Acute Liver Failure 1
+Sucralfate,Acute liver injury,0,2008-05-01,OMOP,Sucralfate,OMOP Acute Liver Failure 1
+Gemifloxacin,Acute liver injury,1,2010-09-01,OMOP,gemifloxacin,OMOP Acute Liver Failure 1
+Prednisolone,Upper gastrointestinal bleeding,1,2009-01-01,EU-ADR,prednisolone,HOI Upper GI #3
+Diflunisal,Acute kidney injury,1,2009-12-01,OMOP,Diflunisal,OMOP Acute Renal Failure 1
+Sulindac,Upper gastrointestinal bleeding,1,2010-04-01,OMOP,Sulindac,HOI Upper GI #3
+Irbesartan,Aplastic anemia,0,2012-01-01,EU-ADR,irbesartan,OMOP Aplastic Anemia 1
+Chlorazepate,Upper gastrointestinal bleeding,0,2010-12-01,OMOP,Chlorazepate,HOI Upper GI #3
+Amoxicillin,Anaphylaxis,1,2009-06-01,EU-ADR,Amoxicillin,Anaphylaxis #1
+Hyoscyamine,Upper gastrointestinal bleeding,0,2007-05-01,OMOP,Hyoscyamine,HOI Upper GI #3
+Formoterol,Acute liver injury,0,2012-03-01,EU-ADR,formoterol,OMOP Acute Liver Failure 1

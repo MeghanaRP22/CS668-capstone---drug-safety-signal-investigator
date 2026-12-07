@@ -1,0 +1,462 @@
+{
+  "drug": "amphetamine",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20120531",
+  "stats": {
+    "a": 1,
+    "b": 667,
+    "c": 3807,
+    "d": 2923812,
+    "prr": 1.1512117608754124,
+    "ror": 1.1514384651645808,
+    "ror_low": 0.1619100635975019,
+    "ror_high": 8.188561659492928,
+    "chi2": 0.019882316977458403,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1",
+      "kind": "label",
+      "summary": "Label in force on 20120531 (published 20070119): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20070119",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:72ddd1c9-ddbd-4c95-acd9-003189a353a3:v1"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:amphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "1 FAERS reports of amphetamine + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20120531; PRR 1.15, ROR 1.15 (95% CI 0.16-8.19), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 1,
+        "b": 667,
+        "c": 3807,
+        "d": 2923812,
+        "evidence_id": "FAERS:amphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+        "stats": {
+          "a": 1,
+          "b": 667,
+          "c": 3807,
+          "d": 2923812,
+          "prr": 1.1512117608754124,
+          "ror": 1.1514384651645808,
+          "ror_low": 0.1619100635975019,
+          "ror_high": 8.188561659492928,
+          "chi2": 0.019882316977458403,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:amphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of amphetamine + event up to 20120531 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:amphetamine|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:amphetamine|20120531",
+      "kind": "faers",
+      "summary": "Most reported events for amphetamine by 20120531: COMPLETED SUICIDE (88), TOXICITY TO VARIOUS AGENTS (52), PAIN (43), DEPRESSION (42), ANXIETY (41)",
+      "added_by": "data",
+      "data": {
+        "drug": "amphetamine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 88
+          },
+          {
+            "event": "TOXICITY TO VARIOUS AGENTS",
+            "reports": 52
+          },
+          {
+            "event": "PAIN",
+            "reports": 43
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 42
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 41
+          },
+          {
+            "event": "CARDIAC ARREST",
+            "reports": 38
+          },
+          {
+            "event": "DRUG TOXICITY",
+            "reports": 36
+          },
+          {
+            "event": "RESPIRATORY ARREST",
+            "reports": 36
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 35
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 34
+          },
+          {
+            "event": "OVERDOSE",
+            "reports": 34
+          },
+          {
+            "event": "DRUG ABUSE",
+            "reports": 32
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 31
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 31
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 30
+          },
+          {
+            "event": "INJURY",
+            "reports": 28
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 27
+          },
+          {
+            "event": "INTENTIONAL DRUG MISUSE",
+            "reports": 27
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 25
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 24
+          }
+        ],
+        "evidence_id": "FAERS-TOP:amphetamine|20120531"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:1676171",
+      "kind": "literature",
+      "summary": "Effects of 3,4-methylenedioxymethamphetamine on autonomic thermoregulatory responses of the rat. (Pharmacology, biochemistry, and behavior, 1991)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1676171",
+        "title": "Effects of 3,4-methylenedioxymethamphetamine on autonomic thermoregulatory responses of the rat.",
+        "abstract": "3,4-Methylenedioxymethamphetamine (MDMA), a substituted amphetamine analogue which stimulates serotonin release in the CNS, has been shown to induce near lethal elevations in core temperature in the rat. To characterize the effects of MDMA on temperature regulation, we measured metabolic rate (MR), evaporative water loss (EWL), motor activity (MA), and colonic temperature (Tc) in male, Long-Evans rats at 60 min following 30 mg/kg (SC) MDMA or saline at ambient temperature (Ta) of 10, 20 and 30 degrees C. MDMA caused an elevation in MR at Ta's of 20 and 30 degrees C but had no effect at 10 degrees C. At a Ta of 30 degrees C, MR of the MDMA group was double that of the saline group. EWL was elevated by MDMA, an effect which was potentiated with increasing Ta. MDMA also elicited an increase in MA at all three Ta's. MDMA led to a 3.2 degrees C increase in Tc at 30 degrees C, no change in Tc at 20 degrees C, and a 2.0 degrees C decrease in Tc at 10 degrees C. A second study found that treatment with 20 mg/kg MDMA failed to elicit an increase in blood flow to the tail in spite of a hyperthermic core temperature of 41.4 degrees C. Preliminary studies using radiotelemetry methodology suggested that MDMA lethality is preceded by precipitous elevations in heart rate and core temperature. The data suggest that, at relatively warm Ta's. MDMA-induced stimulation of serotonergic pathways causes an elevation in MR and peripheral vasoconstriction, thus producing life-threatening elevations in Tc.(ABSTRACT TRUNCATED AT 250 WORDS)",
+        "journal": "Pharmacology, biochemistry, and behavior",
+        "year": "1991",
+        "evidence_id": "PMID:1676171"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:16255671",
+      "kind": "literature",
+      "summary": "The potential adverse effects of habitual use of Catha edulis (khat). (Expert opinion on drug safety, 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16255671",
+        "title": "The potential adverse effects of habitual use of Catha edulis (khat).",
+        "abstract": "The habit of Catha edulis Forsk (khat) chewing has prevailed for centuries among populations in the horn of Africa and the Arabian peninsula. Fresh leaves of Catha edulis are customarily chewed to attain a state of stimulation. The fact that cathinone has a closer structural similarity with amphetamine, and both share common pharmacodynamic features, led to the conclusion that cathinone is the most important active ingredient of Catha edulis, which causes the major pharmacological effects. Problems associated with repeated consumption of Catha edulis leaves are becoming evident. Literature surveys and clinical diagnostic studies revealed an association with prevalence of psychiatric morbidity. Repeated intermittent oral administration of Catha edulis to laboratory animals lead to development and expression of locomotor sensitisation. Catha edulis also leads to several peripheral effects that include increases in blood pressure and has been associated with the increased incidence of acute coronary vasospasm and myocardial infarction. Catha edulis also accounts for a number of gastrointestinal tract problems, oesophagitis, gastritis and delay intestinal absorption, as well as the development of oral keratotic white lesions at the site of chewing. Administration of Catha edulis extracts showed a deranged systemic capacity to handle oxidative radicals and induces cytotoxic effects in cells of liver and kidney, as well as induction of cell death in various human leukaemia cell lines and in peripheral human blood leukocytes.",
+        "journal": "Expert opinion on drug safety",
+        "year": "2005",
+        "evidence_id": "PMID:16255671"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:18690515",
+      "kind": "literature",
+      "summary": "Drug abuse and intracranial hemorrhage. (Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18690515",
+        "title": "Drug abuse and intracranial hemorrhage.",
+        "abstract": "The rate of strokes among amphetamine and cocaine abusers is increasing. The exact mechanism remains unclear. Many factors could be involved including vasospasm, cerebral vasculitis, enhanced platelet aggregation, cardioembolism, and hypertensive surges. Around 40% of patients have pre-existing lesions (aneurysms, artero-venous malformations). Cerebral angiographic examination is recommended in cases of cocaine-related intracerebral hemorrhage, especially if the hemorrhage is lobar or intraventricular.",
+        "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+        "year": "2008",
+        "evidence_id": "PMID:18690515"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:11307870",
+      "kind": "literature",
+      "summary": "Anorectic drugs and pulmonary hypertension from the bedside to the bench. (The American journal of the medical sciences, 2001)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "11307870",
+        "title": "Anorectic drugs and pulmonary hypertension from the bedside to the bench.",
+        "abstract": "Anorectic drugs have been used for more than 30 years as an aid in weight reduction for obese persons. The use of aminorex, an amphetamine analog that increases norepinephrine levels in the central nervous system, led to an epidemic of primary pulmonary hypertension (PPH) in Europe in the late 1960s and early 1970s. The use of fenfluramine and later dexfenfluramine [drugs that inhibit 5-hydroxytryptamine (5-HT) release and reuptake and increases 5-HT and thus 5-HT secretion in the brain] was associated with a second epidemic of PPH. All of these drugs have been voluntarily withdrawn from the market. The pathogenesis of PPH in patients treated with these agents is uncertain, but recent evidence suggests that potassium channel abnormalities and vasoactive and proliferative properties of 5-HT may play a role. There is increasing experimental evidence suggesting that aminorex, fenfluramine and dexfenfluramine inhibit 4-aminopyridine-sensitive currents in potassium channels resulting in vasoconstriction in pulmonary resistance vessels and perhaps smooth muscle cell proliferation. 5-HT causes pulmonary artery vasoconstriction and smooth muscle cell proliferation. Its levels are known to be high in those with fenfluramine-induced PPH. However, a firm cause-and-effect relationship has not yet been established. One potentially beneficial effect of the epidemics of anorectic-related PPH is that it may have provided important insights into the causes of PPH unrelated to anorectic agents.",
+        "journal": "The American journal of the medical sciences",
+        "year": "2001",
+        "evidence_id": "PMID:11307870"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:18172538",
+      "kind": "literature",
+      "summary": "Right coronary artery distribution of myocardial bridging: an unusual case presenting with ST-Elevation myocardial infarction. (Texas Heart Institute journal, 2007)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18172538",
+        "title": "Right coronary artery distribution of myocardial bridging: an unusual case presenting with ST-Elevation myocardial infarction.",
+        "abstract": "Myocardial bridging has been observed to provoke symptoms in association with strenuous physical activity and hypertrophic cardiomyopathy; more recently, bridging has been thought to cause coronary vasospasm. Autopsy findings tend to reveal higher incidences of bridging than do angiography series, but both show an almost uniform predilection for left coronary artery distribution--especially in regard to bridging that manifests itself clinically. Herein, we report an unusual case of myocardial bridging with right coronary artery distribution and important clinical implications for physicians' management of similar cases in the future.",
+        "journal": "Texas Heart Institute journal",
+        "year": "2007",
+        "evidence_id": "PMID:18172538"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "PERIPHERAL VASCULAR DISORDER was not on the label in force on 2012-05-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1 report, ROR 1.15 (95% CI 0.16-8.19) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-05-31, 2 paper(s) reported peripheral vascular disorder as a possible side effect of amphetamine: \"Effects of 3,4-methylenedioxymethamphetamine on autonomic thermoregulatory responses of the rat.\" (1991) [E5]; and \"Drug abuse and intracranial hemorrhage.\" (2008) [E7].",
+      "evidence_ids": [
+        "E5",
+        "E7"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 1 report, ROR 1.15 (95% CI 0.16-8.19), and reports were too few to judge in recent years [E2][E3]. By 2012-05-31, 2 paper(s) reported peripheral vascular disorder as a possible side effect of amphetamine: \"Effects of 3,4-methylenedoxymethamphetamine on autonomic thermoregulatory responses of the rat.\" (1991) [E5]; and \"Drug abuse and intracranial hemorrhage.\" (2008) [E7].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "amphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "amphetamine",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

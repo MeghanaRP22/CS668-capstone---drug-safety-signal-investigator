@@ -1,0 +1,358 @@
+{
+  "drug": "anastrozole",
+  "event": "hypercalcemia",
+  "event_terms": [
+    "BLOOD CALCIUM INCREASED",
+    "HYPERCALCAEMIA"
+  ],
+  "as_of": "20120430",
+  "stats": {
+    "a": 28,
+    "b": 8778,
+    "c": 3886,
+    "d": 2861617,
+    "prr": 2.344646756895856,
+    "ror": 2.3489359012559707,
+    "ror_low": 1.61871917014977,
+    "ror_high": 3.4085590446789475,
+    "chi2": 21.466972118368552,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (9 -> 7 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2",
+      "kind": "label",
+      "summary": "Label in force on 20120430 (published 20090623): BLOOD CALCIUM INCREASED NOT on the label; HYPERCALCAEMIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20120430",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20090623",
+        "terms": [
+          {
+            "term": "BLOOD CALCIUM INCREASED",
+            "on_label": false
+          },
+          {
+            "term": "HYPERCALCAEMIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:acbfaaa9-503c-4691-9828-76a7146ed6de:v2"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:anastrozole|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20120430",
+      "kind": "faers",
+      "summary": "28 FAERS reports of anastrozole + BLOOD CALCIUM INCREASED/HYPERCALCAEMIA by 20120430; PRR 2.34, ROR 2.35 (95% CI 1.62-3.41), chi-square 21.5",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20120430",
+        "clamped": false,
+        "a": 28,
+        "b": 8778,
+        "c": 3886,
+        "d": 2861617,
+        "evidence_id": "FAERS:anastrozole|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20120430",
+        "stats": {
+          "a": 28,
+          "b": 8778,
+          "c": 3886,
+          "d": 2861617,
+          "prr": 2.344646756895856,
+          "ror": 2.3489359012559707,
+          "ror_low": 1.61871917014977,
+          "ror_high": 3.4085590446789475,
+          "chi2": 21.466972118368552,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:anastrozole|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20120430",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of anastrozole + event up to 20120430 (last years: 2009: 6, 2010: 3, 2011: 6, 2012: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20120430",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 4
+          },
+          {
+            "year": 2007,
+            "reports": 4
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 3
+          },
+          {
+            "year": 2011,
+            "reports": 6
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:anastrozole|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20120430"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:anastrozole|20120430",
+      "kind": "faers",
+      "summary": "Most reported events for anastrozole by 20120430: ARTHRALGIA (1094), HOT FLUSH (664), FATIGUE (485), NAUSEA (443), PAIN IN EXTREMITY (426)",
+      "added_by": "data",
+      "data": {
+        "drug": "anastrozole",
+        "as_of_used": "20120430",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "ARTHRALGIA",
+            "reports": 1094
+          },
+          {
+            "event": "HOT FLUSH",
+            "reports": 664
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 485
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 443
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 426
+          },
+          {
+            "event": "PAIN",
+            "reports": 405
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 384
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 355
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 351
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 341
+          },
+          {
+            "event": "ARTHRITIS",
+            "reports": 329
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 323
+          },
+          {
+            "event": "ALOPECIA",
+            "reports": 318
+          },
+          {
+            "event": "FALL",
+            "reports": 304
+          },
+          {
+            "event": "BONE PAIN",
+            "reports": 302
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 302
+          },
+          {
+            "event": "MYALGIA",
+            "reports": 282
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 281
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 281
+          },
+          {
+            "event": "BACK PAIN",
+            "reports": 279
+          }
+        ],
+        "evidence_id": "FAERS-TOP:anastrozole|20120430"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21290264",
+      "kind": "literature",
+      "summary": "Anastrozole can cause severe hypercalcaemia mimicking primary hyperparathyroidism. (Breast cancer (Tokyo, Japan), 2014)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21290264",
+        "title": "Anastrozole can cause severe hypercalcaemia mimicking primary hyperparathyroidism.",
+        "abstract": "A 65-year-old woman on anastrozole treatment because of a recurrent breast cancer developed hypercalcaemia and increased parathyroid hormone (PTH) levels 2½ years after start of the treatment. A diagnosis of hyperparathyroidism was suspected and the patient underwent neck surgery, but only normal parathyroid glands were found. Postoperatively, the hypercalcaemia as well as the PTH level continued to rise, and 9 months after exploration of the parathyroids her calcium level was extremely high (adjusted serum calcium = 3.39 mmol/l). Anastrozole was then withheld, and within 2 weeks the severe hypercalcaemic state turned into hypocalcaemia. A month later, anastrozole treatment was started again, and after 6 weeks her calcium and PTH values had returned to extremely high levels. After withdrawal of anastrozole, calcium and PTH concentrations again fell toward normal values. The urinary excretion of calcium was very low during anastrozole treatment and high after cessation of the drug. The mechanism(s) by which anastrozole can cause hypercalcaemia are unknown. However, it might be hypothesised that anastrozole, directly or indirectly, interferes with the calcium-sensing receptors known to be present on the cell surface of both parathyroid and renal tubular cells.",
+        "journal": "Breast cancer (Tokyo, Japan)",
+        "year": "2014",
+        "evidence_id": "PMID:21290264"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hypercalcemia was not on the anastrozole label in force on 2012-04-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 28 reports, ROR 2.35 (95% CI 1.62-3.41) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-04-30, PubMed listed 1 paper(s) mentioning anastrozole and hypercalcemia; the 1 most recent are cited here without assessment [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Anastrozole was not mentioned on the label in force on 2012-04-30 [E1]. There were 28 reports of hypercalcemia, with a relative odds ratio (ROR) of 2.35 (95% CI 1.62-3.41), and these reports have remained stable in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: NOT on the label",
+        "warning: sentence 2 not supported by its evidence: The sentence states that the reports have remained stable in recent years, which is not supported by the evidence. The evidence only provides yearly FAERS reports up to 20120430, and does not mention stability in recent years."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "anastrozole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "anastrozole",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,452 @@
+{
+  "drug": "levocetirizine",
+  "event": "movement disorders",
+  "event_terms": [
+    "MOVEMENT DISORDER",
+    "MYOCLONUS",
+    "OCULOGYRIC CRISIS",
+    "DYSTONIA",
+    "EXTRAPYRAMIDAL DISORDER",
+    "CHOREOATHETOSIS",
+    "DYSKINESIA"
+  ],
+  "as_of": "20121031",
+  "stats": {
+    "a": 24,
+    "b": 1633,
+    "c": 36131,
+    "d": 3186997,
+    "prr": 1.2920707783871093,
+    "ror": 1.2963633066671403,
+    "ror_low": 0.8662488239084144,
+    "ror_high": 1.940040524719537,
+    "chi2": 1.601435333636699,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (10 -> 13 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:2965ef46-18db-4615-9dce-bfb0f0b3366a:v7",
+      "kind": "label",
+      "summary": "Label in force on 20121031 (published 20111123): MOVEMENT DISORDER NOT on the label; MYOCLONUS NOT on the label; OCULOGYRIC CRISIS NOT on the label; DYSTONIA NOT on the label; EXTRAPYRAMIDAL DISORDER NOT on the label; CHOREOATHETOSIS NOT on the label; DYSKINESIA ON the label",
+      "added_by": "label",
+      "data": {
+        "drug": "levocetirizine",
+        "as_of_used": "20121031",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111123",
+        "terms": [
+          {
+            "term": "MOVEMENT DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "MYOCLONUS",
+            "on_label": false
+          },
+          {
+            "term": "OCULOGYRIC CRISIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSTONIA",
+            "on_label": false
+          },
+          {
+            "term": "EXTRAPYRAMIDAL DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "CHOREOATHETOSIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSKINESIA",
+            "on_label": true
+          }
+        ],
+        "evidence_id": "LABEL:2965ef46-18db-4615-9dce-bfb0f0b3366a:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levocetirizine|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20121031",
+      "kind": "faers",
+      "summary": "24 FAERS reports of levocetirizine + MOVEMENT DISORDER/MYOCLONUS/OCULOGYRIC CRISIS/DYSTONIA/EXTRAPYRAMIDAL DISORDER/CHOREOATHETOSIS/DYSKINESIA by 20121031; PRR 1.29, ROR 1.30 (95% CI 0.87-1.94), chi-square 1.6",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20121031",
+        "clamped": false,
+        "a": 24,
+        "b": 1633,
+        "c": 36131,
+        "d": 3186997,
+        "evidence_id": "FAERS:levocetirizine|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20121031",
+        "stats": {
+          "a": 24,
+          "b": 1633,
+          "c": 36131,
+          "d": 3186997,
+          "prr": 1.2920707783871093,
+          "ror": 1.2963633066671403,
+          "ror_low": 0.8662488239084144,
+          "ror_high": 1.940040524719537,
+          "chi2": 1.601435333636699,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levocetirizine|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20121031",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levocetirizine + event up to 20121031 (last years: 2009: 8, 2010: 2, 2011: 4, 2012: 9)",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20121031",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 8
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 4
+          },
+          {
+            "year": 2012,
+            "reports": 9
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levocetirizine|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20121031"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:levocetirizine|20121031",
+      "kind": "faers",
+      "summary": "Most reported events for levocetirizine by 20121031: DYSPNOEA (114), PAIN (90), NAUSEA (89), FATIGUE (87), HEADACHE (78)",
+      "added_by": "data",
+      "data": {
+        "drug": "levocetirizine",
+        "as_of_used": "20121031",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DYSPNOEA",
+            "reports": 114
+          },
+          {
+            "event": "PAIN",
+            "reports": 90
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 89
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 87
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 78
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 72
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 71
+          },
+          {
+            "event": "RASH",
+            "reports": 67
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 66
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 63
+          },
+          {
+            "event": "URTICARIA",
+            "reports": 59
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 56
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 56
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 55
+          },
+          {
+            "event": "MALAISE",
+            "reports": 55
+          },
+          {
+            "event": "VOMITING",
+            "reports": 54
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 53
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 52
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 52
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 48
+          }
+        ],
+        "evidence_id": "FAERS-TOP:levocetirizine|20121031"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:levocetirizine|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20121031",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levocetirizine + event by 20121031",
+      "added_by": "literature",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": "20121031",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121031",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:levocetirizine|movement disorders|20121031",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levocetirizine + event by 20121031",
+      "added_by": "literature",
+      "data": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": "20121031",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20121031",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Dystonia was not on the label in force on 20121031 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 24 reports, ROR 1.30 (95% CI 0.87-1.94) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on levocetirizine and movement disorders were found by 2012-10-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 24 reports, ROR 1.30 (95% CI 0.87-1.94), and reports were stable in recent years [E2][E3]. No PubMed papers on levocetirizine and movement disorders were found by 2012-10-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity not mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "levocetirizine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levocetirizine",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "known",
+  "revisions": 0
+}

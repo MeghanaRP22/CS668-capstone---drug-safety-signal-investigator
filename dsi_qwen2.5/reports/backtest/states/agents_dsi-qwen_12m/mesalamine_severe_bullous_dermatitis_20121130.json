@@ -1,0 +1,358 @@
+{
+  "drug": "mesalamine",
+  "event": "severe bullous dermatitis",
+  "event_terms": [
+    "STEVENS-JOHNSON SYNDROME",
+    "TOXIC EPIDERMAL NECROLYSIS"
+  ],
+  "as_of": "20121130",
+  "stats": {
+    "a": 4,
+    "b": 2903,
+    "c": 11764,
+    "d": 3273590,
+    "prr": 0.38427498632374085,
+    "ror": 0.38342658809614694,
+    "ror_low": 0.14378313619455818,
+    "ror_high": 1.0224839459623396,
+    "chi2": 3.959140033934909,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (4 -> 4 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v14",
+      "kind": "label",
+      "summary": "Label in force on 20121130 (published 20120522): STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120522",
+        "terms": [
+          {
+            "term": "STEVENS-JOHNSON SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "TOXIC EPIDERMAL NECROLYSIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:3098a080-be86-4265-9818-7fc4beab77b7:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:mesalamine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+      "kind": "faers",
+      "summary": "4 FAERS reports of mesalamine + STEVENS-JOHNSON SYNDROME/TOXIC EPIDERMAL NECROLYSIS by 20121130; PRR 0.38, ROR 0.38 (95% CI 0.14-1.02), chi-square 4.0",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "a": 4,
+        "b": 2903,
+        "c": 11764,
+        "d": 3273590,
+        "evidence_id": "FAERS:mesalamine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+        "stats": {
+          "a": 4,
+          "b": 2903,
+          "c": 11764,
+          "d": 3273590,
+          "prr": 0.38427498632374085,
+          "ror": 0.38342658809614694,
+          "ror_low": 0.14378313619455818,
+          "ror_high": 1.0224839459623396,
+          "chi2": 3.959140033934909,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:mesalamine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of mesalamine + event up to 20121130 (last years: 2009: 0, 2010: 4, 2011: 2, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of_used": "20121130",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 3
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:mesalamine|STEVENS-JOHNSON SYNDROME+TOXIC EPIDERMAL NECROLYSIS|20121130"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:mesalamine|20121130",
+      "kind": "faers",
+      "summary": "Most reported events for mesalamine by 20121130: CROHN'S DISEASE (601), PYREXIA (471), DIARRHOEA (467), NAUSEA (423), ABDOMINAL PAIN (370)",
+      "added_by": "data",
+      "data": {
+        "drug": "mesalamine",
+        "as_of_used": "20121130",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CROHN'S DISEASE",
+            "reports": 601
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 471
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 467
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 423
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 370
+          },
+          {
+            "event": "INJECTION SITE PAIN",
+            "reports": 349
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 341
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 338
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 338
+          },
+          {
+            "event": "VOMITING",
+            "reports": 331
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 313
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 284
+          },
+          {
+            "event": "COLITIS ULCERATIVE",
+            "reports": 265
+          },
+          {
+            "event": "PAIN",
+            "reports": 261
+          },
+          {
+            "event": "RASH",
+            "reports": 236
+          },
+          {
+            "event": "INFUSION RELATED REACTION",
+            "reports": 227
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 198
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 195
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 190
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 188
+          }
+        ],
+        "evidence_id": "FAERS-TOP:mesalamine|20121130"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21939920",
+      "kind": "literature",
+      "summary": "Stevens-Johnson syndrome with sulfasalazine treatment: report of two cases. (Journal of Crohn's & colitis, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21939920",
+        "title": "Stevens-Johnson syndrome with sulfasalazine treatment: report of two cases.",
+        "abstract": "We report two cases of Stevens-Johnson syndrome (SJS) associated with the use of sulfasalazine in two ulcerative colitis patients previously tolerant to mesalamine. SJS and toxic epidermal necrolysis (TEN) are very rare adverse cutaneous reactions that can be associated with the use of sulfasalazine. The most severe cases can result in death, and for the others, permanent skin, mucosal or ocular sequelae, which can impair the quality of life in our young IBD patients. Clinicians and patients need to be aware of the signs and symptoms that often precede the appearance of the mucocutaneous lesions in a SJS or TEN, such as fever, influenza-like symptoms, sore throat or burning eyes. For patients with SJS or TEN, immediate withdrawal of the offending medication should be done when blisters or erosions appear in the course of a drug eruption, as this may improve the prognosis.",
+        "journal": "Journal of Crohn's & colitis",
+        "year": "2011",
+        "evidence_id": "PMID:21939920"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Severe bullous dermatitis was not on the mesalamine label in force on 2012-11-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 4 reports, ROR 0.38 (95% CI 0.14-1.02) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported this association [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Mesalamine was not on the label in force on 2012-11-30 [E1]. There were 4 reports, ROR 0.38 (95% CI 0.14-1.02), and reports were stable in recent years [E2][E3]. One 2012 study reported severe bullous dermatitis with mesalamine [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: The evidence only states 'STEVENS-JOHNSON SYNDROME NOT on the label; TOXIC EPIDERMAL NECROLYSIS NOT on the label' but does not mention mesalamine.",
+        "warning: sentence 3 not supported by its evidence: Sentence states 'mesalamine' while evidence refers to 'sulfasalazine treatment'"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "mesalamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "mesalamine",
+        "event_terms": [
+          "STEVENS-JOHNSON SYNDROME",
+          "TOXIC EPIDERMAL NECROLYSIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

@@ -1,0 +1,340 @@
+{
+  "drug": "atazanavir",
+  "event": "interstitial nephritis",
+  "event_terms": [
+    "TUBULOINTERSTITIAL NEPHRITIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 11,
+    "b": 4821,
+    "c": 1448,
+    "d": 2634029,
+    "prr": 4.143395863442611,
+    "ror": 4.150568100426197,
+    "ror_low": 2.2918745297714103,
+    "ror_high": 7.5166486352085595,
+    "chi2": 26.048800725446647,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (4 -> 6 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111021): TUBULOINTERSTITIAL NEPHRITIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "atazanavir",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111021",
+        "terms": [
+          {
+            "term": "TUBULOINTERSTITIAL NEPHRITIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:165cff62-b284-4a27-a65d-9ec8a5bfcdd8:v9"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "11 FAERS reports of atazanavir + TUBULOINTERSTITIAL NEPHRITIS by 20111231; PRR 4.14, ROR 4.15 (95% CI 2.29-7.52), chi-square 26.0",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 11,
+        "b": 4821,
+        "c": 1448,
+        "d": 2634029,
+        "evidence_id": "FAERS:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+        "stats": {
+          "a": 11,
+          "b": 4821,
+          "c": 1448,
+          "d": 2634029,
+          "prr": 4.143395863442611,
+          "ror": 4.150568100426197,
+          "ror_low": 2.2918745297714103,
+          "ror_high": 7.5166486352085595,
+          "chi2": 26.048800725446647,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of atazanavir + event up to 20111231 (last years: 2008: 0, 2009: 4, 2010: 4, 2011: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 4
+          },
+          {
+            "year": 2010,
+            "reports": 4
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:atazanavir|TUBULOINTERSTITIAL NEPHRITIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:atazanavir|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for atazanavir by 20111231: DRUG EXPOSURE DURING PREGNANCY (259), DRUG INTERACTION (242), BLOOD BILIRUBIN INCREASED (233), NEPHROLITHIASIS (224), JAUNDICE (202)",
+      "added_by": "data",
+      "data": {
+        "drug": "atazanavir",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 259
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 242
+          },
+          {
+            "event": "BLOOD BILIRUBIN INCREASED",
+            "reports": 233
+          },
+          {
+            "event": "NEPHROLITHIASIS",
+            "reports": 224
+          },
+          {
+            "event": "JAUNDICE",
+            "reports": 202
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 187
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 187
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 179
+          },
+          {
+            "event": "ABORTION SPONTANEOUS",
+            "reports": 175
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 170
+          },
+          {
+            "event": "HYPERBILIRUBINAEMIA",
+            "reports": 169
+          },
+          {
+            "event": "RASH",
+            "reports": 156
+          },
+          {
+            "event": "VOMITING",
+            "reports": 150
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 124
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 105
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 103
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 102
+          },
+          {
+            "event": "MATERNAL EXPOSURE DURING PREGNANCY",
+            "reports": 102
+          },
+          {
+            "event": "ALANINE AMINOTRANSFERASE INCREASED",
+            "reports": 94
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 94
+          }
+        ],
+        "evidence_id": "FAERS-TOP:atazanavir|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:16779906",
+      "kind": "literature",
+      "summary": "[Acute tubulointerstitial nephritis in HIV infection]. (Praxis, 2006)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "16779906",
+        "title": "[Acute tubulointerstitial nephritis in HIV infection].",
+        "abstract": "We report about a patient with human immunodeficiency virus infection who developed acute renal failure after therapy with atazanavir. Renal biopsy showed acute interstitial nephritis. After discontinuing medication with atazanavir serum creatinine level decreased spontaneously without steroids. The different etiologies of acute renal failure in patients with human immunodeficiency infection are discussed.",
+        "journal": "Praxis",
+        "year": "2006",
+        "evidence_id": "PMID:16779906"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Interstitial nephritis was not on the atazanavir label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 11 reports, ROR 4.15 (95% CI 2.29-7.52) [E2]. Reports were rising in recent years, with a significant increase from 4 to 6 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the paper(s) checked by 2011-12-31 studied interstitial nephritis as a side effect of atazanavir; they concerned other topics [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Interstitial nephritis was not on the atazanavir label in force on 2011-12-31 [E1]. There were 11 reports, ROR 4.15 (95% CI 2.29-7.52) [E2]. Reports were rising in recent years, with a significant increase from 4 to 6 cases over the last two years [E3]. None of the paper(s) checked by 2011-12-31 studied interstitial nephritis as a side effect of atazanavir; they concerned other topics [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "atazanavir",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "atazanavir",
+        "event_terms": [
+          "TUBULOINTERSTITIAL NEPHRITIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

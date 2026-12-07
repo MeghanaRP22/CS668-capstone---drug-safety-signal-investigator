@@ -1,0 +1,385 @@
+{
+  "drug": "methamphetamine",
+  "event": "hypercalcemia",
+  "event_terms": [
+    "BLOOD CALCIUM INCREASED",
+    "HYPERCALCAEMIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 0,
+    "b": 320,
+    "c": 3625,
+    "d": 2636364,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.4399998659856346,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:methamphetamine|20111231",
+      "kind": "label",
+      "summary": "No label version for methamphetamine was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "methamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "BLOOD CALCIUM INCREASED",
+            "on_label": null
+          },
+          {
+            "term": "HYPERCALCAEMIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:methamphetamine|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methamphetamine|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of methamphetamine + BLOOD CALCIUM INCREASED/HYPERCALCAEMIA by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.4",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 320,
+        "c": 3625,
+        "d": 2636364,
+        "evidence_id": "FAERS:methamphetamine|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+        "stats": {
+          "a": 0,
+          "b": 320,
+          "c": 3625,
+          "d": 2636364,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.4399998659856346,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methamphetamine|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methamphetamine + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methamphetamine|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methamphetamine|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for methamphetamine by 20111231: TOXICITY TO VARIOUS AGENTS (92), DRUG INTERACTION (52), DRUG TOXICITY (39), COMPLETED SUICIDE (35), CARDIO-RESPIRATORY ARREST (29)",
+      "added_by": "data",
+      "data": {
+        "drug": "methamphetamine",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "TOXICITY TO VARIOUS AGENTS",
+            "reports": 92
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 52
+          },
+          {
+            "event": "DRUG TOXICITY",
+            "reports": 39
+          },
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 35
+          },
+          {
+            "event": "CARDIO-RESPIRATORY ARREST",
+            "reports": 29
+          },
+          {
+            "event": "DRUG ABUSE",
+            "reports": 25
+          },
+          {
+            "event": "INTENTIONAL DRUG MISUSE",
+            "reports": 24
+          },
+          {
+            "event": "PULMONARY OEDEMA",
+            "reports": 24
+          },
+          {
+            "event": "RESPIRATORY DEPRESSION",
+            "reports": 24
+          },
+          {
+            "event": "RESPIRATORY ARREST",
+            "reports": 22
+          },
+          {
+            "event": "CARDIAC ARREST",
+            "reports": 21
+          },
+          {
+            "event": "OVERDOSE",
+            "reports": 21
+          },
+          {
+            "event": "DEATH",
+            "reports": 19
+          },
+          {
+            "event": "PULMONARY CONGESTION",
+            "reports": 18
+          },
+          {
+            "event": "SUBSTANCE ABUSE",
+            "reports": 17
+          },
+          {
+            "event": "DRUG ABUSER",
+            "reports": 14
+          },
+          {
+            "event": "HEPATITIS C",
+            "reports": 14
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 14
+          },
+          {
+            "event": "ACCIDENTAL DEATH",
+            "reports": 12
+          },
+          {
+            "event": "POISONING",
+            "reports": 11
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methamphetamine|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:methamphetamine|BLOOD CALCIUM INCREASED+HYPERCALCAEMIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for methamphetamine + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:18226871",
+      "kind": "literature",
+      "summary": "Reporting patterns for \"lapses of consciousness\" by California emergency physicians. (The Journal of emergency medicine, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18226871",
+        "title": "Reporting patterns for \"lapses of consciousness\" by California emergency physicians.",
+        "abstract": "Physician reporting of lapses of consciousness (LOC) to the Department of Motor Vehicles is a controversial topic in medicine. The objective of this study was to describe current LOC reporting practices by emergency physicians (EPs) in a state with mandatory reporting requirements (California). A questionnaire describing 14 different clinical scenarios involving LOC was distributed to a diverse sample of California EPs. Clinical scenarios included new seizure, hypoglycemia, atrial fibrillation/rapid heart rate, cerebrovascular accident, micturation syncope, vasovagal syncope, hepatic encephalopathy, alcohol intoxication, closed head injury, hyperosmolar coma, methamphetamine psychosis, dementia, hyperventilation syndrome, and hypercalcemia. Emergency physicians were asked how often they would report these LOC-related conditions to the state. Simple summary statistics were calculated. The response rate was 207/340 (61%) of the forms distributed. The average number of years in Emergency Medicine practice among respondents was 12 (range 1-35), and 57% were Emergency Medicine trained. Of the 14 scenarios, only one (new-onset seizure) was reported frequently by EPs (89% reported \"nearly always\" or \"most of the time\"). The remaining 13 scenarios were rarely reported (mean of 86% for \"occasionally\" or \"never\"). Although reporting of LOC, from any cause, is mandatory in California, only new-onset seizures are frequently reported by California EPs.",
+        "journal": "The Journal of emergency medicine",
+        "year": "2008",
+        "evidence_id": "PMID:18226871"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No methamphetamine label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2011-12-31 studied hypercalcemia as a side effect of methamphetamine; they concerned treatment or other topics [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hypercalcemia was not reported on the label in force on 2011-12-31 [E1]. There were 0 reports of hypercalcemia, and the number of reports was too few to judge in recent years [E2][E3]. No relevant literature was found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 3 not supported by its evidence: No relevant information about hypercalcemia"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methamphetamine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "BLOOD CALCIUM INCREASED",
+          "HYPERCALCAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methamphetamine",
+        "event_terms": [
+          "hypercalcemia"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

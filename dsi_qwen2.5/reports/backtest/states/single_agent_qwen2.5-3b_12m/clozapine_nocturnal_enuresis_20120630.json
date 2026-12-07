@@ -1,0 +1,263 @@
+{
+  "drug": "clozapine",
+  "event": "nocturnal enuresis",
+  "event_terms": [
+    "URINARY INCONTINENCE",
+    "ENURESIS"
+  ],
+  "as_of": "20120630",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:883b5d43-0339-7dc1-f775-93791fb9b978:v5",
+      "kind": "label",
+      "summary": "Label in force on 20120630 (published 20120207): URINARY INCONTINENCE NOT on the label; ENURESIS NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clozapine",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120207",
+        "terms": [
+          {
+            "term": "URINARY INCONTINENCE",
+            "on_label": false
+          },
+          {
+            "term": "ENURESIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:883b5d43-0339-7dc1-f775-93791fb9b978:v5"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clozapine|URINARY INCONTINENCE+ENURESIS|20120630",
+      "kind": "faers",
+      "summary": "205 FAERS reports of clozapine + URINARY INCONTINENCE/ENURESIS by 20120630; PRR 4.05, ROR 4.08 (95% CI 3.55-4.69), chi-square 459.3",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 205,
+        "b": 20354,
+        "c": 7293,
+        "d": 2955478,
+        "evidence_id": "FAERS:clozapine|URINARY INCONTINENCE+ENURESIS|20120630",
+        "stats": {
+          "a": 205,
+          "b": 20354,
+          "c": 7293,
+          "d": 2955478,
+          "prr": 4.050827466377547,
+          "ror": 4.08155457803164,
+          "ror_low": 3.5501579217506753,
+          "ror_high": 4.692492035744711,
+          "chi2": 459.3027795295091,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clozapine|URINARY INCONTINENCE+ENURESIS|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clozapine + event up to 20120630 (last years: 2009: 29, 2010: 21, 2011: 52, 2012: 30)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 18
+          },
+          {
+            "year": 2005,
+            "reports": 11
+          },
+          {
+            "year": 2006,
+            "reports": 12
+          },
+          {
+            "year": 2007,
+            "reports": 14
+          },
+          {
+            "year": 2008,
+            "reports": 17
+          },
+          {
+            "year": 2009,
+            "reports": 29
+          },
+          {
+            "year": 2010,
+            "reports": 21
+          },
+          {
+            "year": 2011,
+            "reports": 52
+          },
+          {
+            "year": 2012,
+            "reports": 30
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clozapine|URINARY INCONTINENCE+ENURESIS|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:22122392",
+      "kind": "literature",
+      "summary": "Clozapine safety, 35 years later. (Current drug safety, 2011)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "22122392",
+        "title": "Clozapine safety, 35 years later.",
+        "abstract": "Clozapine is the best treatment option in several clinical circumstances, including treatment-resistant schizophrenia, non treatment-resistant schizophrenia, suicide risk in schizophrenia spectrum disorders, aggressiveness or violence in psychiatric patients, psychosis in Parkinson's disease, prevention and treatment of tardive dyskinesia. However, clozapine is associated with many serious side effects. Furthermore, monitoring requirements, i.e., frequent blood draws and frequent visits, discourage clozapine use. Therefore, the drug is underused. The only way to avoid the underuse of clozapine is full awareness of its side effects and competence to minimize them. The aim of the paper is reviewing the safety profile of clozapine and the suggested strategies in the management of its side effects, including neutropenia, eosinophilia, seizures, myocarditis, weight gain, diabetes, metabolic syndrome, hypersalivation, fever, constipation, ileus, urinary incontinence, sweating. The neuropsychiatric side effects of clozapine are not discussed in this review.",
+        "journal": "Current drug safety",
+        "year": "2011",
+        "evidence_id": "PMID:22122392"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:22215862",
+      "kind": "literature",
+      "summary": "Nocturnal enuresis with antipsychotic medication. (The British journal of psychiatry : the journal of mental science, 2012)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "22215862",
+        "title": "Nocturnal enuresis with antipsychotic medication.",
+        "abstract": "Nocturnal enuresis can be discomfiting and troublesome. There is increasing evidence that as a side-effect of second-generation antipsychotics, particularly clozapine, it may be underrecognised. Direct but sensitive questioning may be required to elicit this side-effect. We briefly review possible mechanisms of this problem, and management and treatment options.",
+        "journal": "The British journal of psychiatry : the journal of mental science",
+        "year": "2012",
+        "evidence_id": "PMID:22215862"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:7864282",
+      "kind": "literature",
+      "summary": "Management of clozapine-induced enuresis. (The American journal of psychiatry, 1995)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "7864282",
+        "title": "Management of clozapine-induced enuresis.",
+        "abstract": "",
+        "journal": "The American journal of psychiatry",
+        "year": "1995",
+        "evidence_id": "PMID:7864282"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:21224920",
+      "kind": "literature",
+      "summary": "Clozapine induced urinary incontinence during sleep. (Indian journal of psychiatry, 2004)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "21224920",
+        "title": "Clozapine induced urinary incontinence during sleep.",
+        "abstract": "",
+        "journal": "Indian journal of psychiatry",
+        "year": "2004",
+        "evidence_id": "PMID:21224920"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:10823303",
+      "kind": "literature",
+      "summary": "Clozapine-induced urinary incontinence: facts or artefacts? (Acta psychiatrica Scandinavica, 2000)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "10823303",
+        "title": "Clozapine-induced urinary incontinence: facts or artefacts?",
+        "abstract": "",
+        "journal": "Acta psychiatrica Scandinavica",
+        "year": "2000",
+        "evidence_id": "PMID:10823303"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Clozapine is associated with urinary incontinence, including nocturnal enuresis, as evidenced by 30 reports in 2012, with a PRR of 4.05 and ROR of 4.08, both above 2. The relevant paper [E4] suggests this side effect may be underrecognized, highlighting the need for vigilance and early intervention. [E2] and [E3] provide statistical support for this signal, indicating a significant and growing risk associated with clozapine use.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clozapine",
+        "event_terms": [
+          "URINARY INCONTINENCE",
+          "ENURESIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,524 @@
+{
+  "drug": "methylphenidate",
+  "event": "hypothyroidism",
+  "event_terms": [
+    "GENERALISED RESISTANCE TO THYROID HORMONE",
+    "HYPOTHYROIDIC GOITRE",
+    "HYPOTHYROIDISM",
+    "MYXOEDEMA",
+    "MYXOEDEMA COMA",
+    "POST PROCEDURAL HYPOTHYROIDISM",
+    "PRIMARY HYPOTHYROIDISM",
+    "SECONDARY HYPOTHYROIDISM",
+    "TERTIARY HYPOTHYROIDISM",
+    "THYROID ATROPHY"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 40,
+    "b": 11223,
+    "c": 4736,
+    "d": 2624310,
+    "prr": 1.9714801034720237,
+    "ror": 1.9749425648583627,
+    "ror_low": 1.4459670484024154,
+    "ror_high": 2.6974322401044373,
+    "chi2": 19.02256544392166,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (10 -> 9 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110713): GENERALISED RESISTANCE TO THYROID HORMONE NOT on the label; HYPOTHYROIDIC GOITRE NOT on the label; HYPOTHYROIDISM NOT on the label; MYXOEDEMA NOT on the label; MYXOEDEMA COMA NOT on the label; POST PROCEDURAL HYPOTHYROIDISM NOT on the label; PRIMARY HYPOTHYROIDISM NOT on the label; SECONDARY HYPOTHYROIDISM NOT on the label; TERTIARY HYPOTHYROIDISM NOT on the label; THYROID ATROPHY NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110713",
+        "terms": [
+          {
+            "term": "GENERALISED RESISTANCE TO THYROID HORMONE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDIC GOITRE",
+            "on_label": false
+          },
+          {
+            "term": "HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "MYXOEDEMA COMA",
+            "on_label": false
+          },
+          {
+            "term": "POST PROCEDURAL HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "PRIMARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "SECONDARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "TERTIARY HYPOTHYROIDISM",
+            "on_label": false
+          },
+          {
+            "term": "THYROID ATROPHY",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methylphenidate|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+      "kind": "faers",
+      "summary": "40 FAERS reports of methylphenidate + GENERALISED RESISTANCE TO THYROID HORMONE/HYPOTHYROIDIC GOITRE/HYPOTHYROIDISM/MYXOEDEMA/MYXOEDEMA COMA/POST PROCEDURAL HYPOTHYROIDISM/PRIMARY HYPOTHYROIDISM/SECONDARY HYPOTHYROIDISM/TERTIARY HYPOTHYROIDISM/THYROID ATROPHY by 20111231; PRR 1.97, ROR 1.97 (95% CI 1.45-2.70), chi-square 19.0",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 40,
+        "b": 11223,
+        "c": 4736,
+        "d": 2624310,
+        "evidence_id": "FAERS:methylphenidate|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+        "stats": {
+          "a": 40,
+          "b": 11223,
+          "c": 4736,
+          "d": 2624310,
+          "prr": 1.9714801034720237,
+          "ror": 1.9749425648583627,
+          "ror_low": 1.4459670484024154,
+          "ror_high": 2.6974322401044373,
+          "chi2": 19.02256544392166,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methylphenidate|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methylphenidate + event up to 20111231 (last years: 2008: 4, 2009: 6, 2010: 2, 2011: 7)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 4
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 8
+          },
+          {
+            "year": 2007,
+            "reports": 7
+          },
+          {
+            "year": 2008,
+            "reports": 4
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 7
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methylphenidate|GENERALISED RESISTANCE TO THYROID HORMONE+HYPOTHYROIDIC GOITRE+HYPOTHYROIDISM+MYXOEDEMA+MYXOEDEMA COMA+POST PROCEDURAL HYPOTHYROIDISM+PRIMARY HYPOTHYROIDISM+SECONDARY HYPOTHYROIDISM+TERTIARY HYPOTHYROIDISM+THYROID ATROPHY|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:methylphenidate|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for methylphenidate by 20111231: PRODUCT QUALITY ISSUE (1061), DRUG INEFFECTIVE (789), WRONG TECHNIQUE IN DRUG USAGE PROCESS (542), NO ADVERSE EVENT (529), HEADACHE (517)",
+      "added_by": "data",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PRODUCT QUALITY ISSUE",
+            "reports": 1061
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 789
+          },
+          {
+            "event": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+            "reports": 542
+          },
+          {
+            "event": "NO ADVERSE EVENT",
+            "reports": 529
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 517
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 495
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 474
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 467
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 451
+          },
+          {
+            "event": "OFF LABEL USE",
+            "reports": 443
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 419
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 396
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 387
+          },
+          {
+            "event": "ABNORMAL BEHAVIOUR",
+            "reports": 375
+          },
+          {
+            "event": "DECREASED APPETITE",
+            "reports": 358
+          },
+          {
+            "event": "VOMITING",
+            "reports": 357
+          },
+          {
+            "event": "APPLICATION SITE ERYTHEMA",
+            "reports": 350
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 320
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 311
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 291
+          }
+        ],
+        "evidence_id": "FAERS-TOP:methylphenidate|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:1051517",
+      "kind": "literature",
+      "summary": "Narcolepsy. Diagnosis and treatment. (Primary care, 1976)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "1051517",
+        "title": "Narcolepsy. Diagnosis and treatment.",
+        "abstract": "Narcolepsy may affect as many as 200,000 Americans. The illness involves a neurologic defect in the regulation of sleep and wakefulness. The chief symptoms are sleepiness, inappropriate sleep episodes, and cataplexy. A characteristic history of cataplexy establishes the diagnosis. Narcoleptic patients also frequently complain of hypnagogic hallucinations, sleep paralysis, blackouts (or automatic behavior), and disturbed nocturnal sleep. Narcolepsy usually develops in adolescence and is a life-long illness. Symptoms may also appear in young children who may be misdiagnosed as hyperactive or psychotic. No completely satisfactory treatment is available at the present time. The current treatments of choice are methylphenidate (for sleepiness and sleep episodes) and imipramine (for cataplexy). Medication dosages must be adjusted for individual patients. A careful history of the illness can rule out hypothyroidism, hypoglycemia, and epilepsy. Sleep apnea is a serious complication of narcolepsy and may be life threatening.",
+        "journal": "Primary care",
+        "year": "1976",
+        "evidence_id": "PMID:1051517"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:21537710",
+      "kind": "literature",
+      "summary": "Cancer-related fatigue: a review. (Revista da Associacao Medica Brasileira (1992), 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21537710",
+        "title": "Cancer-related fatigue: a review.",
+        "abstract": "Cancer-related fatigue is the most prevalent cancer symptom, reported in 50%-90% of patients and severely impacts quality of life and functional capacity. The condition remains underreported and often goes untreated. Guidelines suggest screening for fatigue at the initial visit, when the diagnosis of advanced disease is made, and at each chemotherapy session, as well as the identification of treatable contributing factors such as anemia, hypothyroidism, depression and sleep disorders. Brief assessment tools such as the Brief Fatigue Inventory or the Visual Analog Scale may be appropriate in the initial scoring of fatigue severity, but the initial approach to treatment usually requires a more comprehensive assessment, education, and the determination of an individualized treatment plan. Patients with moderate or severe fatigue may benefit from both pharmacological and non-pharmacological interventions, whereas mild fatigue that does not interfere with quality of life can be treated with non-pharmacological measures alone. Non-pharmacological measures that have shown to be promising include cognitive-behavioral interventions such as energy conservation and activity management (ECAM), exercise and perhaps sleep therapy. Many other modalities may be beneficial and can be used on an individual basis, but there is insufficient evidence to promote any single treatment. Pharmacological therapies that have shown to be promising include the psycho-stimulants methylphenidate and dexmethylphenidate, modafinil (in severely fatigued patients only), and erythropoietin-stimulating agents in patients with chemotherapy-associated anemia and hemoglobin levels < 10 g/dL. Recently, our group reported impressive results with the use of the dry extract of Guarana (Paullinia cupana), with no significant side effects and at low cost, for the treatment of physical and mental cancer-related fatigue.",
+        "journal": "Revista da Associacao Medica Brasileira (1992)",
+        "year": "2011",
+        "evidence_id": "PMID:21537710"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:20665492",
+      "kind": "literature",
+      "summary": "Methylphenidate for fatigue in ambulatory men with prostate cancer. (Cancer, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20665492",
+        "title": "Methylphenidate for fatigue in ambulatory men with prostate cancer.",
+        "abstract": "Fatigue is a highly prevalent and clinically significant symptom of advanced prostate cancer. To date, however, there are no published controlled trials of interventions for fatigue in men with prostate cancer. This 6-week, randomized, double-blind, placebo-controlled design evaluated the efficacy of methylphenidate to treat fatigue in prostate cancer patients. Inclusion criteria included men with advanced prostate cancer and the presence of moderate to severe fatigue. Patients with major depression, hypothyroidism, uncontrolled hypertension, arrhythmia, or anemia were excluded. Fatigue levels, blood pressure, pulse, and other safety concerns were monitored regularly. Thirty-two subjects were randomized to methylphenidate (n=16) or placebo (n=16). Brief Fatigue Inventory total scores significantly decreased for both groups; however, the methylphenidate group, as compared with placebo, reported greater decrease on Brief Fatigue Inventory severity scores (P=.03) and a trend toward greater decrease on Brief Fatigue Inventory total scores (P=.07). A significantly greater number of subjects in the methylphenidate group versus the placebo group demonstrated clinically significant improvement in fatigue on total Brief Fatigue Inventory scores (7 of 10 vs 3 of 13) and Brief Fatigue Inventory severity scores (8 of 10 vs 3 of 13). Importantly, 6 subjects in the methylphenidate group discontinued because of increased blood pressure or tachycardia. There were no serious adverse events. Methylphenidate is effective in treating fatigue in men with prostate cancer; however, oncologists need to monitor for possible pulse and blood pressure elevations.",
+        "journal": "Cancer",
+        "year": "2010",
+        "evidence_id": "PMID:20665492"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:19027467",
+      "kind": "literature",
+      "summary": "Fatigue in older cancer patients: etiology, assessment, and treatment. (Seminars in oncology, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19027467",
+        "title": "Fatigue in older cancer patients: etiology, assessment, and treatment.",
+        "abstract": "Cancer-related fatigue (CRF) is one of the most common and debilitating symptoms experienced by elderly cancer patients and by cancer survivors. However, this has not translated into an increase in clinical trials for assessment and therapy of CRF in this population. The early recognition and formal assessment of this symptom is important in order to be able to treat it, before it negatively impacts the patient's quality of life. All reversible causes like anemia, depression, anxiety, and hypothyroidism should be ruled out and treated appropriately. CRF can be treated with pharmacologic and nonpharmacologic measures and possibly a combination of both measures. Pharmacologic measures that have been studied in cancer patients with fatigue include hematopoeitics, antidepressants, donepezil, modafinil, methylphenidate, and other agents. Exercise programs continue to be the most popular and widely studied nonpharmacologic intervention for CRF. Psychosocial interventions, energy conservation measures, and improvement of sleep also can lead to less fatigue in cancer patients. However, there continues to be a need for randomized controlled trials (RCTs) evaluating CRF specifically in elderly patients with cancer. This review provides a brief overview of CRF in elderly cancer patients and highlights the areas of required research in this patient population.",
+        "journal": "Seminars in oncology",
+        "year": "2008",
+        "evidence_id": "PMID:19027467"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:14324175",
+      "kind": "literature",
+      "summary": "EFFECT OF METHYLPHENIDATE ON SPONTANEOUS ACTIVITY, FOOD INTAKE, AND COLD TOLERANCE OF PROPYLTHIOURACIL-TREATED RATS. (Canadian journal of physiology and pharmacology, 1964)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "14324175",
+        "title": "EFFECT OF METHYLPHENIDATE ON SPONTANEOUS ACTIVITY, FOOD INTAKE, AND COLD TOLERANCE OF PROPYLTHIOURACIL-TREATED RATS.",
+        "abstract": "",
+        "journal": "Canadian journal of physiology and pharmacology",
+        "year": "1964",
+        "evidence_id": "PMID:14324175"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hypothyroidism was not on the methylphenidate label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 40 reports, ROR 1.97 (95% CI 1.45-2.70) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 5 paper(s) checked by 2011-12-31 studied hypothyroidism as a side effect of methylphenidate; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+      "evidence_ids": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Hypothyroidism was not on the methylphenidate label in force on 2011-12-31 [E1]. There were 40 reports, ROR 1.97 (95% CI 1.45-2.70) [E2]. Reports were stable in recent years [E3]. None of the 5 paper(s) checked by 2011-12-31 studied hypothyroidism as a side effect of methylphenidate; they concerned treatment or other topics [E5][E6][E7][E8][E9].",
+  "verdicts": [
+    {
+      "passed": false,
+      "problems": [
+        "causal wording not allowed: 'confirm'",
+        "warning: sentence 3 not supported by its evidence: No evidence supports the association of methylphenidate with hypothyroidism"
+      ]
+    },
+    {
+      "passed": false,
+      "problems": [
+        "causal wording not allowed: 'confirm'",
+        "warning: sentence 3 not supported by its evidence: No evidence supports the association of methylphenidate with hypothyroidism"
+      ]
+    },
+    {
+      "passed": false,
+      "problems": [
+        "causal wording not allowed: 'confirm'",
+        "warning: sentence 3 not supported by its evidence: No evidence supports the association of methylphenidate with hypothyroidism"
+      ]
+    },
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "methylphenidate",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "GENERALISED RESISTANCE TO THYROID HORMONE",
+          "HYPOTHYROIDIC GOITRE",
+          "HYPOTHYROIDISM",
+          "MYXOEDEMA",
+          "MYXOEDEMA COMA",
+          "POST PROCEDURAL HYPOTHYROIDISM",
+          "PRIMARY HYPOTHYROIDISM",
+          "SECONDARY HYPOTHYROIDISM",
+          "TERTIARY HYPOTHYROIDISM",
+          "THYROID ATROPHY"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 3
+}

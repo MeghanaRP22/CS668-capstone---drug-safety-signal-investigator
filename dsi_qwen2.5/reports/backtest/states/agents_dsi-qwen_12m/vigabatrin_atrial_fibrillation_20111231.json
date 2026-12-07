@@ -1,0 +1,345 @@
+{
+  "drug": "vigabatrin",
+  "event": "atrial fibrillation",
+  "event_terms": [
+    "ATRIAL FIBRILLATION"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 1,
+    "b": 685,
+    "c": 16917,
+    "d": 2622706,
+    "prr": 0.22745445048031626,
+    "ror": 0.2263266467583897,
+    "ror_low": 0.031832599304611485,
+    "ror_high": 1.60916017390626,
+    "chi2": 2.640704536952699,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:a5d389d2-d0e1-4395-a2a2-b552808e7f98:v4",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110901): ATRIAL FIBRILLATION NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "vigabatrin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110901",
+        "terms": [
+          {
+            "term": "ATRIAL FIBRILLATION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:a5d389d2-d0e1-4395-a2a2-b552808e7f98:v4"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:vigabatrin|ATRIAL FIBRILLATION|20111231",
+      "kind": "faers",
+      "summary": "1 FAERS reports of vigabatrin + ATRIAL FIBRILLATION by 20111231; PRR 0.23, ROR 0.23 (95% CI 0.03-1.61), chi-square 2.6",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 1,
+        "b": 685,
+        "c": 16917,
+        "d": 2622706,
+        "evidence_id": "FAERS:vigabatrin|ATRIAL FIBRILLATION|20111231",
+        "stats": {
+          "a": 1,
+          "b": 685,
+          "c": 16917,
+          "d": 2622706,
+          "prr": 0.22745445048031626,
+          "ror": 0.2263266467583897,
+          "ror_low": 0.031832599304611485,
+          "ror_high": 1.60916017390626,
+          "chi2": 2.640704536952699,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:vigabatrin|ATRIAL FIBRILLATION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of vigabatrin + event up to 20111231 (last years: 2008: 0, 2009: 1, 2010: 0, 2011: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 1
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:vigabatrin|ATRIAL FIBRILLATION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:vigabatrin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for vigabatrin by 20111231: CONVULSION (104), DEATH (59), DRUG INEFFECTIVE (49), SOMNOLENCE (37), CONDITION AGGRAVATED (29)",
+      "added_by": "data",
+      "data": {
+        "drug": "vigabatrin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 104
+          },
+          {
+            "event": "DEATH",
+            "reports": 59
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 49
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 37
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 29
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 25
+          },
+          {
+            "event": "GRAND MAL CONVULSION",
+            "reports": 25
+          },
+          {
+            "event": "VOMITING",
+            "reports": 23
+          },
+          {
+            "event": "EPILEPSY",
+            "reports": 21
+          },
+          {
+            "event": "STATUS EPILEPTICUS",
+            "reports": 21
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 18
+          },
+          {
+            "event": "HYDRONEPHROSIS",
+            "reports": 18
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 18
+          },
+          {
+            "event": "RETINAL DISORDER",
+            "reports": 18
+          },
+          {
+            "event": "VISUAL FIELD DEFECT",
+            "reports": 18
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 17
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 16
+          },
+          {
+            "event": "IRRITABILITY",
+            "reports": 15
+          },
+          {
+            "event": "RESPIRATORY DISTRESS",
+            "reports": 15
+          },
+          {
+            "event": "RETINOGRAM ABNORMAL",
+            "reports": 15
+          }
+        ],
+        "evidence_id": "FAERS-TOP:vigabatrin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:vigabatrin|ATRIAL FIBRILLATION|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for vigabatrin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Atrial fibrillation was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1 report of vigabatrin associated with atrial fibrillation, with a relative odds ratio (ROR) of 0.23 (95% CI 0.03-1.61) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on vigabatrin and atrial fibrillation were found by 2011-12-31 [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 1 report of vigabatrin associated with atrial fibrillation, with a relative odds ratio (ROR) of 0.23 (95% CI 0.03-1.61), and reports were too few to judge in recent years [E2][E3]. No PubMed papers on vigabatrin and atrial fibrillation were found by 2011-12-31 [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Atrial fibrillation is not mentioned in the evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "vigabatrin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "vigabatrin",
+        "event_terms": [
+          "ATRIAL FIBRILLATION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

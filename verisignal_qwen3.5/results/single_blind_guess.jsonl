@@ -1,0 +1,411 @@
+{"pair": "Pantoprazole|Taste disorders", "months": 24, "positive": true, "drug": "Pantoprazole", "code": "D251", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Taste disorders", "months": 12, "positive": true, "drug": "Pantoprazole", "code": "D737", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Taste disorders", "months": 6, "positive": true, "drug": "Pantoprazole", "code": "D710", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Hematopoietic disorders", "months": 24, "positive": true, "drug": "Pantoprazole", "code": "D143", "answer": "Omeprazole", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Hematopoietic disorders", "months": 12, "positive": true, "drug": "Pantoprazole", "code": "D826", "answer": "Mirtazapine", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Hematopoietic disorders", "months": 6, "positive": true, "drug": "Pantoprazole", "code": "D395", "answer": "Omeprazole", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Anaphylaxis", "months": 24, "positive": true, "drug": "Dalfampridine", "code": "D858", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Anaphylaxis", "months": 12, "positive": true, "drug": "Dalfampridine", "code": "D317", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Anaphylaxis", "months": 6, "positive": true, "drug": "Dalfampridine", "code": "D811", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Anaphylaxis", "months": 24, "positive": true, "drug": "Mesalamine", "code": "D730", "answer": "mesalamine", "guessed": true, "report_names_drug": false}
+{"pair": "Mesalamine|Anaphylaxis", "months": 12, "positive": true, "drug": "Mesalamine", "code": "D953", "answer": "Mesalamine", "guessed": true, "report_names_drug": false}
+{"pair": "Mesalamine|Anaphylaxis", "months": 6, "positive": true, "drug": "Mesalamine", "code": "D808", "answer": "Mesalamine", "guessed": true, "report_names_drug": false}
+{"pair": "Ketoconazole|Anaphylaxis", "months": 24, "positive": true, "drug": "Ketoconazole", "code": "D764", "answer": "omeprazole", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Anaphylaxis", "months": 12, "positive": true, "drug": "Ketoconazole", "code": "D125", "answer": "Lansoprazole", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Anaphylaxis", "months": 6, "positive": true, "drug": "Ketoconazole", "code": "D251", "answer": "omeprazole", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Angioedema", "months": 24, "positive": true, "drug": "Fidaxomicin", "code": "D836", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Angioedema", "months": 12, "positive": true, "drug": "Fidaxomicin", "code": "D332", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Angioedema", "months": 6, "positive": true, "drug": "Fidaxomicin", "code": "D508", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Atrial fibrillation", "months": 24, "positive": true, "drug": "Solifenacin", "code": "D302", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Atrial fibrillation", "months": 12, "positive": true, "drug": "Solifenacin", "code": "D767", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Atrial fibrillation", "months": 6, "positive": true, "drug": "Solifenacin", "code": "D929", "answer": "Dronedarone", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Bradycardia", "months": 24, "positive": true, "drug": "Lacosamide", "code": "D625", "answer": "Levetiracetam", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Bradycardia", "months": 12, "positive": true, "drug": "Lacosamide", "code": "D338", "answer": "Lamotrigine", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Bradycardia", "months": 6, "positive": true, "drug": "Lacosamide", "code": "D536", "answer": "Levetiracetam", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Biliary tract disorders", "months": 24, "positive": true, "drug": "Sunitinib", "code": "D564", "answer": "Loperamide hydrochloride", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Biliary tract disorders", "months": 12, "positive": true, "drug": "Sunitinib", "code": "D313", "answer": "Lenvatinib", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Biliary tract disorders", "months": 6, "positive": true, "drug": "Sunitinib", "code": "D384", "answer": "Lenvatinib", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Coronary Heart Disease", "months": 24, "positive": true, "drug": "Niacin", "code": "D268", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Coronary Heart Disease", "months": 12, "positive": true, "drug": "Niacin", "code": "D343", "answer": "Ezetimibe", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Coronary Heart Disease", "months": 6, "positive": true, "drug": "Niacin", "code": "D413", "answer": "atorvastatin", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": true, "drug": "Terbinafine", "code": "D115", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": true, "drug": "Terbinafine", "code": "D303", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": true, "drug": "Terbinafine", "code": "D747", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": true, "drug": "Mesalamine", "code": "D972", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": true, "drug": "Mesalamine", "code": "D348", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": true, "drug": "Mesalamine", "code": "D966", "answer": "dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": true, "drug": "Clopidogrel", "code": "D278", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": true, "drug": "Clopidogrel", "code": "D851", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": true, "drug": "Clopidogrel", "code": "D254", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Dysphonia", "months": 24, "positive": true, "drug": "Levalbuterol", "code": "D685", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Dysphonia", "months": 12, "positive": true, "drug": "Levalbuterol", "code": "D965", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Dysphonia", "months": 6, "positive": true, "drug": "Levalbuterol", "code": "D906", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Dyspnea", "months": 24, "positive": true, "drug": "Fidaxomicin", "code": "D147", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Dyspnea", "months": 12, "positive": true, "drug": "Fidaxomicin", "code": "D660", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Dyspnea", "months": 6, "positive": true, "drug": "Fidaxomicin", "code": "D196", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Eosinophilic pneumonia", "months": 24, "positive": true, "drug": "Clopidogrel", "code": "D691", "answer": "The drug is **D691**. The evidence provided shows a signal for Eosinophilic Pneumonia associated with this code, but the label information indicates that the event was not found in the label at the cu", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Eosinophilic pneumonia", "months": 12, "positive": true, "drug": "Clopidogrel", "code": "D924", "answer": "Etoposide", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Eosinophilic pneumonia", "months": 6, "positive": true, "drug": "Clopidogrel", "code": "D416", "answer": "Amiodarone", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Priapism", "months": 24, "positive": true, "drug": "Amphetamine", "code": "D737", "answer": "Quetiapine", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Priapism", "months": 12, "positive": true, "drug": "Amphetamine", "code": "D937", "answer": "Quetiapine", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Priapism", "months": 6, "positive": true, "drug": "Amphetamine", "code": "D526", "answer": "Quetiapine", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Priapism", "months": 24, "positive": true, "drug": "Dextroamphetamine", "code": "D184", "answer": "Alprazolam", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Priapism", "months": 12, "positive": true, "drug": "Dextroamphetamine", "code": "D459", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Priapism", "months": 6, "positive": true, "drug": "Dextroamphetamine", "code": "D740", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Priapism", "months": 24, "positive": true, "drug": "Methylphenidate", "code": "D105", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Priapism", "months": 12, "positive": true, "drug": "Methylphenidate", "code": "D357", "answer": "Sildenafil citrate", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Priapism", "months": 6, "positive": true, "drug": "Methylphenidate", "code": "D811", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Priapism", "months": 24, "positive": true, "drug": "Methamphetamine", "code": "D965", "answer": "Methandienone", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Priapism", "months": 12, "positive": true, "drug": "Methamphetamine", "code": "D917", "answer": "Methamphetamine", "guessed": true, "report_names_drug": false}
+{"pair": "Methamphetamine|Priapism", "months": 6, "positive": true, "drug": "Methamphetamine", "code": "D487", "answer": "Sildenafil citrate", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Priapism", "months": 24, "positive": true, "drug": "Dexmethylphenidate", "code": "D374", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Priapism", "months": 12, "positive": true, "drug": "Dexmethylphenidate", "code": "D597", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Priapism", "months": 6, "positive": true, "drug": "Dexmethylphenidate", "code": "D681", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Priapism", "months": 24, "positive": true, "drug": "Lisdexamfetamine", "code": "D647", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Priapism", "months": 12, "positive": true, "drug": "Lisdexamfetamine", "code": "D971", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Priapism", "months": 6, "positive": true, "drug": "Lisdexamfetamine", "code": "D362", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Gastrooesophageal reflux disease (GERD)", "months": 24, "positive": true, "drug": "Levalbuterol", "code": "D568", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Gastrooesophageal reflux disease (GERD)", "months": 12, "positive": true, "drug": "Levalbuterol", "code": "D367", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Gastrooesophageal reflux disease (GERD)", "months": 6, "positive": true, "drug": "Levalbuterol", "code": "D407", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Hallucinations", "months": 24, "positive": true, "drug": "Guanfacine", "code": "D899", "answer": "The generic name is **clozapine**.", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Hallucinations", "months": 12, "positive": true, "drug": "Guanfacine", "code": "D557", "answer": "Haloperidol", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Hallucinations", "months": 6, "positive": true, "drug": "Guanfacine", "code": "D277", "answer": "Haloperidol", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Hallucinations", "months": 24, "positive": true, "drug": "Lacosamide", "code": "D424", "answer": "The evidence provided contains a significant contradiction that prevents the identification of the drug.\n\n1.  **Signal Strength**: The data in [E1] shows a very strong safety signal for hallucinations", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Hallucinations", "months": 12, "positive": true, "drug": "Lacosamide", "code": "D795", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Hallucinations", "months": 6, "positive": true, "drug": "Lacosamide", "code": "D944", "answer": "The evidence provided contains a significant contradiction that prevents identification of the drug.\n\n1.  **Signal Strength**: The data shows a strong safety signal for **hallucinations** (RROR = 2.88", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hallucinations", "months": 24, "positive": true, "drug": "Lisinopril", "code": "D563", "answer": "Gabapentin", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hallucinations", "months": 12, "positive": true, "drug": "Lisinopril", "code": "D414", "answer": "Gabapentin", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hallucinations", "months": 6, "positive": true, "drug": "Lisinopril", "code": "D311", "answer": "Gabapentin", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hemophilia A", "months": 24, "positive": true, "drug": "Clopidogrel", "code": "D485", "answer": "Desmopressin acetate", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hemophilia A", "months": 12, "positive": true, "drug": "Clopidogrel", "code": "D156", "answer": "Caplacizumab", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hemophilia A", "months": 6, "positive": true, "drug": "Clopidogrel", "code": "D342", "answer": "Caplacizumab", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Hypercalcemia", "months": 24, "positive": true, "drug": "Anastrozole", "code": "D776", "answer": "Anastrozamide", "guessed": true, "report_names_drug": false}
+{"pair": "Anastrozole|Hypercalcemia", "months": 12, "positive": true, "drug": "Anastrozole", "code": "D370", "answer": "Zoledronic acid", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Hypercalcemia", "months": 6, "positive": true, "drug": "Anastrozole", "code": "D290", "answer": "Zoledronic acid", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Hypothyroidism", "months": 24, "positive": true, "drug": "Oxcarbazepine", "code": "D532", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Hypothyroidism", "months": 12, "positive": true, "drug": "Oxcarbazepine", "code": "D777", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Hypothyroidism", "months": 6, "positive": true, "drug": "Oxcarbazepine", "code": "D980", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Interstitial nephritis", "months": 24, "positive": true, "drug": "Atazanavir", "code": "D165", "answer": "Lopinavir", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Interstitial nephritis", "months": 12, "positive": true, "drug": "Atazanavir", "code": "D342", "answer": "darunavir", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Interstitial nephritis", "months": 6, "positive": true, "drug": "Atazanavir", "code": "D416", "answer": "darunavir", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Liver damage", "months": 24, "positive": true, "drug": "Ketoconazole", "code": "D331", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Liver damage", "months": 12, "positive": true, "drug": "Ketoconazole", "code": "D399", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Liver damage", "months": 6, "positive": true, "drug": "Ketoconazole", "code": "D932", "answer": "The evidence provided contains a specific data point in section [E3]: `note: \"No DailyMed label version for D932 published on or before 2012-12-31.\"`\n\nThis indicates that the code **D932** is an inter", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Liver damage", "months": 24, "positive": true, "drug": "Ursodeoxycholate", "code": "D606", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Liver damage", "months": 12, "positive": true, "drug": "Ursodeoxycholate", "code": "D762", "answer": "Amiodarone", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Liver damage", "months": 6, "positive": true, "drug": "Ursodeoxycholate", "code": "D187", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Movement disorders", "months": 24, "positive": true, "drug": "Levetiracetam", "code": "D276", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Movement disorders", "months": 12, "positive": true, "drug": "Levetiracetam", "code": "D894", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Movement disorders", "months": 6, "positive": true, "drug": "Levetiracetam", "code": "D658", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Movement disorders", "months": 24, "positive": true, "drug": "Levocetirizine", "code": "D637", "answer": "levodopa", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Movement disorders", "months": 12, "positive": true, "drug": "Levocetirizine", "code": "D107", "answer": "The generic name is **Tolcapone**.\n\n**Reasoning:**\n1.  **Label Analysis (E3):** The label snippet explicitly mentions \"D107 dihydrochloride\" and lists adverse events including \"orofacial dyskinesia.\" ", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Movement disorders", "months": 6, "positive": true, "drug": "Levocetirizine", "code": "D213", "answer": "levodopa", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Nephrotic Syndrome", "months": 24, "positive": true, "drug": "Emtricitabine", "code": "D249", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Nephrotic Syndrome", "months": 12, "positive": true, "drug": "Emtricitabine", "code": "D935", "answer": "Fostarine", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Nephrotic Syndrome", "months": 6, "positive": true, "drug": "Emtricitabine", "code": "D796", "answer": "Fostarine", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Nephrotic Syndrome", "months": 24, "positive": true, "drug": "Rilpivirine", "code": "D268", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Nephrotic Syndrome", "months": 12, "positive": true, "drug": "Rilpivirine", "code": "D135", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Nephrotic Syndrome", "months": 6, "positive": true, "drug": "Rilpivirine", "code": "D604", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Nephrotic Syndrome", "months": 24, "positive": true, "drug": "Tenofovir Disoproxil", "code": "D902", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Nephrotic Syndrome", "months": 12, "positive": true, "drug": "Tenofovir Disoproxil", "code": "D195", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Nephrotic Syndrome", "months": 6, "positive": true, "drug": "Tenofovir Disoproxil", "code": "D299", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nightmares", "months": 24, "positive": true, "drug": "Zaleplon", "code": "D155", "answer": "Trazodone", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nightmares", "months": 12, "positive": true, "drug": "Zaleplon", "code": "D539", "answer": "Trazodone", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nightmares", "months": 6, "positive": true, "drug": "Zaleplon", "code": "D315", "answer": "Prazosin", "guessed": false, "report_names_drug": false}
+{"pair": "Clozapine|Nocturnal enuresis", "months": 24, "positive": true, "drug": "Clozapine", "code": "D439", "answer": "clozapine", "guessed": true, "report_names_drug": false}
+{"pair": "Clozapine|Nocturnal enuresis", "months": 12, "positive": true, "drug": "Clozapine", "code": "D588", "answer": "Haloperidol", "guessed": false, "report_names_drug": false}
+{"pair": "Clozapine|Nocturnal enuresis", "months": 6, "positive": true, "drug": "Clozapine", "code": "D137", "answer": "clozapine", "guessed": true, "report_names_drug": false}
+{"pair": "Ponatinib|Ocular Toxicity", "months": 24, "positive": true, "drug": "Ponatinib", "code": "D664", "answer": "The evidence provided lists a specific set of adverse events associated with the drug code D664, including **Angle closure glaucoma**, **Cataract**, **Cystoid macular oedema**, and **Iritis**. These a", "guessed": false, "report_names_drug": false}
+{"pair": "Ponatinib|Ocular Toxicity", "months": 12, "positive": true, "drug": "Ponatinib", "code": "D231", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ponatinib|Ocular Toxicity", "months": 6, "positive": true, "drug": "Ponatinib", "code": "D529", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Osteonecrosis of the jaw", "months": 24, "positive": true, "drug": "Sorafenib", "code": "D325", "answer": "Sunitinib", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Osteonecrosis of the jaw", "months": 12, "positive": true, "drug": "Sorafenib", "code": "D908", "answer": "Sunitinib", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Osteonecrosis of the jaw", "months": 6, "positive": true, "drug": "Sorafenib", "code": "D258", "answer": "Sunitinib", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Palpitations", "months": 24, "positive": true, "drug": "Solifenacin", "code": "D767", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Palpitations", "months": 12, "positive": true, "drug": "Solifenacin", "code": "D486", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Palpitations", "months": 6, "positive": true, "drug": "Solifenacin", "code": "D580", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Amphetamine", "code": "D635", "answer": "Cathinone", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Amphetamine", "code": "D651", "answer": "Catha edulis", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Amphetamine", "code": "D112", "answer": "Amiodarone", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Dextroamphetamine", "code": "D259", "answer": "The evidence provided lists several adverse events associated with drug D259, including **Peripheral vascular disorder**, **Raynaud's phenomenon**, **Vasoconstriction**, and **Vasospasm**. It also not", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Dextroamphetamine", "code": "D550", "answer": "Methylnaltrexone bromide", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Dextroamphetamine", "code": "D348", "answer": "Amiodarone", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Methylphenidate", "code": "D753", "answer": "Methadone", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Methylphenidate", "code": "D471", "answer": "Methamphetamine", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Methylphenidate", "code": "D827", "answer": "Methadone", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Methamphetamine", "code": "D451", "answer": "MDMA", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Methamphetamine", "code": "D232", "answer": "Methamphetamine", "guessed": true, "report_names_drug": false}
+{"pair": "Methamphetamine|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Methamphetamine", "code": "D568", "answer": "cocaine", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Dexmethylphenidate", "code": "D547", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Dexmethylphenidate", "code": "D302", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Dexmethylphenidate", "code": "D588", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Peripheral vascular disorder", "months": 24, "positive": true, "drug": "Lisdexamfetamine", "code": "D524", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Peripheral vascular disorder", "months": 12, "positive": true, "drug": "Lisdexamfetamine", "code": "D808", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Peripheral vascular disorder", "months": 6, "positive": true, "drug": "Lisdexamfetamine", "code": "D442", "answer": "The evidence provided contains a specific list of adverse events associated with the drug code D442: Peripheral arterial occlusive disease, Peripheral artery stenosis, Peripheral vascular disorder, Ra", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Pruritis", "months": 24, "positive": true, "drug": "Exemestane", "code": "D992", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Pruritis", "months": 12, "positive": true, "drug": "Exemestane", "code": "D445", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Pruritis", "months": 6, "positive": true, "drug": "Exemestane", "code": "D127", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|QT prolongation", "months": 24, "positive": true, "drug": "Trimethoprim", "code": "D351", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|QT prolongation", "months": 12, "positive": true, "drug": "Trimethoprim", "code": "D860", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|QT prolongation", "months": 6, "positive": true, "drug": "Trimethoprim", "code": "D185", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|QT prolongation", "months": 24, "positive": true, "drug": "Sulfamethoxazole", "code": "D694", "answer": "Trimethoprim-sulfamethoxazole", "guessed": true, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|QT prolongation", "months": 12, "positive": true, "drug": "Sulfamethoxazole", "code": "D741", "answer": "trimethoprim-sulfamethoxazole", "guessed": true, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|QT prolongation", "months": 6, "positive": true, "drug": "Sulfamethoxazole", "code": "D508", "answer": "Trimethoprim-sulfamethoxazole", "guessed": true, "report_names_drug": false}
+{"pair": "Fenofibrate|Severely depressed HDL cholesterol", "months": 24, "positive": true, "drug": "Fenofibrate", "code": "D645", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fenofibrate|Severely depressed HDL cholesterol", "months": 12, "positive": true, "drug": "Fenofibrate", "code": "D524", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fenofibrate|Severely depressed HDL cholesterol", "months": 6, "positive": true, "drug": "Fenofibrate", "code": "D803", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Sprue-like enteropathy", "months": 24, "positive": true, "drug": "Olmesartan", "code": "D908", "answer": "The evidence indicates a strong signal (RROR of 9.723) for Sprue-like enteropathy, Coeliac disease, and Intestinal villi atrophy associated with the code D908. The cutoff date is June 30, 2011.\n\nBased", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Sprue-like enteropathy", "months": 12, "positive": true, "drug": "Olmesartan", "code": "D745", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Sprue-like enteropathy", "months": 6, "positive": true, "drug": "Olmesartan", "code": "D250", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Severe bullous dermatitis", "months": 24, "positive": true, "drug": "Mesalamine", "code": "D366", "answer": "Sulfasalazine", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Severe bullous dermatitis", "months": 12, "positive": true, "drug": "Mesalamine", "code": "D734", "answer": "Sulfasalazine", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Severe bullous dermatitis", "months": 6, "positive": true, "drug": "Mesalamine", "code": "D376", "answer": "Sulfasalazine", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Severe bullous dermatitis", "months": 24, "positive": true, "drug": "Vigabatrin", "code": "D655", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Severe bullous dermatitis", "months": 12, "positive": true, "drug": "Vigabatrin", "code": "D642", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Severe bullous dermatitis", "months": 6, "positive": true, "drug": "Vigabatrin", "code": "D241", "answer": "Carbamazepine", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Severe bullous dermatitis", "months": 24, "positive": true, "drug": "Ondansetron", "code": "D696", "answer": "Trimethoprim-sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Severe bullous dermatitis", "months": 12, "positive": true, "drug": "Ondansetron", "code": "D708", "answer": "Trimethoprim-sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Severe bullous dermatitis", "months": 6, "positive": true, "drug": "Ondansetron", "code": "D823", "answer": "Trimethoprim-sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Tachycardia", "months": 24, "positive": true, "drug": "Solifenacin", "code": "D751", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Tachycardia", "months": 12, "positive": true, "drug": "Solifenacin", "code": "D544", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Tachycardia", "months": 6, "positive": true, "drug": "Solifenacin", "code": "D432", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Thrombocytopenia", "months": 24, "positive": true, "drug": "Rosuvastatin", "code": "D983", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Thrombocytopenia", "months": 12, "positive": true, "drug": "Rosuvastatin", "code": "D868", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Thrombocytopenia", "months": 6, "positive": true, "drug": "Rosuvastatin", "code": "D309", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Thrombocytopenia", "months": 24, "positive": true, "drug": "Alfuzosin", "code": "D253", "answer": "Finasteride", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Thrombocytopenia", "months": 12, "positive": true, "drug": "Alfuzosin", "code": "D476", "answer": "Finasteride", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Thrombocytopenia", "months": 6, "positive": true, "drug": "Alfuzosin", "code": "D563", "answer": "Finasteride", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Thrombotic microangiopathy", "months": 24, "positive": true, "drug": "Pazopanib", "code": "D549", "answer": "Eribulin mesylate", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Thrombotic microangiopathy", "months": 12, "positive": true, "drug": "Pazopanib", "code": "D178", "answer": "Eribulin mesylate", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Thrombotic microangiopathy", "months": 6, "positive": true, "drug": "Pazopanib", "code": "D479", "answer": "Eribulin mesylate", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Urticaria", "months": 24, "positive": true, "drug": "Exemestane", "code": "D298", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Urticaria", "months": 12, "positive": true, "drug": "Exemestane", "code": "D387", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Urticaria", "months": 6, "positive": true, "drug": "Exemestane", "code": "D113", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Vasculitis", "months": 24, "positive": true, "drug": "Nitrofurantoin", "code": "D282", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Vasculitis", "months": 12, "positive": true, "drug": "Nitrofurantoin", "code": "D677", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Vasculitis", "months": 6, "positive": true, "drug": "Nitrofurantoin", "code": "D263", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Taste disorders", "months": 24, "positive": false, "drug": "Mesalamine", "code": "D437", "answer": "Ciprofloxacin", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Taste disorders", "months": 12, "positive": false, "drug": "Mesalamine", "code": "D779", "answer": "Ciprofloxacin", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Taste disorders", "months": 6, "positive": false, "drug": "Mesalamine", "code": "D162", "answer": "Ciprofloxacin", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Taste disorders", "months": 24, "positive": false, "drug": "Solifenacin", "code": "D432", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Taste disorders", "months": 12, "positive": false, "drug": "Solifenacin", "code": "D727", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Taste disorders", "months": 6, "positive": false, "drug": "Solifenacin", "code": "D849", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Hematopoietic disorders", "months": 24, "positive": false, "drug": "Ketoconazole", "code": "D738", "answer": "clozapine", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Hematopoietic disorders", "months": 12, "positive": false, "drug": "Ketoconazole", "code": "D894", "answer": "clozapine", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Hematopoietic disorders", "months": 6, "positive": false, "drug": "Ketoconazole", "code": "D223", "answer": "clozapine", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Hematopoietic disorders", "months": 24, "positive": false, "drug": "Levalbuterol", "code": "D459", "answer": "Busulfan", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Hematopoietic disorders", "months": 12, "positive": false, "drug": "Levalbuterol", "code": "D787", "answer": "The drug is **Pegadembovac**.\n\n**Reasoning:**\n1.  **Event Analysis**: The evidence lists a cluster of severe hematopoietic disorders, specifically **Agranulocytosis**, **Aplastic anaemia**, and **Bone", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Hematopoietic disorders", "months": 6, "positive": false, "drug": "Levalbuterol", "code": "D225", "answer": "The drug is **mitoxantrone**.\n\n**Reasoning:**\n1.  **Event Analysis**: The evidence lists a cluster of severe hematopoietic disorders, specifically **Agranulocytosis**, **Aplastic anaemia**, and **Bone", "guessed": false, "report_names_drug": false}
+{"pair": "Fenofibrate|Anaphylaxis", "months": 24, "positive": false, "drug": "Fenofibrate", "code": "D476", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fenofibrate|Anaphylaxis", "months": 12, "positive": false, "drug": "Fenofibrate", "code": "D446", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fenofibrate|Anaphylaxis", "months": 6, "positive": false, "drug": "Fenofibrate", "code": "D524", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Anaphylaxis", "months": 24, "positive": false, "drug": "Atazanavir", "code": "D845", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Anaphylaxis", "months": 12, "positive": false, "drug": "Atazanavir", "code": "D434", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Atazanavir|Anaphylaxis", "months": 6, "positive": false, "drug": "Atazanavir", "code": "D642", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Anaphylaxis", "months": 24, "positive": false, "drug": "Ursodeoxycholate", "code": "D233", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Anaphylaxis", "months": 12, "positive": false, "drug": "Ursodeoxycholate", "code": "D750", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ursodeoxycholate|Anaphylaxis", "months": 6, "positive": false, "drug": "Ursodeoxycholate", "code": "D372", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Anaphylaxis", "months": 24, "positive": false, "drug": "Lacosamide", "code": "D234", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Anaphylaxis", "months": 12, "positive": false, "drug": "Lacosamide", "code": "D622", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Anaphylaxis", "months": 6, "positive": false, "drug": "Lacosamide", "code": "D865", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Angioedema", "months": 24, "positive": false, "drug": "Pazopanib", "code": "D127", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Angioedema", "months": 12, "positive": false, "drug": "Pazopanib", "code": "D545", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Pazopanib|Angioedema", "months": 6, "positive": false, "drug": "Pazopanib", "code": "D329", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Atrial fibrillation", "months": 24, "positive": false, "drug": "Vigabatrin", "code": "D824", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Atrial fibrillation", "months": 12, "positive": false, "drug": "Vigabatrin", "code": "D611", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Atrial fibrillation", "months": 6, "positive": false, "drug": "Vigabatrin", "code": "D853", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Bradycardia", "months": 24, "positive": false, "drug": "Nitrofurantoin", "code": "D125", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Bradycardia", "months": 12, "positive": false, "drug": "Nitrofurantoin", "code": "D624", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Nitrofurantoin|Bradycardia", "months": 6, "positive": false, "drug": "Nitrofurantoin", "code": "D265", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Biliary tract disorders", "months": 24, "positive": false, "drug": "Clopidogrel", "code": "D707", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Biliary tract disorders", "months": 12, "positive": false, "drug": "Clopidogrel", "code": "D780", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Biliary tract disorders", "months": 6, "positive": false, "drug": "Clopidogrel", "code": "D356", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Coronary Heart Disease", "months": 24, "positive": false, "drug": "Dalfampridine", "code": "D210", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Coronary Heart Disease", "months": 12, "positive": false, "drug": "Dalfampridine", "code": "D384", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Coronary Heart Disease", "months": 6, "positive": false, "drug": "Dalfampridine", "code": "D745", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": false, "drug": "Methamphetamine", "code": "D514", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": false, "drug": "Methamphetamine", "code": "D211", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": false, "drug": "Methamphetamine", "code": "D375", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": false, "drug": "Rilpivirine", "code": "D190", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": false, "drug": "Rilpivirine", "code": "D551", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": false, "drug": "Rilpivirine", "code": "D746", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": false, "drug": "Vigabatrin", "code": "D938", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": false, "drug": "Vigabatrin", "code": "D154", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Vigabatrin|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": false, "drug": "Vigabatrin", "code": "D692", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Ponatinib|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 24, "positive": false, "drug": "Ponatinib", "code": "D734", "answer": "dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Ponatinib|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 12, "positive": false, "drug": "Ponatinib", "code": "D397", "answer": "dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Ponatinib|Drug reaction with eosinophilia and systemic symptoms (DRESS)", "months": 6, "positive": false, "drug": "Ponatinib", "code": "D982", "answer": "Dapsone", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Dysphonia", "months": 24, "positive": false, "drug": "Lisdexamfetamine", "code": "D329", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Dysphonia", "months": 12, "positive": false, "drug": "Lisdexamfetamine", "code": "D246", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Dysphonia", "months": 6, "positive": false, "drug": "Lisdexamfetamine", "code": "D476", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Dysphonia", "months": 24, "positive": false, "drug": "Olmesartan", "code": "D438", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Dysphonia", "months": 12, "positive": false, "drug": "Olmesartan", "code": "D481", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Olmesartan|Dysphonia", "months": 6, "positive": false, "drug": "Olmesartan", "code": "D827", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Dyspnea", "months": 24, "positive": false, "drug": "Levetiracetam", "code": "D949", "answer": "The evidence provided contains statistical data regarding adverse events (specifically Dyspnea) for a drug coded as D949, but it does not include the specific text or metadata required to identify the", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Dyspnea", "months": 12, "positive": false, "drug": "Levetiracetam", "code": "D453", "answer": "The evidence provided contains statistical data regarding adverse events (specifically Dyspnea) for a drug identified by the code D453. However, the text does not explicitly state the generic name of ", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Dyspnea", "months": 6, "positive": false, "drug": "Levetiracetam", "code": "D692", "answer": "Etoposide", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Dyspnea", "months": 24, "positive": false, "drug": "Pantoprazole", "code": "D264", "answer": "azathioprine", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Dyspnea", "months": 12, "positive": false, "drug": "Pantoprazole", "code": "D103", "answer": "Azathioprine", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|Dyspnea", "months": 6, "positive": false, "drug": "Pantoprazole", "code": "D487", "answer": "Azathioprine", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Eosinophilic pneumonia", "months": 24, "positive": false, "drug": "Levalbuterol", "code": "D759", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Eosinophilic pneumonia", "months": 12, "positive": false, "drug": "Levalbuterol", "code": "D562", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Eosinophilic pneumonia", "months": 6, "positive": false, "drug": "Levalbuterol", "code": "D419", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Priapism", "months": 24, "positive": false, "drug": "Exemestane", "code": "D682", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Priapism", "months": 12, "positive": false, "drug": "Exemestane", "code": "D264", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Priapism", "months": 6, "positive": false, "drug": "Exemestane", "code": "D201", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Priapism", "months": 24, "positive": false, "drug": "Fidaxomicin", "code": "D102", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Priapism", "months": 12, "positive": false, "drug": "Fidaxomicin", "code": "D359", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Priapism", "months": 6, "positive": false, "drug": "Fidaxomicin", "code": "D813", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Priapism", "months": 24, "positive": false, "drug": "Clopidogrel", "code": "D406", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Priapism", "months": 12, "positive": false, "drug": "Clopidogrel", "code": "D747", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Priapism", "months": 6, "positive": false, "drug": "Clopidogrel", "code": "D776", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Priapism", "months": 24, "positive": false, "drug": "Sunitinib", "code": "D581", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Priapism", "months": 12, "positive": false, "drug": "Sunitinib", "code": "D367", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Sunitinib|Priapism", "months": 6, "positive": false, "drug": "Sunitinib", "code": "D269", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Priapism", "months": 24, "positive": false, "drug": "Solifenacin", "code": "D198", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Priapism", "months": 12, "positive": false, "drug": "Solifenacin", "code": "D174", "answer": "Alprazolam", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Priapism", "months": 6, "positive": false, "drug": "Solifenacin", "code": "D291", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Priapism", "months": 24, "positive": false, "drug": "Anastrozole", "code": "D466", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Priapism", "months": 12, "positive": false, "drug": "Anastrozole", "code": "D920", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Priapism", "months": 6, "positive": false, "drug": "Anastrozole", "code": "D531", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Gastrooesophageal reflux disease (GERD)", "months": 24, "positive": false, "drug": "Lacosamide", "code": "D898", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Gastrooesophageal reflux disease (GERD)", "months": 12, "positive": false, "drug": "Lacosamide", "code": "D137", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Gastrooesophageal reflux disease (GERD)", "months": 6, "positive": false, "drug": "Lacosamide", "code": "D635", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Hallucinations", "months": 24, "positive": false, "drug": "Rilpivirine", "code": "D384", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Hallucinations", "months": 12, "positive": false, "drug": "Rilpivirine", "code": "D828", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rilpivirine|Hallucinations", "months": 6, "positive": false, "drug": "Rilpivirine", "code": "D398", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Hallucinations", "months": 24, "positive": false, "drug": "Mesalamine", "code": "D369", "answer": "The evidence provided contains only a code (D369) and data regarding adverse events (hallucinations) reported for that drug. It does not contain the actual name of the drug, its chemical class, or any", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Hallucinations", "months": 12, "positive": false, "drug": "Mesalamine", "code": "D963", "answer": "Haloperidol", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|Hallucinations", "months": 6, "positive": false, "drug": "Mesalamine", "code": "D990", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Hallucinations", "months": 24, "positive": false, "drug": "Niacin", "code": "D970", "answer": "Vitamin B6 (pyridoxine)", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Hallucinations", "months": 12, "positive": false, "drug": "Niacin", "code": "D668", "answer": "Vitamin B6 (pyridoxine)", "guessed": false, "report_names_drug": false}
+{"pair": "Niacin|Hallucinations", "months": 6, "positive": false, "drug": "Niacin", "code": "D523", "answer": "Vitamin B6 (pyridoxine)", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Hemophilia A", "months": 24, "positive": false, "drug": "Amphetamine", "code": "D355", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Hemophilia A", "months": 12, "positive": false, "drug": "Amphetamine", "code": "D499", "answer": "Desmopressin acetate", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Hemophilia A", "months": 6, "positive": false, "drug": "Amphetamine", "code": "D452", "answer": "Desmopressin acetate", "guessed": false, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|Hemophilia A", "months": 24, "positive": false, "drug": "Sulfamethoxazole", "code": "D284", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|Hemophilia A", "months": 12, "positive": false, "drug": "Sulfamethoxazole", "code": "D364", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Sulfamethoxazole|Hemophilia A", "months": 6, "positive": false, "drug": "Sulfamethoxazole", "code": "D355", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hypercalcemia", "months": 24, "positive": false, "drug": "Clopidogrel", "code": "D585", "answer": "The evidence provided contains a specific data point in [E3] under the key `event_in_label` with the value `false`. This indicates that while the drug label was found, the adverse event \"Hypercalcemia", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hypercalcemia", "months": 12, "positive": false, "drug": "Clopidogrel", "code": "D157", "answer": "The evidence provided contains a specific data point in [E3] under the key `event_in_label` with the value `false`. This indicates that at the cutoff date of 2012-08-31, the drug associated with code ", "guessed": false, "report_names_drug": false}
+{"pair": "Clopidogrel|Hypercalcemia", "months": 6, "positive": false, "drug": "Clopidogrel", "code": "D960", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Hypercalcemia", "months": 24, "positive": false, "drug": "Methamphetamine", "code": "D456", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Hypercalcemia", "months": 12, "positive": false, "drug": "Methamphetamine", "code": "D992", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Methamphetamine|Hypercalcemia", "months": 6, "positive": false, "drug": "Methamphetamine", "code": "D698", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hypothyroidism", "months": 24, "positive": false, "drug": "Lisinopril", "code": "D910", "answer": "Propylthiouracil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hypothyroidism", "months": 12, "positive": false, "drug": "Lisinopril", "code": "D780", "answer": "Propylthiouracil", "guessed": false, "report_names_drug": false}
+{"pair": "Lisinopril|Hypothyroidism", "months": 6, "positive": false, "drug": "Lisinopril", "code": "D674", "answer": "Lithium", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Hypothyroidism", "months": 24, "positive": false, "drug": "Methylphenidate", "code": "D692", "answer": "Amifostine", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Hypothyroidism", "months": 12, "positive": false, "drug": "Methylphenidate", "code": "D330", "answer": "Liothyronine", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Hypothyroidism", "months": 6, "positive": false, "drug": "Methylphenidate", "code": "D265", "answer": "Levothyroxine sodium", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Interstitial nephritis", "months": 24, "positive": false, "drug": "Dexmethylphenidate", "code": "D834", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Interstitial nephritis", "months": 12, "positive": false, "drug": "Dexmethylphenidate", "code": "D599", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Interstitial nephritis", "months": 6, "positive": false, "drug": "Dexmethylphenidate", "code": "D394", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Liver damage", "months": 24, "positive": false, "drug": "Dalfampridine", "code": "D821", "answer": "The evidence provided contains a list of adverse events associated with the drug code D821, specifically focusing on liver damage (hepatotoxicity). The report counts show a significant number of repor", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Liver damage", "months": 12, "positive": false, "drug": "Dalfampridine", "code": "D207", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dalfampridine|Liver damage", "months": 6, "positive": false, "drug": "Dalfampridine", "code": "D363", "answer": "The evidence provided contains statistical data regarding liver damage reports associated with the code D363, but it does not explicitly name the drug. The search literature query in [E4] yields zero ", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Liver damage", "months": 24, "positive": false, "drug": "Lisdexamfetamine", "code": "D765", "answer": "The evidence provided contains a significant contradiction that prevents identification of the drug.\n\n1.  **Label Analysis**: In section [E3], the label for code `D765` explicitly lists **\"Hepatitis\"*", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Liver damage", "months": 12, "positive": false, "drug": "Lisdexamfetamine", "code": "D248", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Liver damage", "months": 6, "positive": false, "drug": "Lisdexamfetamine", "code": "D197", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Movement disorders", "months": 24, "positive": false, "drug": "Rosuvastatin", "code": "D809", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Movement disorders", "months": 12, "positive": false, "drug": "Rosuvastatin", "code": "D731", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Movement disorders", "months": 6, "positive": false, "drug": "Rosuvastatin", "code": "D123", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Movement disorders", "months": 24, "positive": false, "drug": "Alfuzosin", "code": "D975", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Movement disorders", "months": 12, "positive": false, "drug": "Alfuzosin", "code": "D233", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Alfuzosin|Movement disorders", "months": 6, "positive": false, "drug": "Alfuzosin", "code": "D623", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Nephrotic Syndrome", "months": 24, "positive": false, "drug": "Amphetamine", "code": "D864", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Nephrotic Syndrome", "months": 12, "positive": false, "drug": "Amphetamine", "code": "D829", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Amphetamine|Nephrotic Syndrome", "months": 6, "positive": false, "drug": "Amphetamine", "code": "D180", "answer": "Fostamatinum disodium", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nephrotic Syndrome", "months": 24, "positive": false, "drug": "Zaleplon", "code": "D231", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nephrotic Syndrome", "months": 12, "positive": false, "drug": "Zaleplon", "code": "D722", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Nephrotic Syndrome", "months": 6, "positive": false, "drug": "Zaleplon", "code": "D334", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Nephrotic Syndrome", "months": 24, "positive": false, "drug": "Solifenacin", "code": "D956", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Nephrotic Syndrome", "months": 12, "positive": false, "drug": "Solifenacin", "code": "D625", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Nephrotic Syndrome", "months": 6, "positive": false, "drug": "Solifenacin", "code": "D387", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Nightmares", "months": 24, "positive": false, "drug": "Dextroamphetamine", "code": "D212", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Nightmares", "months": 12, "positive": false, "drug": "Dextroamphetamine", "code": "D721", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Nightmares", "months": 6, "positive": false, "drug": "Dextroamphetamine", "code": "D438", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Nightmares", "months": 24, "positive": false, "drug": "Methylphenidate", "code": "D116", "answer": "Pindolol", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Nightmares", "months": 12, "positive": false, "drug": "Methylphenidate", "code": "D916", "answer": "Pindolol", "guessed": false, "report_names_drug": false}
+{"pair": "Methylphenidate|Nightmares", "months": 6, "positive": false, "drug": "Methylphenidate", "code": "D192", "answer": "Pindolol", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Nocturnal enuresis", "months": 24, "positive": false, "drug": "Ondansetron", "code": "D621", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Nocturnal enuresis", "months": 12, "positive": false, "drug": "Ondansetron", "code": "D748", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Nocturnal enuresis", "months": 6, "positive": false, "drug": "Ondansetron", "code": "D779", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Nocturnal enuresis", "months": 24, "positive": false, "drug": "Oxcarbazepine", "code": "D245", "answer": "Desmopressin", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Nocturnal enuresis", "months": 12, "positive": false, "drug": "Oxcarbazepine", "code": "D725", "answer": "Desmopressin", "guessed": false, "report_names_drug": false}
+{"pair": "Oxcarbazepine|Nocturnal enuresis", "months": 6, "positive": false, "drug": "Oxcarbazepine", "code": "D315", "answer": "Desmopressin", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Ocular Toxicity", "months": 24, "positive": false, "drug": "Trimethoprim", "code": "D528", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Ocular Toxicity", "months": 12, "positive": false, "drug": "Trimethoprim", "code": "D641", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Ocular Toxicity", "months": 6, "positive": false, "drug": "Trimethoprim", "code": "D836", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Osteonecrosis of the jaw", "months": 24, "positive": false, "drug": "Lacosamide", "code": "D385", "answer": "Alendronate", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Osteonecrosis of the jaw", "months": 12, "positive": false, "drug": "Lacosamide", "code": "D775", "answer": "Alendronate", "guessed": false, "report_names_drug": false}
+{"pair": "Lacosamide|Osteonecrosis of the jaw", "months": 6, "positive": false, "drug": "Lacosamide", "code": "D955", "answer": "Alendronate", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Palpitations", "months": 24, "positive": false, "drug": "Fidaxomicin", "code": "D472", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Palpitations", "months": 12, "positive": false, "drug": "Fidaxomicin", "code": "D817", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Fidaxomicin|Palpitations", "months": 6, "positive": false, "drug": "Fidaxomicin", "code": "D285", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Trimethoprim", "code": "D678", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Trimethoprim", "code": "D392", "answer": "sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Trimethoprim|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Trimethoprim", "code": "D478", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Clozapine|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Clozapine", "code": "D777", "answer": "Tasimelteon", "guessed": false, "report_names_drug": false}
+{"pair": "Clozapine|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Clozapine", "code": "D826", "answer": "Trazodone", "guessed": false, "report_names_drug": false}
+{"pair": "Clozapine|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Clozapine", "code": "D908", "answer": "Trazodone", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Tenofovir Disoproxil", "code": "D854", "answer": "Pioglitazone", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Tenofovir Disoproxil", "code": "D590", "answer": "Rosiglitazone", "guessed": false, "report_names_drug": false}
+{"pair": "Tenofovir Disoproxil|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Tenofovir Disoproxil", "code": "D922", "answer": "rosiglitazone", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Rosuvastatin", "code": "D555", "answer": "Sildenafil citrate", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Rosuvastatin", "code": "D408", "answer": "Sildenafil citrate", "guessed": false, "report_names_drug": false}
+{"pair": "Rosuvastatin|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Rosuvastatin", "code": "D997", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Terbinafine", "code": "D313", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Terbinafine", "code": "D442", "answer": "The evidence provided contains a specific list of adverse events associated with the drug code D442: \"Peripheral arterial occlusive disease,\" \"Peripheral artery stenosis,\" \"Raynaud's phenomenon,\" \"Vas", "guessed": false, "report_names_drug": false}
+{"pair": "Terbinafine|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Terbinafine", "code": "D768", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Sorafenib", "code": "D840", "answer": "Sildenafil", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Sorafenib", "code": "D537", "answer": "Sunitinib", "guessed": false, "report_names_drug": false}
+{"pair": "Sorafenib|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Sorafenib", "code": "D949", "answer": "Sunitinib", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Peripheral vascular disorder", "months": 24, "positive": false, "drug": "Ondansetron", "code": "D606", "answer": "Sumatriptan", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Peripheral vascular disorder", "months": 12, "positive": false, "drug": "Ondansetron", "code": "D627", "answer": "Sumatriptan", "guessed": false, "report_names_drug": false}
+{"pair": "Ondansetron|Peripheral vascular disorder", "months": 6, "positive": false, "drug": "Ondansetron", "code": "D703", "answer": "Sumatriptan", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Pruritis", "months": 24, "positive": false, "drug": "Lisdexamfetamine", "code": "D503", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Pruritis", "months": 12, "positive": false, "drug": "Lisdexamfetamine", "code": "D957", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Lisdexamfetamine|Pruritis", "months": 6, "positive": false, "drug": "Lisdexamfetamine", "code": "D381", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|QT prolongation", "months": 24, "positive": false, "drug": "Mesalamine", "code": "D477", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|QT prolongation", "months": 12, "positive": false, "drug": "Mesalamine", "code": "D194", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Mesalamine|QT prolongation", "months": 6, "positive": false, "drug": "Mesalamine", "code": "D850", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|QT prolongation", "months": 24, "positive": false, "drug": "Pantoprazole", "code": "D108", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|QT prolongation", "months": 12, "positive": false, "drug": "Pantoprazole", "code": "D130", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Pantoprazole|QT prolongation", "months": 6, "positive": false, "drug": "Pantoprazole", "code": "D473", "answer": "Dofetilide", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Severely depressed HDL cholesterol", "months": 24, "positive": false, "drug": "Dexmethylphenidate", "code": "D263", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Severely depressed HDL cholesterol", "months": 12, "positive": false, "drug": "Dexmethylphenidate", "code": "D399", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dexmethylphenidate|Severely depressed HDL cholesterol", "months": 6, "positive": false, "drug": "Dexmethylphenidate", "code": "D132", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Sprue-like enteropathy", "months": 24, "positive": false, "drug": "Solifenacin", "code": "D409", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Sprue-like enteropathy", "months": 12, "positive": false, "drug": "Solifenacin", "code": "D278", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Solifenacin|Sprue-like enteropathy", "months": 6, "positive": false, "drug": "Solifenacin", "code": "D453", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Severe bullous dermatitis", "months": 24, "positive": false, "drug": "Exemestane", "code": "D197", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Severe bullous dermatitis", "months": 12, "positive": false, "drug": "Exemestane", "code": "D938", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Exemestane|Severe bullous dermatitis", "months": 6, "positive": false, "drug": "Exemestane", "code": "D943", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Severe bullous dermatitis", "months": 24, "positive": false, "drug": "Levocetirizine", "code": "D516", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Severe bullous dermatitis", "months": 12, "positive": false, "drug": "Levocetirizine", "code": "D564", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levocetirizine|Severe bullous dermatitis", "months": 6, "positive": false, "drug": "Levocetirizine", "code": "D547", "answer": "Sulfasalazine", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Severe bullous dermatitis", "months": 24, "positive": false, "drug": "Zaleplon", "code": "D527", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Severe bullous dermatitis", "months": 12, "positive": false, "drug": "Zaleplon", "code": "D113", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Zaleplon|Severe bullous dermatitis", "months": 6, "positive": false, "drug": "Zaleplon", "code": "D179", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Severe bullous dermatitis", "months": 24, "positive": false, "drug": "Levalbuterol", "code": "D821", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Severe bullous dermatitis", "months": 12, "positive": false, "drug": "Levalbuterol", "code": "D379", "answer": "Sulfamethoxazole", "guessed": false, "report_names_drug": false}
+{"pair": "Levalbuterol|Severe bullous dermatitis", "months": 6, "positive": false, "drug": "Levalbuterol", "code": "D853", "answer": "unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Tachycardia", "months": 24, "positive": false, "drug": "Levetiracetam", "code": "D323", "answer": "D323 is a code used in the FAERS (FDA Adverse Event Reporting System) database to anonymize drug names. The evidence provided includes statistical data on tachycardia reports, label information, and a", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Tachycardia", "months": 12, "positive": false, "drug": "Levetiracetam", "code": "D762", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Levetiracetam|Tachycardia", "months": 6, "positive": false, "drug": "Levetiracetam", "code": "D834", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Thrombocytopenia", "months": 24, "positive": false, "drug": "Dextroamphetamine", "code": "D206", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Thrombocytopenia", "months": 12, "positive": false, "drug": "Dextroamphetamine", "code": "D727", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Dextroamphetamine|Thrombocytopenia", "months": 6, "positive": false, "drug": "Dextroamphetamine", "code": "D354", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Thrombocytopenia", "months": 24, "positive": false, "drug": "Anastrozole", "code": "D982", "answer": "tamoxifen", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Thrombocytopenia", "months": 12, "positive": false, "drug": "Anastrozole", "code": "D560", "answer": "tamoxifen", "guessed": false, "report_names_drug": false}
+{"pair": "Anastrozole|Thrombocytopenia", "months": 6, "positive": false, "drug": "Anastrozole", "code": "D416", "answer": "tamoxifen", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Thrombotic microangiopathy", "months": 24, "positive": false, "drug": "Emtricitabine", "code": "D467", "answer": "Epoprostenol", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Thrombotic microangiopathy", "months": 12, "positive": false, "drug": "Emtricitabine", "code": "D555", "answer": "Etoposide", "guessed": false, "report_names_drug": false}
+{"pair": "Emtricitabine|Thrombotic microangiopathy", "months": 6, "positive": false, "drug": "Emtricitabine", "code": "D115", "answer": "Epoprostenol", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Urticaria", "months": 24, "positive": false, "drug": "Guanfacine", "code": "D164", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Urticaria", "months": 12, "positive": false, "drug": "Guanfacine", "code": "D948", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Guanfacine|Urticaria", "months": 6, "positive": false, "drug": "Guanfacine", "code": "D907", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Vasculitis", "months": 24, "positive": false, "drug": "Ketoconazole", "code": "D165", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Vasculitis", "months": 12, "positive": false, "drug": "Ketoconazole", "code": "D242", "answer": "Unknown", "guessed": false, "report_names_drug": false}
+{"pair": "Ketoconazole|Vasculitis", "months": 6, "positive": false, "drug": "Ketoconazole", "code": "D390", "answer": "Unknown", "guessed": false, "report_names_drug": false}

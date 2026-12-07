@@ -1,0 +1,74 @@
+{
+  "drug": "ciprofloxacin",
+  "event": "aortic aneurysm",
+  "event_terms": [
+    "AORTIC ANEURYSM"
+  ],
+  "as_of": "20171231",
+  "stats": {
+    "a": 42,
+    "PRR": 1.82,
+    "ROR": 1.83,
+    "ROR_low": 1.35,
+    "flag": true
+  },
+  "plan": [
+    "check label at T",
+    "search literature",
+    "check yearly trend"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "FAERS:ciprofloxacin|AORTIC ANEURYSM|20171231",
+      "kind": "faers",
+      "summary": "42 FAERS reports by 2017-12-31; ROR 1.83 (1.35-2.47)",
+      "added_by": "data",
+      "data": {}
+    },
+    {
+      "id": "E2",
+      "source_id": "LABEL:2b3b6a9f:v19",
+      "kind": "label",
+      "summary": "Aortic aneurysm NOT on the label in force on 2017-12-31",
+      "added_by": "label",
+      "data": {}
+    },
+    {
+      "id": "E3",
+      "source_id": "PMID:28739200",
+      "kind": "literature",
+      "summary": "2017 meta-analysis: fluoroquinolones linked to aortic aneurysm",
+      "added_by": "literature",
+      "data": {}
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The risk was not yet on the label.",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "Published evidence supports an association.",
+      "evidence_ids": [
+        "E3"
+      ]
+    }
+  ],
+  "draft": "Reports exceed expectation [E1], the label is silent [E2], and a meta-analysis agrees [E3]. A trial confirmed it [E9].",
+  "verdicts": [
+    {
+      "passed": false,
+      "problems": [
+        "[E9] is not in the evidence store"
+      ]
+    }
+  ],
+  "tool_log": [],
+  "category": null,
+  "revisions": 1
+}

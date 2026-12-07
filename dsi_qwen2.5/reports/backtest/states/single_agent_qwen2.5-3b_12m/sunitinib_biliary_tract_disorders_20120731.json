@@ -1,0 +1,244 @@
+{
+  "drug": "sunitinib",
+  "event": "biliary tract disorders",
+  "event_terms": [
+    "CHOLECYSTITIS",
+    "CHOLECYSTITIS ACUTE",
+    "CHOLECYSTITIS CHRONIC"
+  ],
+  "as_of": "20120731",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c:v24",
+      "kind": "label",
+      "summary": "Label in force on 20120731 (published 20120511): CHOLECYSTITIS NOT on the label; CHOLECYSTITIS ACUTE NOT on the label; CHOLECYSTITIS CHRONIC NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sunitinib",
+        "as_of_used": "20120731",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120511",
+        "terms": [
+          {
+            "term": "CHOLECYSTITIS",
+            "on_label": false
+          },
+          {
+            "term": "CHOLECYSTITIS ACUTE",
+            "on_label": false
+          },
+          {
+            "term": "CHOLECYSTITIS CHRONIC",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c:v24"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sunitinib|CHOLECYSTITIS+CHOLECYSTITIS ACUTE+CHOLECYSTITIS CHRONIC|20120731",
+      "kind": "faers",
+      "summary": "75 FAERS reports of sunitinib + CHOLECYSTITIS/CHOLECYSTITIS ACUTE/CHOLECYSTITIS CHRONIC by 20120731; PRR 1.87, ROR 1.87 (95% CI 1.49-2.35), chi-square 30.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "a": 75,
+        "b": 12013,
+        "c": 10078,
+        "d": 3021018,
+        "evidence_id": "FAERS:sunitinib|CHOLECYSTITIS+CHOLECYSTITIS ACUTE+CHOLECYSTITIS CHRONIC|20120731",
+        "stats": {
+          "a": 75,
+          "b": 12013,
+          "c": 10078,
+          "d": 3021018,
+          "prr": 1.8660881261172777,
+          "ror": 1.8714953191130987,
+          "ror_low": 1.490140318205149,
+          "ror_high": 2.3504462544043774,
+          "chi2": 30.025110444544797,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sunitinib|CHOLECYSTITIS+CHOLECYSTITIS ACUTE+CHOLECYSTITIS CHRONIC|20120731",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sunitinib + event up to 20120731 (last years: 2009: 15, 2010: 21, 2011: 11, 2012: 7)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of_used": "20120731",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 1
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 5
+          },
+          {
+            "year": 2007,
+            "reports": 7
+          },
+          {
+            "year": 2008,
+            "reports": 8
+          },
+          {
+            "year": 2009,
+            "reports": 15
+          },
+          {
+            "year": 2010,
+            "reports": 21
+          },
+          {
+            "year": 2011,
+            "reports": 11
+          },
+          {
+            "year": 2012,
+            "reports": 7
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sunitinib|CHOLECYSTITIS+CHOLECYSTITIS ACUTE+CHOLECYSTITIS CHRONIC|20120731"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:19213671",
+      "kind": "literature",
+      "summary": "Acalculous cholecystitis in a patient with metastatic renal cell carcinoma treated with sunitinib. (Clinical genitourinary cancer, 2009)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "19213671",
+        "title": "Acalculous cholecystitis in a patient with metastatic renal cell carcinoma treated with sunitinib.",
+        "abstract": "A 62-year-old woman was treated with sunitinib as a second-line therapy for metastatic clear-cell renal carcinoma. She was given oral sunitinib 50 mg once daily, 4 weeks on followed by 2 week off. During the fourth week of her first cycle, the patient was admitted to our hospital because of an acute-onset, right upper quadrant pain associated with nausea and vomiting. She was diagnosed with acute acalculous cholecystitis, which was treated with broad-spectrum antibiotics, and sunitinib therapy was discontinued. A follow-up computed tomography scan of the abdomen revealed a complete resolution of gallbladder changes. Our patient did not have major risk factors for developing an acalculous cholecystitis except for a relative immunosuppressed state secondary to her advanced renal cancer. The Naranjo Adverse Drug Reaction Probability Scale score for this event was 5, indicating a probable association of the event with sunitinib. Because the use of sunitinib is expanding in clinical practice, we want to alert the oncology community about this uncommon and life-threatening complication in patients receiving sunitinib or another agent with antiangiogenic activity.",
+        "journal": "Clinical genitourinary cancer",
+        "year": "2009",
+        "evidence_id": "PMID:19213671"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:17461715",
+      "kind": "literature",
+      "summary": "Emphysematous cholecystitis in a patient with gastrointestinal stromal tumor treated with sunitinib. (Pharmacotherapy, 2007)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "17461715",
+        "title": "Emphysematous cholecystitis in a patient with gastrointestinal stromal tumor treated with sunitinib.",
+        "abstract": "A 50-year-old man had a metastatic gastrointestinal stromal tumor that was refractory to imatinib. He was prescribed a 6-week course of treatment with oral sunitinib 50 mg/day. During the fourth week of his first cycle of treatment with the drug, the patient developed acute-onset, right upper quadrant pain associated with nausea, vomiting, and fever; laboratory tests revealed leukocytosis and mild hyperbilirubinemia. He was diagnosed with acute emphysematous cholecystitis, which was treated with broad-spectrum antibiotics and percutaneous cholecystostomy. His symptoms resolved, and he successfully completed his course of therapy with sunitinib. Using the Naranjo adverse drug reaction probability scale, a score of 5 was derived, which indicates that the likelihood was probable that this adverse event was caused by sunitinib.",
+        "journal": "Pharmacotherapy",
+        "year": "2007",
+        "evidence_id": "PMID:17461715"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:22348690",
+      "kind": "literature",
+      "summary": "Life-threatening acute acalculous cholecystitis in a patient with renal cell carcinoma treated by sunitinib: a case report. (Journal of medical case reports, 2012)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "22348690",
+        "title": "Life-threatening acute acalculous cholecystitis in a patient with renal cell carcinoma treated by sunitinib: a case report.",
+        "abstract": "Sunitinib, an oral multitargeted tyrosine kinase inhibitor, is widely used in the treatment of renal cell carcinoma and gastrointestinal stromal tumor and has had a variety of adverse events. However, sunitinib-related acute cholecystitis has been reported in only two patients with gastrointestinal stromal tumor and renal cell carcinoma (clear cell subtype). A 75-year-old Japanese woman with a right sided abdominal swelling was referred to our hospital. Computed tomography (CT) showed a hypervascular bulky tumor in her right kidney, suggesting right renal cell carcinoma in clinical T4N0M0. Although sunitinib therapy was started as neoadjuvant chemotherapy, during the fourth week of the first cycle, she developed acute acalculous cholecystitis and disseminated intravascular coagulation associated with sunitinib. Sunitinib therapy was discontinued immediately and she recovered after subsequent treatment with antibiotics and gabexate mesilate followed by percutaneous cholecystostomy. Cholecystectomy and right radical nephrectomy were performed and pathological examination showed that her renal tumor was a chromophobe renal cell carcinoma (pT2) with necrosis. Inflammation and ischemia were observed in the gallbladder wall, which was compatible with acute acalculous cholecystitis. There has been no evidence of disease recurrence for more than six months. We described the third case of sunitinib-related acute cholecystitis in a patient with chromophobe renal cell carcinoma. Attention is required to sunitinib-related acute cholecystitis which, while uncommon, could be life-threatening.",
+        "journal": "Journal of medical case reports",
+        "year": "2012",
+        "evidence_id": "PMID:22348690"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The evidence [E1] shows that cholecytisis, cholecytisis acute, and cholecytisis chronic are not listed on the label in force on 20120731. [E2] indicates 75 FAERS reports of sunitinib associated with these conditions, with a PRR of 1.87 and ROR of 1.87, suggesting a statistical signal. [E3] and [E4] [E5] provide case studies of patients experiencing cholecystitis while on sunitinib, supporting the statistical signal. Therefore, based on the evidence, sunitinib is a new signal for cholecytisis and its acute and chronic forms, warranting further investigation and potential labeling changes.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sunitinib",
+        "event_terms": [
+          "CHOLECYSTITIS",
+          "CHOLECYSTITIS ACUTE",
+          "CHOLECYSTITIS CHRONIC"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,432 @@
+{
+  "drug": "pantoprazole",
+  "event": "dyspnea",
+  "event_terms": [
+    "DYSPNOEA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 1876,
+    "b": 27479,
+    "c": 82097,
+    "d": 2528857,
+    "prr": 2.0324631600806673,
+    "ror": 2.1029497457756103,
+    "ror_low": 2.0058260276089848,
+    "ror_high": 2.2047762729100477,
+    "chi2": 993.536252887842,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (429 -> 739 reports, last 2 years vs the 2 before)",
+    "rank": "#2 of the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v20",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111216): DYSPNOEA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111216",
+        "terms": [
+          {
+            "term": "DYSPNOEA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v20"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pantoprazole|DYSPNOEA|20111231",
+      "kind": "faers",
+      "summary": "1876 FAERS reports of pantoprazole + DYSPNOEA by 20111231; PRR 2.03, ROR 2.10 (95% CI 2.01-2.20), chi-square 993.5",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 1876,
+        "b": 27479,
+        "c": 82097,
+        "d": 2528857,
+        "evidence_id": "FAERS:pantoprazole|DYSPNOEA|20111231",
+        "stats": {
+          "a": 1876,
+          "b": 27479,
+          "c": 82097,
+          "d": 2528857,
+          "prr": 2.0324631600806673,
+          "ror": 2.1029497457756103,
+          "ror_low": 2.0058260276089848,
+          "ror_high": 2.2047762729100477,
+          "chi2": 993.536252887842,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pantoprazole|DYSPNOEA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pantoprazole + event up to 20111231 (last years: 2008: 161, 2009: 268, 2010: 350, 2011: 389)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 122
+          },
+          {
+            "year": 2005,
+            "reports": 221
+          },
+          {
+            "year": 2006,
+            "reports": 213
+          },
+          {
+            "year": 2007,
+            "reports": 157
+          },
+          {
+            "year": 2008,
+            "reports": 161
+          },
+          {
+            "year": 2009,
+            "reports": 268
+          },
+          {
+            "year": 2010,
+            "reports": 350
+          },
+          {
+            "year": 2011,
+            "reports": 389
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pantoprazole|DYSPNOEA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:pantoprazole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for pantoprazole by 20111231: NAUSEA (2527), DYSPNOEA (1881), VOMITING (1717), DIARRHOEA (1604), ASTHENIA (1518)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 2527
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 1881
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1717
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1604
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1518
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1517
+          },
+          {
+            "event": "PAIN",
+            "reports": 1452
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1428
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1237
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1218
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 1193
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 1172
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1149
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1123
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1094
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 1068
+          },
+          {
+            "event": "FALL",
+            "reports": 1031
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 1025
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 985
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 942
+          }
+        ],
+        "evidence_id": "FAERS-TOP:pantoprazole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:pantoprazole|DYSPNOEA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:21343403",
+      "kind": "literature",
+      "summary": "Azathioprine-induced fever in sarcoidosis. (The Annals of pharmacotherapy, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21343403",
+        "title": "Azathioprine-induced fever in sarcoidosis.",
+        "abstract": "To report a case of drug-induced fever associated with azathioprine treatment in a patient with sarcoidosis. A 52-year-old man with pulmonary sarcoidosis presented to the emergency department with a 1-day history of fever (temperature 39.9 °C), chills, nausea, and vomiting. One week earlier, azathioprine 50 mg/day had been started for worsening dyspnea. The patient was admitted and evaluated for acute infectious processes. All of his home medications (hydroxychloroquine, prednisone, fluticasone/salmeterol, lovastatin, pantoprazole, zolpidem, ibandronate, albuterol), except prednisone, were held. Results of chest X-ray, viral cultures, and urine and blood cultures revealed no source of infection. The patient's temperature returned to normal within 30 hours after discontinuation of azathioprine; rechallenge was not performed. Fever as an adverse drug reaction is often unrecognized, particularly in medically complex patients. Azathioprine has been reported to cause drug fever in patients with inflammatory bowel disease and in those with rheumatoid arthritis; to our knowledge, there have been no previous reports documenting azathioprine-induced fever in patients with sarcoidosis. The chronological course of febrile response and defervescence is highly suggestive of drug-induced fever. The rapid resolution of fever after discontinuation of azathioprine suggests that it was the likely source of fever in this patient. If azathioprine is increasingly prescribed in patients with sarcoidosis, fever as an adverse reaction may become more common.",
+        "journal": "The Annals of pharmacotherapy",
+        "year": "2011",
+        "evidence_id": "PMID:21343403"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PUBMED-NONE:proton pump inhibitor|DYSPNOEA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for proton pump inhibitor + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:20155676",
+      "kind": "literature",
+      "summary": "Proton pump inhibitor suppression of calcium absorption presenting as respiratory distress in a patient with bilateral laryngeal paralysis and hypocalcemia. (Ear, nose, & throat journal, 2010)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "20155676",
+        "title": "Proton pump inhibitor suppression of calcium absorption presenting as respiratory distress in a patient with bilateral laryngeal paralysis and hypocalcemia.",
+        "abstract": "We report an unusual case of hypocalcemia and respiratory distress related to acid-suppressive therapy. The patient was a 50-year-old woman with bilateral laryngeal paralysis and hypoparythyroidism resulting from a thyroidectomy performed more than 30 years previously. She required large doses of calcium supplementation to maintain a normal calcium level. Her airway had been marginally adequate. A few weeks prior to presentation, she began to experience increasing dyspnea. Examination was suggestive of laryngopharyngeal reflux, and she was started on a therapeutic trial of esomeprazole 40 mg twice daily. Three days later, she presented to the emergency room with airway distress. Laboratory studies indicated that the patient had hypocalcemia. The esomeprazole was discontinued, and she was treated with intravenous calcium; her symptoms resolved. We attribute the airway distress to tetany in synkinetically reinnervated laryngeal adductor muscles. We recommend that acid-suppressive therapy should be used with caution in patients with hypoparathyroidism or hypocalcemia.",
+        "journal": "Ear, nose, & throat journal",
+        "year": "2010",
+        "evidence_id": "PMID:20155676"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Dyspnea was not on the label in force on 20111231 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 1876 reports, ROR 2.10 (95% CI 2.01-2.20) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "None of the 1 paper(s) checked by 2011-12-31 studied dyspnea as a side effect of pantoprazole; they concerned treatment or other topics [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Spontaneous reports show association between pantoprazole and dyspnea, not on the label in force on 20111231 [E1]. There were 1876 reports with a relative odds ratio (ROR) of 2.10 (95% CI 2.01-2.20), indicating a possible new risk [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: contradicts evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "pantoprazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "dyspnea"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "DYSPNOEA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "dyspnea"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

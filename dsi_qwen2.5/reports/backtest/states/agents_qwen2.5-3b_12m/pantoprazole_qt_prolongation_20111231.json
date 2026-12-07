@@ -1,0 +1,480 @@
+{
+  "drug": "pantoprazole",
+  "event": "qt prolongation",
+  "event_terms": [
+    "LONG QT SYNDROME",
+    "ELECTROCARDIOGRAM QT PROLONGED",
+    "TORSADE DE POINTES",
+    "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 173,
+    "b": 29182,
+    "c": 6471,
+    "d": 2604483,
+    "prr": 2.377890430059918,
+    "ror": 2.3860589943941095,
+    "ror_low": 2.0507550427119643,
+    "ror_high": 2.7761860418005413,
+    "chi2": 134.87132732817722,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "rising (39 -> 62 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v20",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111216): LONG QT SYNDROME NOT on the label; ELECTROCARDIOGRAM QT PROLONGED NOT on the label; TORSADE DE POINTES NOT on the label; ELECTROCARDIOGRAM QT INTERVAL ABNORMAL NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111216",
+        "terms": [
+          {
+            "term": "LONG QT SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT PROLONGED",
+            "on_label": false
+          },
+          {
+            "term": "TORSADE DE POINTES",
+            "on_label": false
+          },
+          {
+            "term": "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:51e4144a-489e-436c-609a-39305f8f56ba:v20"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:pantoprazole|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "173 FAERS reports of pantoprazole + LONG QT SYNDROME/ELECTROCARDIOGRAM QT PROLONGED/TORSADE DE POINTES/ELECTROCARDIOGRAM QT INTERVAL ABNORMAL by 20111231; PRR 2.38, ROR 2.39 (95% CI 2.05-2.78), chi-square 134.9",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 173,
+        "b": 29182,
+        "c": 6471,
+        "d": 2604483,
+        "evidence_id": "FAERS:pantoprazole|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+        "stats": {
+          "a": 173,
+          "b": 29182,
+          "c": 6471,
+          "d": 2604483,
+          "prr": 2.377890430059918,
+          "ror": 2.3860589943941095,
+          "ror_low": 2.0507550427119643,
+          "ror_high": 2.7761860418005413,
+          "chi2": 134.87132732817722,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:pantoprazole|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of pantoprazole + event up to 20111231 (last years: 2008: 20, 2009: 19, 2010: 26, 2011: 36)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 21
+          },
+          {
+            "year": 2005,
+            "reports": 14
+          },
+          {
+            "year": 2006,
+            "reports": 16
+          },
+          {
+            "year": 2007,
+            "reports": 21
+          },
+          {
+            "year": 2008,
+            "reports": 20
+          },
+          {
+            "year": 2009,
+            "reports": 19
+          },
+          {
+            "year": 2010,
+            "reports": 26
+          },
+          {
+            "year": 2011,
+            "reports": 36
+          }
+        ],
+        "evidence_id": "FAERS-TREND:pantoprazole|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:pantoprazole|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for pantoprazole by 20111231: NAUSEA (2527), DYSPNOEA (1881), VOMITING (1717), DIARRHOEA (1604), ASTHENIA (1518)",
+      "added_by": "data",
+      "data": {
+        "drug": "pantoprazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 2527
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 1881
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1717
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1604
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1518
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1517
+          },
+          {
+            "event": "PAIN",
+            "reports": 1452
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1428
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1237
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1218
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 1193
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 1172
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1149
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 1123
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1094
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 1068
+          },
+          {
+            "event": "FALL",
+            "reports": 1031
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 1025
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 985
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 942
+          }
+        ],
+        "evidence_id": "FAERS-TOP:pantoprazole|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:pantoprazole|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:pantoprazole|qt prolongation|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for pantoprazole + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PUBMED-NONE:proton pump inhibitor|LONG QT SYNDROME+ELECTROCARDIOGRAM QT PROLONGED+TORSADE DE POINTES+ELECTROCARDIOGRAM QT INTERVAL ABNORMAL|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for proton pump inhibitor + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PUBMED-NONE:proton pump inhibitor|qt prolongation|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for proton pump inhibitor + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Qt prolongation was not on the pantoprazole label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 173 reports, ROR 2.39 (95% CI 2.05-2.78) [E2]. Reports were rising in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on pantoprazole and qt prolongation were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Pantoprazole was not mentioned on the label in force on 2011-12-31 [E1]. There were 173 reports of qt prolongation, with a relative odds ratio (ROR) of 2.39 (95% CI 2.05-2.78), and reports were rising in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Label does not mention pantoprazole"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "pantoprazole",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "pantoprazole",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "LONG QT SYNDROME",
+          "ELECTROCARDIOGRAM QT PROLONGED",
+          "TORSADE DE POINTES",
+          "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "proton pump inhibitor",
+        "event_terms": [
+          "qt prolongation"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

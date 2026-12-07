@@ -1,0 +1,258 @@
+{
+  "drug": "sorafenib",
+  "event": "peripheral vascular disorder",
+  "event_terms": [
+    "PERIPHERAL VASCULAR DISORDER",
+    "PERIPHERAL ARTERY STENOSIS",
+    "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+    "RAYNAUD'S PHENOMENON",
+    "VASOSPASM",
+    "VASOCONSTRICTION"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v11",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20111020): PERIPHERAL VASCULAR DISORDER NOT on the label; PERIPHERAL ARTERY STENOSIS NOT on the label; PERIPHERAL ARTERIAL OCCLUSIVE DISEASE NOT on the label; RAYNAUD'S PHENOMENON NOT on the label; VASOSPASM NOT on the label; VASOCONSTRICTION NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20111020",
+        "terms": [
+          {
+            "term": "PERIPHERAL VASCULAR DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERY STENOSIS",
+            "on_label": false
+          },
+          {
+            "term": "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "RAYNAUD'S PHENOMENON",
+            "on_label": false
+          },
+          {
+            "term": "VASOSPASM",
+            "on_label": false
+          },
+          {
+            "term": "VASOCONSTRICTION",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b50667e4-5ebc-4968-a646-d605058dbef0:v11"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:sorafenib|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of sorafenib + PERIPHERAL VASCULAR DISORDER/PERIPHERAL ARTERY STENOSIS/PERIPHERAL ARTERIAL OCCLUSIVE DISEASE/RAYNAUD'S PHENOMENON/VASOSPASM/VASOCONSTRICTION by 20111231; PRR 0.78, ROR 0.78 (95% CI 0.37-1.63), chi-square 0.4",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 6959,
+        "c": 3399,
+        "d": 2629944,
+        "evidence_id": "FAERS:sorafenib|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+        "stats": {
+          "a": 7,
+          "b": 6959,
+          "c": 3399,
+          "d": 2629944,
+          "prr": 0.7785219040205118,
+          "ror": 0.7782991210528646,
+          "ror_low": 0.37061546076737945,
+          "ror_high": 1.6344421265573332,
+          "chi2": 0.44071302822534925,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:sorafenib|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of sorafenib + event up to 20111231 (last years: 2008: 1, 2009: 0, 2010: 2, 2011: 2)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 2
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:sorafenib|PERIPHERAL VASCULAR DISORDER+PERIPHERAL ARTERY STENOSIS+PERIPHERAL ARTERIAL OCCLUSIVE DISEASE+RAYNAUD'S PHENOMENON+VASOSPASM+VASOCONSTRICTION|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:20139170",
+      "kind": "literature",
+      "summary": "Anti-vascular endothelial growth factor therapies and cardiovascular toxicity: what are the important clinical markers to target? (The oncologist, 2010)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "20139170",
+        "title": "Anti-vascular endothelial growth factor therapies and cardiovascular toxicity: what are the important clinical markers to target?",
+        "abstract": "Therapies targeting vascular endothelial growth factor (VEGF) are associated with hypertension, cardiotoxicity, and thromboembolic events. All prospective phase I-III clinical trials published up to December 2008 of approved anti-VEGF therapies (bevacizumab, sunitinib, sorafenib) and relevant literature were reviewed. The rates of Common Toxicity Criteria (version 3) grade 3-4 hypertension with bevacizumab, sunitinib, and sorafenib were 9.2%, 6.9%, and 7.2%, respectively. Grade 3-4 left ventricular systolic dysfunction was noted in 0.3%, 1.4%, and 0.05% of patients, respectively, whereas the rates of grade 3-4 thromboembolism were 9.6%, 1.2%, and 3.8%, respectively. The renin-angiotensin-aldosterone system (RAAS) may play a key role in vasoconstriction and capillary rarefaction, which are unleashed when VEGF signaling is targeted. Inhibiting RAAS may be the optimal approach for managing these toxicities. In anticipation of cardiovascular complications with anti-VEGF therapies, early detection and personalized management may improve clinical outcomes and tolerance.",
+        "journal": "The oncologist",
+        "year": "2010",
+        "evidence_id": "PMID:20139170"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21584715",
+      "kind": "literature",
+      "summary": "Sorafenib-associated multivessel coronary artery vasospasm. (Herz, 2011)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "21584715",
+        "title": "Sorafenib-associated multivessel coronary artery vasospasm.",
+        "abstract": "Cardiotoxicity associated with cancer treatment is an important field of interest especially as the new class of VEGF signaling pathway inhibitors (VSP) continues to grow. Small molecule tyrosine kinase inhibitors such as sorafenib, sunitinib, and pazopanib inhibit the downstream pathways of all three of the vascular endothelial growth factor receptors (VEGFR 1, 2, and 3). Other targets of these agents include kinases involved in vascular and myocardial homoeostasis. These agents are all known to frequently cause hypertension, their most common side-effect. Myocardial ischemia has also been reported, but the frequency and etiology of VSP-related ischemia is poorly characterized. This manuscript describes the first reported case of sorafenib-associated multivessel coronary vasospasm in a 57-year-old patient with hepatocellular carcinoma. He underwent sorafenib treatment, a tyrosinase inhibitor, 400 mg twice a day. The vasospasm was reversible under nitroglycerin. Possible mechanisms are also discussed.",
+        "journal": "Herz",
+        "year": "2011",
+        "evidence_id": "PMID:21584715"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The side effect of PERIPHERAL VASCULAR DISORDER is not listed on the label in force on 20111231 [E1]. There are no statistical signals from the FAERS reports [E2] and only one relevant paper [E4] discusses cardiovascular toxicity associated with sorafenib, but it does not specifically mention the side effect of PERIPHERAL VASCULAR DISORDER. Therefore, there is insufficient evidence to categorize this as a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "sorafenib",
+        "event_terms": [
+          "PERIPHERAL VASCULAR DISORDER",
+          "PERIPHERAL ARTERY STENOSIS",
+          "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+          "RAYNAUD'S PHENOMENON",
+          "VASOSPASM",
+          "VASOCONSTRICTION"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

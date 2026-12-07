@@ -1,0 +1,63 @@
+{
+  "model": "qwen2.5:3b",
+  "months": 12,
+  "pairs": 133,
+  "systems": {
+    "multi_agent": {
+      "scored": 133,
+      "tp": 24,
+      "fn": 36,
+      "fp": 14,
+      "tn": 59,
+      "sensitivity": 0.4,
+      "specificity": 0.808,
+      "sensitivity_ci": [
+        0.286,
+        0.526
+      ],
+      "specificity_ci": [
+        0.703,
+        0.882
+      ],
+      "correct": 83
+    },
+    "single_agent": {
+      "scored": 133,
+      "tp": 32,
+      "fn": 28,
+      "fp": 29,
+      "tn": 44,
+      "sensitivity": 0.533,
+      "specificity": 0.603,
+      "sensitivity_ci": [
+        0.409,
+        0.654
+      ],
+      "specificity_ci": [
+        0.488,
+        0.707
+      ],
+      "correct": 76
+    }
+  },
+  "mcnemar": {
+    "multi_right_single_wrong": 21,
+    "single_right_multi_wrong": 14,
+    "p": 0.3105
+  },
+  "single_label_correct": {
+    "n": 133,
+    "share": 0.759
+  },
+  "single_report_ok": {
+    "n": 133,
+    "share": 0.203
+  },
+  "single_report_problems": {
+    "no citation": 97,
+    "wrong number": 13,
+    "unknown citation": 0,
+    "causal wording": 9,
+    "bad category": 0
+  }
+}

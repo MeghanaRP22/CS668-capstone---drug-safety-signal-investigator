@@ -1,0 +1,496 @@
+{
+  "drug": "levalbuterol",
+  "event": "hematopoietic disorders",
+  "event_terms": [
+    "AGRANULOCYTOSIS",
+    "APLASTIC ANAEMIA",
+    "BONE MARROW FAILURE",
+    "FEBRILE BONE MARROW APLASIA",
+    "FEBRILE NEUTROPENIA",
+    "NEUTROPENIC COLITIS",
+    "NEUTROPENIC INFECTION",
+    "NEUTROPENIC SEPSIS",
+    "PANCYTOPENIA",
+    "PANMYELOPATHY",
+    "PURE WHITE CELL APLASIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 3,
+    "b": 239,
+    "c": 27521,
+    "d": 2612546,
+    "prr": 1.189204727509361,
+    "ror": 1.1915796822479723,
+    "ror_low": 0.3815671000631685,
+    "ror_high": 3.721133553996453,
+    "chi2": 0.09124988756096172,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:206bbdec-04f0-40e3-a259-32fc6bce20d8:v3",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110502): AGRANULOCYTOSIS NOT on the label; APLASTIC ANAEMIA NOT on the label; BONE MARROW FAILURE NOT on the label; FEBRILE BONE MARROW APLASIA NOT on the label; FEBRILE NEUTROPENIA NOT on the label; NEUTROPENIC COLITIS NOT on the label; NEUTROPENIC INFECTION NOT on the label; NEUTROPENIC SEPSIS NOT on the label; PANCYTOPENIA NOT on the label; PANMYELOPATHY NOT on the label; PURE WHITE CELL APLASIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "levalbuterol",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110502",
+        "terms": [
+          {
+            "term": "AGRANULOCYTOSIS",
+            "on_label": false
+          },
+          {
+            "term": "APLASTIC ANAEMIA",
+            "on_label": false
+          },
+          {
+            "term": "BONE MARROW FAILURE",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE BONE MARROW APLASIA",
+            "on_label": false
+          },
+          {
+            "term": "FEBRILE NEUTROPENIA",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC COLITIS",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC INFECTION",
+            "on_label": false
+          },
+          {
+            "term": "NEUTROPENIC SEPSIS",
+            "on_label": false
+          },
+          {
+            "term": "PANCYTOPENIA",
+            "on_label": false
+          },
+          {
+            "term": "PANMYELOPATHY",
+            "on_label": false
+          },
+          {
+            "term": "PURE WHITE CELL APLASIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:206bbdec-04f0-40e3-a259-32fc6bce20d8:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levalbuterol|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+      "kind": "faers",
+      "summary": "3 FAERS reports of levalbuterol + AGRANULOCYTOSIS/APLASTIC ANAEMIA/BONE MARROW FAILURE/FEBRILE BONE MARROW APLASIA/FEBRILE NEUTROPENIA/NEUTROPENIC COLITIS/NEUTROPENIC INFECTION/NEUTROPENIC SEPSIS/PANCYTOPENIA/PANMYELOPATHY/PURE WHITE CELL APLASIA by 20111231; PRR 1.19, ROR 1.19 (95% CI 0.38-3.72), chi-square 0.1",
+      "added_by": "data",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 3,
+        "b": 239,
+        "c": 27521,
+        "d": 2612546,
+        "evidence_id": "FAERS:levalbuterol|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+        "stats": {
+          "a": 3,
+          "b": 239,
+          "c": 27521,
+          "d": 2612546,
+          "prr": 1.189204727509361,
+          "ror": 1.1915796822479723,
+          "ror_low": 0.3815671000631685,
+          "ror_high": 3.721133553996453,
+          "chi2": 0.09124988756096172,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levalbuterol|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levalbuterol + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 1
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levalbuterol|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:levalbuterol|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for levalbuterol by 20111231: DYSPNOEA (34), DRUG INEFFECTIVE (25), PNEUMONIA (22), NAUSEA (20), CHRONIC OBSTRUCTIVE PULMONARY DISEASE (15)",
+      "added_by": "data",
+      "data": {
+        "drug": "levalbuterol",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DYSPNOEA",
+            "reports": 34
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 25
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 22
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 20
+          },
+          {
+            "event": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+            "reports": 15
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 14
+          },
+          {
+            "event": "HYPERSENSITIVITY",
+            "reports": 13
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 13
+          },
+          {
+            "event": "ASTHMA",
+            "reports": 12
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 12
+          },
+          {
+            "event": "BLOOD PRESSURE INCREASED",
+            "reports": 11
+          },
+          {
+            "event": "VOMITING",
+            "reports": 11
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 10
+          },
+          {
+            "event": "PAIN",
+            "reports": 10
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 10
+          },
+          {
+            "event": "CHEST DISCOMFORT",
+            "reports": 9
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 9
+          },
+          {
+            "event": "FALL",
+            "reports": 9
+          },
+          {
+            "event": "MALAISE",
+            "reports": 9
+          },
+          {
+            "event": "RASH",
+            "reports": 9
+          }
+        ],
+        "evidence_id": "FAERS-TOP:levalbuterol|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:levalbuterol|AGRANULOCYTOSIS+APLASTIC ANAEMIA+BONE MARROW FAILURE+FEBRILE BONE MARROW APLASIA+FEBRILE NEUTROPENIA+NEUTROPENIC COLITIS+NEUTROPENIC INFECTION+NEUTROPENIC SEPSIS+PANCYTOPENIA+PANMYELOPATHY+PURE WHITE CELL APLASIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levalbuterol + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:levalbuterol|hematopoietic disorders|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for levalbuterol + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "hematopoietic disorders"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Hematopoietic disorders were not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 3 reports, ROR 1.19 (95% CI 0.38-3.72) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on levalbuterol and hematopoietic disorders were found by 2011-12-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Hepatotoxicity was not on the label in force on the date [E1]. There were 3 reports, ROR 1.19 (95% CI 0.38-3.72), and reports were too few to judge in recent years [E2][E3]. No PubMed papers on levalbuterol and hematopoietic disorders were found by 2011-12-31 [E6].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Hepatotoxicity is not listed in the evidence provided."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "levalbuterol",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "AGRANULOCYTOSIS",
+          "APLASTIC ANAEMIA",
+          "BONE MARROW FAILURE",
+          "FEBRILE BONE MARROW APLASIA",
+          "FEBRILE NEUTROPENIA",
+          "NEUTROPENIC COLITIS",
+          "NEUTROPENIC INFECTION",
+          "NEUTROPENIC SEPSIS",
+          "PANCYTOPENIA",
+          "PANMYELOPATHY",
+          "PURE WHITE CELL APLASIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levalbuterol",
+        "event_terms": [
+          "hematopoietic disorders"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

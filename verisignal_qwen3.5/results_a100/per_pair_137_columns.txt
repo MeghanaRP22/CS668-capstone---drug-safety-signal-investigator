@@ -1,0 +1,75 @@
+VeriSignal per-pair results: 137 Harpaz pairs, 12 months before the label change
+=====================================================================================
+
+File: per_pair_137.csv (137 rows, one per drug-event pair), built by scripts/per_pair_table.py from the saved
+runs in results_a100/ and results_colab/.
+
+For each pair: the true answer and each system's verdict, score and flag. Every poster number for these runs
+can be recomputed from it (see "Check" below).
+
+
+Pairs and dates
+---------------
+pair_id              row number (real reactions first, then safe controls)
+drug, event          the Harpaz et al. (2014) pair
+true_answer          "real reaction" (label changed in 2013) or "safe control"
+positive             1 = real reaction, 0 = safe control  (62 real reactions, 75 safe controls)
+cutoff_date          last date of evidence the system could see.
+                     Real reactions: 12 months before the label-change month.
+                     Safe controls: 12 months before the earliest label-change month among the
+                     real-reaction pairs of the same drug.
+
+
+Statistics baseline (no language model)
+---------------------------------------
+stats_reports_drug_event   FAERS reports naming both the drug and the event up to the cut-off
+stats_ror                  reporting odds ratio
+stats_ror_lower95          lower end of its 95% confidence interval
+stats_score                score used for the AUC: the ROR lower bound, or 0 when there are no reports
+stats_flag                 1 if at least 1 report and the ROR lower bound is above 1
+                           (when there are 0 reports, the ROR columns use a 0.5 correction and are for
+                           reference only; the pair is not flagged)
+
+
+Agent systems
+-------------
+Each system has three columns:  <system>_verdict, <system>_score, <system>_flag
+  verdict   "new signal", "known" (already on the label) or "insufficient"
+  score     the system's 0-1 score, used to rank pairs for the AUC
+  flag      1 if the verdict is "new signal" (a warning raised), else 0
+
+Main model: Qwen3.5-4B (Ollama's published copy), temperature 0, NVIDIA A100, National Research Platform
+  single                 single agent
+  multi_noverifier       the same multi-agent runs, scored from the draft report before the verifier
+                         removed any claims
+  multi                  multi-agent system (final report, after the verifier)
+  multi_verdictrule      multi-agent system plus the verdict rule (changes verdicts only, never the score)
+
+Fine-tuning comparison: Google Colab, NVIDIA A100, same pairs, tools and prompts
+  ft_single, ft_multi                    our LoRA fine-tuned Qwen3.5-4B
+  rebuiltbase_single, rebuiltbase_multi  the untrained Qwen3.5-4B, converted through the same steps as the
+                                         fine-tuned model, so training is the only difference
+
+
+Measures
+--------
+Caught         number of real reactions with flag = 1 (out of 62)
+False alarms   number of safe controls with flag = 1 (out of 75)
+AUC            probability that a random real reaction gets a higher score than a random safe control
+               (ties count as one half)
+Yes/no AUC     (share of real reactions caught + share of safe controls not flagged) / 2;
+               the AUC of the flags alone, used to compare with runs that saved no scores
+
+
+Check: numbers this file reproduces
+-----------------------------------
+System                    AUC     Caught   False alarms
+stats                     0.711   32/62    15/75
+single                    0.702   32/62    16/75
+multi_noverifier          0.724   34/62    17/75
+multi                     0.747   34/62    15/75
+multi_verdictrule         0.747   35/62    15/75
+ft_single                 0.691   31/62    15/75
+rebuiltbase_single        0.695   31/62    15/75
+ft_multi                  0.724   33/62    17/75
+rebuiltbase_multi         0.706   33/62    16/75

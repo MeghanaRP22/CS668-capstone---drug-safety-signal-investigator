@@ -1,0 +1,655 @@
+{
+  "drug": "ketoconazole",
+  "event": "vasculitis",
+  "event_terms": [
+    "VASCULITIS",
+    "ALLERGIC GRANULOMATOUS ANGIITIS",
+    "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+    "AORTITIS",
+    "ARTERITIS",
+    "ARTERITIS CORONARY",
+    "BEHCET'S SYNDROME",
+    "CAPILLARITIS",
+    "CEREBRAL ARTERITIS",
+    "COGAN'S SYNDROME",
+    "CUTANEOUS VASCULITIS",
+    "DIFFUSE VASCULITIS",
+    "ERYTHEMA INDURATUM",
+    "HENOCH-SCHONLEIN PURPURA",
+    "INJECTION SITE VASCULITIS",
+    "KAWASAKI'S DISEASE",
+    "LEUKOCYTOCLASTIC VASCULITIS",
+    "LUPUS VASCULITIS",
+    "MICROSCOPIC POLYANGIITIS",
+    "NODULAR VASCULITIS",
+    "OCULAR VASCULITIS",
+    "POLYARTERITIS NODOSA",
+    "POLYMYALGIA RHEUMATICA",
+    "PSEUDOVASCULITIS",
+    "PULMONARY VASCULITIS",
+    "RENAL ARTERITIS",
+    "RENAL VASCULITIS",
+    "RETINAL VASCULITIS",
+    "RHEUMATOID VASCULITIS",
+    "SEGMENTED HYALINISING VASCULITIS",
+    "TAKAYASU'S ARTERITIS",
+    "TEMPORAL ARTERITIS",
+    "THROMBOANGIITIS OBLITERANS",
+    "VASCULAR PURPURA",
+    "VASCULITIC RASH",
+    "VASCULITIS CEREBRAL",
+    "VASCULITIS GASTROINTESTINAL",
+    "VASCULITIS NECROTISING"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110121): VASCULITIS NOT on the label; ALLERGIC GRANULOMATOUS ANGIITIS NOT on the label; ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS NOT on the label; AORTITIS NOT on the label; ARTERITIS NOT on the label; ARTERITIS CORONARY NOT on the label; BEHCET'S SYNDROME NOT on the label; CAPILLARITIS NOT on the label; CEREBRAL ARTERITIS NOT on the label; COGAN'S SYNDROME NOT on the label; CUTANEOUS VASCULITIS NOT on the label; DIFFUSE VASCULITIS NOT on the label; ERYTHEMA INDURATUM NOT on the label; HENOCH-SCHONLEIN PURPURA NOT on the label; INJECTION SITE VASCULITIS NOT on the label; KAWASAKI'S DISEASE NOT on the label; LEUKOCYTOCLASTIC VASCULITIS NOT on the label; LUPUS VASCULITIS NOT on the label; MICROSCOPIC POLYANGIITIS NOT on the label; NODULAR VASCULITIS NOT on the label; OCULAR VASCULITIS NOT on the label; POLYARTERITIS NODOSA NOT on the label; POLYMYALGIA RHEUMATICA NOT on the label; PSEUDOVASCULITIS NOT on the label; PULMONARY VASCULITIS NOT on the label; RENAL ARTERITIS NOT on the label; RENAL VASCULITIS NOT on the label; RETINAL VASCULITIS NOT on the label; RHEUMATOID VASCULITIS NOT on the label; SEGMENTED HYALINISING VASCULITIS NOT on the label; TAKAYASU'S ARTERITIS NOT on the label; TEMPORAL ARTERITIS NOT on the label; THROMBOANGIITIS OBLITERANS NOT on the label; VASCULAR PURPURA NOT on the label; VASCULITIC RASH NOT on the label; VASCULITIS CEREBRAL NOT on the label; VASCULITIS GASTROINTESTINAL NOT on the label; VASCULITIS NECROTISING NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110121",
+        "terms": [
+          {
+            "term": "VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "ALLERGIC GRANULOMATOUS ANGIITIS",
+            "on_label": false
+          },
+          {
+            "term": "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "AORTITIS",
+            "on_label": false
+          },
+          {
+            "term": "ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "ARTERITIS CORONARY",
+            "on_label": false
+          },
+          {
+            "term": "BEHCET'S SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "CAPILLARITIS",
+            "on_label": false
+          },
+          {
+            "term": "CEREBRAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "COGAN'S SYNDROME",
+            "on_label": false
+          },
+          {
+            "term": "CUTANEOUS VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "DIFFUSE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "ERYTHEMA INDURATUM",
+            "on_label": false
+          },
+          {
+            "term": "HENOCH-SCHONLEIN PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "INJECTION SITE VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "KAWASAKI'S DISEASE",
+            "on_label": false
+          },
+          {
+            "term": "LEUKOCYTOCLASTIC VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "LUPUS VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "MICROSCOPIC POLYANGIITIS",
+            "on_label": false
+          },
+          {
+            "term": "NODULAR VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "OCULAR VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "POLYARTERITIS NODOSA",
+            "on_label": false
+          },
+          {
+            "term": "POLYMYALGIA RHEUMATICA",
+            "on_label": false
+          },
+          {
+            "term": "PSEUDOVASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "PULMONARY VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RENAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "RENAL VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RETINAL VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "RHEUMATOID VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "SEGMENTED HYALINISING VASCULITIS",
+            "on_label": false
+          },
+          {
+            "term": "TAKAYASU'S ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "TEMPORAL ARTERITIS",
+            "on_label": false
+          },
+          {
+            "term": "THROMBOANGIITIS OBLITERANS",
+            "on_label": false
+          },
+          {
+            "term": "VASCULAR PURPURA",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIC RASH",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS CEREBRAL",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS GASTROINTESTINAL",
+            "on_label": false
+          },
+          {
+            "term": "VASCULITIS NECROTISING",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:99da5233-2760-46f6-8fb3-d9df5da70bfb:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:ketoconazole|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20111231",
+      "kind": "faers",
+      "summary": "7 FAERS reports of ketoconazole + VASCULITIS/ALLERGIC GRANULOMATOUS ANGIITIS/ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS/AORTITIS/ARTERITIS/ARTERITIS CORONARY/BEHCET'S SYNDROME/CAPILLARITIS/CEREBRAL ARTERITIS/COGAN'S SYNDROME/CUTANEOUS VASCULITIS/DIFFUSE VASCULITIS/ERYTHEMA INDURATUM/HENOCH-SCHONLEIN PURPURA/INJECTION SITE VASCULITIS/KAWASAKI'S DISEASE/LEUKOCYTOCLASTIC VASCULITIS/LUPUS VASCULITIS/MICROSCOPIC POLYANGIITIS/NODULAR VASCULITIS/OCULAR VASCULITIS/POLYARTERITIS NODOSA/POLYMYALGIA RHEUMATICA/PSEUDOVASCULITIS/PULMONARY VASCULITIS/RENAL ARTERITIS/RENAL VASCULITIS/RETINAL VASCULITIS/RHEUMATOID VASCULITIS/SEGMENTED HYALINISING VASCULITIS/TAKAYASU'S ARTERITIS/TEMPORAL ARTERITIS/THROMBOANGIITIS OBLITERANS/VASCULAR PURPURA/VASCULITIC RASH/VASCULITIS CEREBRAL/VASCULITIS GASTROINTESTINAL/VASCULITIS NECROTISING by 20111231; PRR 1.71, ROR 1.71 (95% CI 0.81-3.59), chi-square 2.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 7,
+        "b": 1411,
+        "c": 7637,
+        "d": 2631254,
+        "evidence_id": "FAERS:ketoconazole|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20111231",
+        "stats": {
+          "a": 7,
+          "b": 1411,
+          "c": 7637,
+          "d": 2631254,
+          "prr": 1.705769994014368,
+          "ror": 1.7092713334602225,
+          "ror_low": 0.8130862402004454,
+          "ror_high": 3.593233222921888,
+          "chi2": 2.048166311916893,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:ketoconazole|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of ketoconazole + event up to 20111231 (last years: 2008: 2, 2009: 0, 2010: 1, 2011: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 4
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:ketoconazole|VASCULITIS+ALLERGIC GRANULOMATOUS ANGIITIS+ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS+AORTITIS+ARTERITIS+ARTERITIS CORONARY+BEHCET'S SYNDROME+CAPILLARITIS+CEREBRAL ARTERITIS+COGAN'S SYNDROME+CUTANEOUS VASCULITIS+DIFFUSE VASCULITIS+ERYTHEMA INDURATUM+HENOCH-SCHONLEIN PURPURA+INJECTION SITE VASCULITIS+KAWASAKI'S DISEASE+LEUKOCYTOCLASTIC VASCULITIS+LUPUS VASCULITIS+MICROSCOPIC POLYANGIITIS+NODULAR VASCULITIS+OCULAR VASCULITIS+POLYARTERITIS NODOSA+POLYMYALGIA RHEUMATICA+PSEUDOVASCULITIS+PULMONARY VASCULITIS+RENAL ARTERITIS+RENAL VASCULITIS+RETINAL VASCULITIS+RHEUMATOID VASCULITIS+SEGMENTED HYALINISING VASCULITIS+TAKAYASU'S ARTERITIS+TEMPORAL ARTERITIS+THROMBOANGIITIS OBLITERANS+VASCULAR PURPURA+VASCULITIC RASH+VASCULITIS CEREBRAL+VASCULITIS GASTROINTESTINAL+VASCULITIS NECROTISING|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PMID:1782738",
+      "kind": "literature",
+      "summary": "Drug absorption in gastrointestinal disease and surgery. Clinical pharmacokinetic and therapeutic implications. (Clinical pharmacokinetics, 1991)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "1782738",
+        "title": "Drug absorption in gastrointestinal disease and surgery. Clinical pharmacokinetic and therapeutic implications.",
+        "abstract": "Drug absorption from the gastrointestinal (GI) tract and the impact of GI surgery and disease on drug absorption are discussed. Recommendations are made to manage problems of drug malabsorption. Absorption from the GI tract is a first-order process described by its rate and extent. GI surgery changes the anatomy of the GI tract and alters important variables in the absorption process. In the wake of procedures which diminish small bowel surface area, the extent of absorption of phenytoin, digoxin, cyclosporin, aciclovir, hydrochlorothiazide and certain oral contraceptives is reported to be reduced. The underlying cause of the reduction is unknown. When gastric emptying time or pH are altered by surgery, the rate of drug absorption appears to be reduced. However, it is not clear which variable is more important in determining therapeutic effects. The effects of coeliac and inflammatory bowel diseases on the distribution and clearance of drugs must be considered before attributing abnormal serum concentrations of drugs to malabsorption. GI disease may slow gastric emptying and delay the complete absorption of drugs when their rate of absorption depends on gastric emptying time. Other inflammatory GI diseases such as graft-versus-host disease (GVHD) of the gut, Behçet's syndrome and scleroderma involving the GI tract may directly reduce absorption of drugs such as cyclosporin, amitriptyline, benzodiazepines, anticonvulsants, paracetamol (acetaminophen) and penicillamine. GI diseases which alter gut pH affect the absorption only of drugs with limited water solubility and pH-dependent dissolution such as ketoconazole. Clinicians should be aware of the variable absorption seen after GI disease and surgery and monitor their patients accordingly.",
+        "journal": "Clinical pharmacokinetics",
+        "year": "1991",
+        "evidence_id": "PMID:1782738"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:2737037",
+      "kind": "literature",
+      "summary": "[A retrospective study of 115 cases of fungal pneumonia]. (Zhonghua nei ke za zhi, 1989)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "2737037",
+        "title": "[A retrospective study of 115 cases of fungal pneumonia].",
+        "abstract": "115 cases of immunocompromised patients complicated with fungal pneumonia treated during the period from April 1968 to December 1986 were retrospectively studied. 96 were male and 19 female. Their age ranged from 6 to 84. The incidence increased significantly in recent years especially after 1983. Severe liver disease was the underlying disease in 102 (88.7%) patients. 108 (93.9%) had received antibiotics and 55 (47.9%) corticosteroids. Fungi species isolated were candida in 107 (54.9%), aspergillus in 82 (36.9%), penicillium in 7 (3.6%), mucormycetes in 6 (3%) and reotrichum in 3 (1.5%). Fever, cough, expectoration, moist rales diminished breath sounds and increase of W. B. C. and neutrophils were the important clinical features. The roentgenologic findings vary with the nature and extent of the pathologic process. Disseminated mycoses were found in 9 of the 18 autopsied cases. The characteristic pathologic findings were inflammation, abscess formation, vasculitis, infarction and hemorrhage. Extrapulmonary features such as enteritis, purulent nephritis, abnormal EKG, encephalopathy and rash were present. 93 cases received antifungal therapy including garlicin, clotrimazole, amphotericin B, nystatine, miconazole, 5-fluctosine and ketoconazole. Because these drug combinations were so complex, it is difficult to evaluate their efficiency. However the survival rate was somewhat elevated in recent years. The mortality rate of this series was 80.9%.",
+        "journal": "Zhonghua nei ke za zhi",
+        "year": "1989",
+        "evidence_id": "PMID:2737037"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:12552429",
+      "kind": "literature",
+      "summary": "A murine model of coccidioidal meningitis. (The Journal of infectious diseases, 2003)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "12552429",
+        "title": "A murine model of coccidioidal meningitis.",
+        "abstract": "Coccidioidal meningitis is lethal in humans. A reproducible murine model was established by lumbar intrathecal injection of Coccidioides immitis arthroconidia. Cerebrospinal fluid (CSF) samples were obtained by cisternal puncture. Lethal infection developed in all mice given 10-60 colony-forming units (cfu). Lethargy, ataxia, or paralysis preceded death. Temporal studies after challenge with 27 cfu revealed positive brain (4/5 mice) and spinal cord (2/5 mice) cultures on day 3; CSF samples contained 688 leukocytes/mm(3) and 33 cfu/mL. The results of histopathologic analysis were unremarkable. By day 8, all mice were culture positive (5.0 log(10) cfu in brain tissue and 4.1 log(10) cfu in spinal cord tissue); CSF samples contained 4833 leukocytes/mm(3) and 3425 cfu/mL. Histopathologic examinations showed acute meningitis of the brain and spinal cord, some parenchymal invasion and abscesses, and meningeal arteritis. Groups of mice given ketoconazole had prolonged survival and suppressed lung disease; histopathologic examination demonstrated granulomatous meningitis, possibly a more chronic form. With the development of these models, studies of pathogenesis, host response, and therapy are possible.",
+        "journal": "The Journal of infectious diseases",
+        "year": "2003",
+        "evidence_id": "PMID:12552429"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:2203833",
+      "kind": "literature",
+      "summary": "Case report and review of resolved fusariosis. (Journal of the American Academy of Dermatology, 1990)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "2203833",
+        "title": "Case report and review of resolved fusariosis.",
+        "abstract": "Erythematous macules, nonpalpable and palpable purpura, and flaccid pustules developed in a 59-year-old man with acute lymphocytic leukemia 8 days after reinduction chemotherapy with cytosine arabinoside and daunorubicin. Tissue and blood cultures grew Fusarium proliferatum, and a skin biopsy specimen revealed fungal vasculitis. Anemia and muscle weakness accompanied the disseminated infection, for which the patient received granulocyte transfusions and amphotericin B, ketoconazole, rifampin, and griseofulvin. Skin lesions and fungemia resolved with recovery of the bone marrow, and 51 days after the completion of his chemotherapy he returned home. If promptly recognized and aggressively treated, disseminated fusariosis is responsive to therapy. Infection with Fusarium species should be suspected in profoundly neutropenic patients in whom disseminated palpable purpura and myositis develop concomitantly.",
+        "journal": "Journal of the American Academy of Dermatology",
+        "year": "1990",
+        "evidence_id": "PMID:2203833"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:3523112",
+      "kind": "literature",
+      "summary": "Phaeohyphomycosis caused by the fungal genera Bipolaris and Exserohilum. A report of 9 cases and review of the literature. (Medicine, 1986)",
+      "added_by": "supervisor",
+      "data": {
+        "pmid": "3523112",
+        "title": "Phaeohyphomycosis caused by the fungal genera Bipolaris and Exserohilum. A report of 9 cases and review of the literature.",
+        "abstract": "We have reported 7 new cases of Bipolaris infection and 2 of Exserohilum infection, which demonstrate the capability of these 2 genera to cause invasive as well as \"allergic\" disease. As noted previously, it is likely that all of the cases of \"Helminthosporium\" and Drechslera infections reported in the literature were caused by Bipolaris or Exserohilum. Infections due to these 2 genera are probably more common than previously recognized. They should be included in the differential diagnosis of central nervous system and disseminated fungal disease, sinusitis, keratitis, peritonitis associated with continuous ambulatory peritoneal dialysis, and allergic bronchopulmonary disease. These various entities have distinct histopathologic characteristics. With disseminated disease in the immunocompromised patient, the most frequent findings are acute inflammation with prominent vascular invasion, thrombosis, and infarction. In contrast, granulomatous inflammation and leukocytoclastic vasculitis are seen in meningoencephalitis caused by these fungi. The histologic features of allergic bronchopulmonary disease and sinusitis are similar. A chronic inflammatory infiltrate of lymphocytes, plasma cells and eosinophils within edematous granulation tissue is found in addition to squamous metaplasia and thickening of the basement membrane. Infections caused by Bipolaris/Exserohilum and Aspergillus show many clinical and pathologic similarities despite the lack of taxonomic relationship between these fungi. Both cause disseminated disease in immunocompromised patients that is characterized by tissue necrosis and vascular invasion. Both cause central nervous system disease, osteomyelitis, and sinusitis and are associated with allergic bronchopulmonary disease. Sinusitis, the most common form of disease caused by Bipolaris and Exserohilum, occurs in otherwise healthy patients with nasal polyposis and allergic rhinitis. Although pathologic evidence of bone invasion may not be found, there frequently is radiographic evidence of invasive disease. Most patients who are treated initially with surgical debridement and amphotericin B have apparently been cured. However, longer follow-up will be necessary in these patients. Amphotericin B appears to be the treatment of choice for invasive infections caused by Bipolaris/Exserohilum species. Ketoconazole and other imidazole derivatives may also be effective in certain of the disease entities caused by these black moulds; however, their role has yet to be defined.(ABSTRACT TRUNCATED AT 400 WORDS)",
+        "journal": "Medicine",
+        "year": "1986",
+        "evidence_id": "PMID:3523112"
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "Ketoconazole is not listed on the label for VASCULITIS. However, 7 FAERS reports of ketoconazole + VASCULITIS/ALLERGIC GRANULOMATOUS ANGIITIS/ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS/AORTITIS/ARTERITIS/ARTERITIS CORONARY/BEHCET'S SYNDROME/CAPILLARITIS/CEREBRAL ARTERITIS/COGAN'S SYNDROME/CUTANEOUS VASCULITIS/DIFFUSE VASCULITIS/ERYTHEMA INDURATUM/HENOCH-SCHONLEIN PURPURA/INJECTION SITE VASCULITIS/KAWASAKI'S DISEASE/LEUKOCYTOCLASTIC VASCULITIS/LUPUS VASCULITIS/MICROSCOPIC POLYANGIITIS/NODULAR VASCULITIS/OCULAR VASCULITIS/POLYARTERITIS NODOSA/POLYMYALGIA RHEUMATICA/PSEUDOVASCULITIS/PULMONARY VASCULITIS/RENAL ARTERITIS/RENAL VASCULITIS/RETINAL VASCULITIS/RHEUMATOID VASCULITIS/SEGMENTED HYALINISING VASCULITIS/TAKAYASU'S ARTERITIS/TEMPORAL ARTERITIS/THROMBOANGIITIS OBLITERANS/VASCULAR PURPURA/VASCULITIC RASH/VASCULITIS CEREBRAL/VASCULITIS GASTROINTESTINAL/VASCULITIS NECROTISING were found, with a PRR of 1.71 and a chi-square of 2.0. These reports suggest a possible risk of VASCULITIS with ketoconazole, indicating a new signal.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "ketoconazole",
+        "event_terms": [
+          "VASCULITIS",
+          "ALLERGIC GRANULOMATOUS ANGIITIS",
+          "ANTI-NEUTROPHIL CYTOPLASMIC ANTIBODY POSITIVE VASCULITIS",
+          "AORTITIS",
+          "ARTERITIS",
+          "ARTERITIS CORONARY",
+          "BEHCET'S SYNDROME",
+          "CAPILLARITIS",
+          "CEREBRAL ARTERITIS",
+          "COGAN'S SYNDROME",
+          "CUTANEOUS VASCULITIS",
+          "DIFFUSE VASCULITIS",
+          "ERYTHEMA INDURATUM",
+          "HENOCH-SCHONLEIN PURPURA",
+          "INJECTION SITE VASCULITIS",
+          "KAWASAKI'S DISEASE",
+          "LEUKOCYTOCLASTIC VASCULITIS",
+          "LUPUS VASCULITIS",
+          "MICROSCOPIC POLYANGIITIS",
+          "NODULAR VASCULITIS",
+          "OCULAR VASCULITIS",
+          "POLYARTERITIS NODOSA",
+          "POLYMYALGIA RHEUMATICA",
+          "PSEUDOVASCULITIS",
+          "PULMONARY VASCULITIS",
+          "RENAL ARTERITIS",
+          "RENAL VASCULITIS",
+          "RETINAL VASCULITIS",
+          "RHEUMATOID VASCULITIS",
+          "SEGMENTED HYALINISING VASCULITIS",
+          "TAKAYASU'S ARTERITIS",
+          "TEMPORAL ARTERITIS",
+          "THROMBOANGIITIS OBLITERANS",
+          "VASCULAR PURPURA",
+          "VASCULITIC RASH",
+          "VASCULITIS CEREBRAL",
+          "VASCULITIS GASTROINTESTINAL",
+          "VASCULITIS NECROTISING"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

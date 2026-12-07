@@ -1,0 +1,393 @@
+{
+  "drug": "clopidogrel",
+  "event": "drug reaction with eosinophilia and systemic symptoms (dress)",
+  "event_terms": [
+    "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+    "DAPSONE SYNDROME"
+  ],
+  "as_of": "20120831",
+  "stats": {
+    "a": 2,
+    "b": 50437,
+    "c": 279,
+    "d": 3056282,
+    "prr": 0.43440257620529027,
+    "ror": 0.43438014832798616,
+    "ror_low": 0.10809433600598685,
+    "ror_high": 1.7455689190874242,
+    "chi2": 1.4624789100032471,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7",
+      "kind": "label",
+      "summary": "Label in force on 20120831 (published 20120517): DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS NOT on the label; DAPSONE SYNDROME NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120517",
+        "terms": [
+          {
+            "term": "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+            "on_label": false
+          },
+          {
+            "term": "DAPSONE SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120831",
+      "kind": "faers",
+      "summary": "2 FAERS reports of clopidogrel + DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS/DAPSONE SYNDROME by 20120831; PRR 0.43, ROR 0.43 (95% CI 0.11-1.75), chi-square 1.5",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "a": 2,
+        "b": 50437,
+        "c": 279,
+        "d": 3056282,
+        "evidence_id": "FAERS:clopidogrel|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120831",
+        "stats": {
+          "a": 2,
+          "b": 50437,
+          "c": 279,
+          "d": 3056282,
+          "prr": 0.43440257620529027,
+          "ror": 0.43438014832798616,
+          "ror_low": 0.10809433600598685,
+          "ror_high": 1.7455689190874242,
+          "chi2": 1.4624789100032471,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120831",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20120831 (last years: 2009: 0, 2010: 1, 2011: 0, 2012: 1)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 1
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120831"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clopidogrel|20120831",
+      "kind": "faers",
+      "summary": "Most reported events for clopidogrel by 20120831: MYOCARDIAL INFARCTION (3363), DYSPNOEA (2759), NAUSEA (2626), DIZZINESS (2384), CHEST PAIN (2222)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 3363
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2759
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2626
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 2384
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 2222
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2203
+          },
+          {
+            "event": "CEREBROVASCULAR ACCIDENT",
+            "reports": 2187
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1894
+          },
+          {
+            "event": "PAIN",
+            "reports": 1869
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1855
+          },
+          {
+            "event": "FALL",
+            "reports": 1772
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1701
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1686
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1595
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1577
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1557
+          },
+          {
+            "event": "DEATH",
+            "reports": 1507
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1505
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1410
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1364
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clopidogrel|20120831"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:clopidogrel|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120831",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20120831",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": "20120831",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120831",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:clopidogrel|drug reaction with eosinophilia and systemic symptoms (dress)|20120831",
+      "kind": "literature",
+      "summary": "No PubMed papers found for clopidogrel + event by 20120831",
+      "added_by": "literature",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "drug reaction with eosinophilia and systemic symptoms (dress)"
+        ],
+        "as_of": "20120831",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120831",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Drug reaction with eosinophilia and systemic symptoms (dress) was not on the clopidogrel label in force on 2012-08-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 2 reports, ROR 0.43 (95% CI 0.11-1.75) [E2]. Reports were too few reports to judge in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on clopidogrel and drug reaction with eosinophilia and systemic symptoms (dress) were found by 2012-08-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Clopidogrel lacked drug reaction with eosinophilia and systemic symptoms (dress) in the label in force on 2012-08-31 [E1]. There were 2 reports, ROR 0.43 (95% CI 0.11-1.75), and reports were too few to judge in recent years [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: dress not mentioned",
+        "warning: sentence 2 not supported by its evidence: Sentence contradicts evidence by stating too few reports to judge, while evidence shows 1 report in 2012"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clopidogrel",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "drug reaction with eosinophilia and systemic symptoms (dress)"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

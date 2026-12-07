@@ -1,0 +1,357 @@
+{
+  "drug": "terbinafine",
+  "event": "drug reaction with eosinophilia and systemic symptoms (dress)",
+  "event_terms": [
+    "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+    "DAPSONE SYNDROME"
+  ],
+  "as_of": "20120531",
+  "stats": {
+    "a": 0,
+    "b": 435,
+    "c": 201,
+    "d": 2927651,
+    "prr": 0.0,
+    "ror": null,
+    "ror_low": null,
+    "ror_high": null,
+    "chi2": 0.029865239780377226,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "too few reports to judge",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:6600e2b3-65df-4fc3-8081-d574537d27e3:v7",
+      "kind": "label",
+      "summary": "Label in force on 20120531 (published 20110930): DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS NOT on the label; DAPSONE SYNDROME NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "terbinafine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110930",
+        "terms": [
+          {
+            "term": "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+            "on_label": false
+          },
+          {
+            "term": "DAPSONE SYNDROME",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:6600e2b3-65df-4fc3-8081-d574537d27e3:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:terbinafine|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120531",
+      "kind": "faers",
+      "summary": "0 FAERS reports of terbinafine + DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS/DAPSONE SYNDROME by 20120531; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "data",
+      "data": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "a": 0,
+        "b": 435,
+        "c": 201,
+        "d": 2927651,
+        "evidence_id": "FAERS:terbinafine|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120531",
+        "stats": {
+          "a": 0,
+          "b": 435,
+          "c": 201,
+          "d": 2927651,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.029865239780377226,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:terbinafine|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120531",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of terbinafine + event up to 20120531 (last years: 2009: 0, 2010: 0, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of_used": "20120531",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:terbinafine|DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS+DAPSONE SYNDROME|20120531"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:terbinafine|20120531",
+      "kind": "faers",
+      "summary": "Most reported events for terbinafine by 20120531: NAUSEA (26), DIZZINESS (22), RASH (21), PAIN (20), DYSGEUSIA (19)",
+      "added_by": "data",
+      "data": {
+        "drug": "terbinafine",
+        "as_of_used": "20120531",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "NAUSEA",
+            "reports": 26
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 22
+          },
+          {
+            "event": "RASH",
+            "reports": 21
+          },
+          {
+            "event": "PAIN",
+            "reports": 20
+          },
+          {
+            "event": "DYSGEUSIA",
+            "reports": 19
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 18
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 18
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 17
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 17
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 16
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 14
+          },
+          {
+            "event": "PARAESTHESIA",
+            "reports": 14
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 14
+          },
+          {
+            "event": "URTICARIA",
+            "reports": 14
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 13
+          },
+          {
+            "event": "MALAISE",
+            "reports": 13
+          },
+          {
+            "event": "WEIGHT INCREASED",
+            "reports": 13
+          },
+          {
+            "event": "AGEUSIA",
+            "reports": 12
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 12
+          },
+          {
+            "event": "WEIGHT DECREASED",
+            "reports": 12
+          }
+        ],
+        "evidence_id": "FAERS-TOP:terbinafine|20120531"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:15523370",
+      "kind": "literature",
+      "summary": "Severe sialadenitis: a new complication of drug reaction with eosinophilia and systemic symptoms. (Journal of the American Academy of Dermatology, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15523370",
+        "title": "Severe sialadenitis: a new complication of drug reaction with eosinophilia and systemic symptoms.",
+        "abstract": "Drug cutaneous reaction and isolated cases of parotitis induced by terbinafine have been reported. We report a case of drug reaction with eosinophilia and systemic symptoms induced by terbinafine associated with a severe sialadenitis and a complete sicca syndrome. Evolution was protracted with a slow recovery of the rash but sicca syndrome persisted with only a very mild improvement at 6 months. Liver, kidneys, lungs, and heart are the organs the most frequently involved in drug reaction with eosinophilia and systemic symptoms. Salivary and lacrimal glands can also be severely involved in the course of drug reaction with eosinophilia and systemic symptoms.",
+        "journal": "Journal of the American Academy of Dermatology",
+        "year": "2004",
+        "evidence_id": "PMID:15523370"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect 'drug reaction with eosinophilia and systemic symptoms (dress)' was not on the label in force on 2012-05-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2]. Reports were too few reports to judge in recent years [E3].'}",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "One study reported this association [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Terbinafine was not on the label in force on 2012-05-31 [E1]. There were 0 reports, ROR n/a (95% CI n/a-n/a) [E2][E3]. One 2012 study reported drug reaction with eosinophilia and systemic symptoms (DRESS) associated with terbinafine [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 3 not supported by its evidence: DRESS not mentioned in the evidence"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "terbinafine",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "terbinafine",
+        "event_terms": [
+          "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+          "DAPSONE SYNDROME"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}

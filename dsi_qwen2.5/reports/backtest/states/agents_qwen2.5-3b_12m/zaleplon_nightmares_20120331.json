@@ -1,0 +1,378 @@
+{
+  "drug": "zaleplon",
+  "event": "nightmares",
+  "event_terms": [
+    "NIGHTMARE"
+  ],
+  "as_of": "20120331",
+  "stats": {
+    "a": 3,
+    "b": 121,
+    "c": 8298,
+    "d": 2807563,
+    "prr": 8.209890257271477,
+    "ror": 8.388647866955893,
+    "ror_low": 2.6674631337469776,
+    "ror_high": 26.38065064349585,
+    "chi2": 19.04435805468971,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "falling (1 -> 0 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:57a1a11d-7767-4caf-b98a-75d7561d9165:v3",
+      "kind": "label",
+      "summary": "Label in force on 20120331 (published 20101202): NIGHTMARE NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "zaleplon",
+        "as_of_used": "20120331",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20101202",
+        "terms": [
+          {
+            "term": "NIGHTMARE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:57a1a11d-7767-4caf-b98a-75d7561d9165:v3"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:zaleplon|NIGHTMARE|20120331",
+      "kind": "faers",
+      "summary": "3 FAERS reports of zaleplon + NIGHTMARE by 20120331; PRR 8.21, ROR 8.39 (95% CI 2.67-26.38), chi-square 19.0",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20120331",
+        "clamped": false,
+        "a": 3,
+        "b": 121,
+        "c": 8298,
+        "d": 2807563,
+        "evidence_id": "FAERS:zaleplon|NIGHTMARE|20120331",
+        "stats": {
+          "a": 3,
+          "b": 121,
+          "c": 8298,
+          "d": 2807563,
+          "prr": 8.209890257271477,
+          "ror": 8.388647866955893,
+          "ror_low": 2.6674631337469776,
+          "ror_high": 26.38065064349585,
+          "chi2": 19.04435805468971,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:zaleplon|NIGHTMARE|20120331",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of zaleplon + event up to 20120331 (last years: 2009: 0, 2010: 1, 2011: 0, 2012: 0)",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20120331",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 1
+          },
+          {
+            "year": 2008,
+            "reports": 1
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 1
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          },
+          {
+            "year": 2012,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:zaleplon|NIGHTMARE|20120331"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:zaleplon|20120331",
+      "kind": "faers",
+      "summary": "Most reported events for zaleplon by 20120331: DRUG INEFFECTIVE (21), COMPLETED SUICIDE (14), CONFUSIONAL STATE (10), INSOMNIA (10), SOMNOLENCE (9)",
+      "added_by": "data",
+      "data": {
+        "drug": "zaleplon",
+        "as_of_used": "20120331",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 21
+          },
+          {
+            "event": "COMPLETED SUICIDE",
+            "reports": 14
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 10
+          },
+          {
+            "event": "INSOMNIA",
+            "reports": 10
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 9
+          },
+          {
+            "event": "SUICIDAL IDEATION",
+            "reports": 7
+          },
+          {
+            "event": "AGGRESSION",
+            "reports": 6
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 6
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 6
+          },
+          {
+            "event": "DRUG WITHDRAWAL SYNDROME",
+            "reports": 6
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 6
+          },
+          {
+            "event": "PSYCHOTIC DISORDER",
+            "reports": 6
+          },
+          {
+            "event": "VOMITING",
+            "reports": 6
+          },
+          {
+            "event": "ANXIETY",
+            "reports": 5
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 5
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 5
+          },
+          {
+            "event": "PAIN",
+            "reports": 5
+          },
+          {
+            "event": "RESPIRATORY FAILURE",
+            "reports": 5
+          },
+          {
+            "event": "TREMOR",
+            "reports": 5
+          },
+          {
+            "event": "AGITATION",
+            "reports": 4
+          }
+        ],
+        "evidence_id": "FAERS-TOP:zaleplon|20120331"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:zaleplon|NIGHTMARE|20120331",
+      "kind": "literature",
+      "summary": "No PubMed papers found for zaleplon + event by 20120331",
+      "added_by": "literature",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": "20120331",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120331",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:zaleplon|nightmares|20120331",
+      "kind": "literature",
+      "summary": "No PubMed papers found for zaleplon + event by 20120331",
+      "added_by": "literature",
+      "data": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "nightmares"
+        ],
+        "as_of": "20120331",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20120331",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Nightmares was not on the zaleplon label in force on 2012-03-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 3 reports, ROR 8.39 (95% CI 2.67-26.38) [E2]. Reports were falling in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "No PubMed papers on zaleplon and nightmares were found by 2012-03-31 [E6].",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "draft": "Zaleplon was not mentioned on the label in force on 2012-03-31 [E1]. There were 3 reports of nightmares, with a relative odds ratio (ROR) of 8.39 (95% CI 2.67-26.38) [E2][E3].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "zaleplon",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "zaleplon",
+        "event_terms": [
+          "nightmares"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

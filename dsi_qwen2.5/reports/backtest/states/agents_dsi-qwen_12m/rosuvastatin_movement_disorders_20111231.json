@@ -1,0 +1,527 @@
+{
+  "drug": "rosuvastatin",
+  "event": "movement disorders",
+  "event_terms": [
+    "MOVEMENT DISORDER",
+    "MYOCLONUS",
+    "OCULOGYRIC CRISIS",
+    "DYSTONIA",
+    "EXTRAPYRAMIDAL DISORDER",
+    "CHOREOATHETOSIS",
+    "DYSKINESIA"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 16,
+    "b": 2313,
+    "c": 29052,
+    "d": 2608928,
+    "prr": 0.6238008428587535,
+    "ror": 0.6211985140588139,
+    "ror_low": 0.37986765149952245,
+    "ror_high": 1.0158474730490799,
+    "chi2": 3.6684140299345613,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "rising (51 -> 84 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:none:rosuvastatin|20111231",
+      "kind": "label",
+      "summary": "No label version for rosuvastatin was found in force on 20111231",
+      "added_by": "label",
+      "data": {
+        "drug": "rosuvastatin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": false,
+        "label_version_published": null,
+        "terms": [
+          {
+            "term": "MOVEMENT DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "MYOCLONUS",
+            "on_label": null
+          },
+          {
+            "term": "OCULOGYRIC CRISIS",
+            "on_label": null
+          },
+          {
+            "term": "DYSTONIA",
+            "on_label": null
+          },
+          {
+            "term": "EXTRAPYRAMIDAL DISORDER",
+            "on_label": null
+          },
+          {
+            "term": "CHOREOATHETOSIS",
+            "on_label": null
+          },
+          {
+            "term": "DYSKINESIA",
+            "on_label": null
+          }
+        ],
+        "evidence_id": "LABEL:none:rosuvastatin|20111231"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:rosuvastatin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "faers",
+      "summary": "16 FAERS reports of rosuvastatin + MOVEMENT DISORDER/MYOCLONUS/OCULOGYRIC CRISIS/DYSTONIA/EXTRAPYRAMIDAL DISORDER/CHOREOATHETOSIS/DYSKINESIA by 20111231; PRR 0.62, ROR 0.62 (95% CI 0.38-1.02), chi-square 3.7",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 16,
+        "b": 2313,
+        "c": 29052,
+        "d": 2608928,
+        "evidence_id": "FAERS:rosuvastatin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+        "stats": {
+          "a": 16,
+          "b": 2313,
+          "c": 29052,
+          "d": 2608928,
+          "prr": 0.6238008428587535,
+          "ror": 0.6211985140588139,
+          "ror_low": 0.37986765149952245,
+          "ror_high": 1.0158474730490799,
+          "chi2": 3.6684140299345613,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:rosuvastatin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of rosuvastatin + event up to 20111231 (last years: 2008: 23, 2009: 28, 2010: 32, 2011: 52)",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 13
+          },
+          {
+            "year": 2005,
+            "reports": 13
+          },
+          {
+            "year": 2006,
+            "reports": 14
+          },
+          {
+            "year": 2007,
+            "reports": 17
+          },
+          {
+            "year": 2008,
+            "reports": 23
+          },
+          {
+            "year": 2009,
+            "reports": 28
+          },
+          {
+            "year": 2010,
+            "reports": 32
+          },
+          {
+            "year": 2011,
+            "reports": 52
+          }
+        ],
+        "evidence_id": "FAERS-TREND:rosuvastatin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:rosuvastatin|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for rosuvastatin by 20111231: MYALGIA (2971), PAIN IN EXTREMITY (1814), NAUSEA (1751), FATIGUE (1597), ASTHENIA (1499)",
+      "added_by": "data",
+      "data": {
+        "drug": "rosuvastatin",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYALGIA",
+            "reports": 2971
+          },
+          {
+            "event": "PAIN IN EXTREMITY",
+            "reports": 1814
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 1751
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1597
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 1499
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 1487
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1436
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1391
+          },
+          {
+            "event": "PAIN",
+            "reports": 1350
+          },
+          {
+            "event": "MUSCLE SPASMS",
+            "reports": 1342
+          },
+          {
+            "event": "ARTHRALGIA",
+            "reports": 1249
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 1234
+          },
+          {
+            "event": "MALAISE",
+            "reports": 1147
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1107
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1048
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1036
+          },
+          {
+            "event": "MUSCULAR WEAKNESS",
+            "reports": 946
+          },
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 944
+          },
+          {
+            "event": "RHABDOMYOLYSIS",
+            "reports": 927
+          },
+          {
+            "event": "OEDEMA PERIPHERAL",
+            "reports": 917
+          }
+        ],
+        "evidence_id": "FAERS-TOP:rosuvastatin|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PUBMED-NONE:rosuvastatin|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for rosuvastatin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PUBMED-NONE:rosuvastatin|movement disorders|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for rosuvastatin + event by 20111231",
+      "added_by": "literature",
+      "data": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:17177184",
+      "kind": "literature",
+      "summary": "Lower low-density lipoprotein cholesterol levels are associated with Parkinson's disease. (Movement disorders : official journal of the Movement Disorder Society, 2007)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17177184",
+        "title": "Lower low-density lipoprotein cholesterol levels are associated with Parkinson's disease.",
+        "abstract": "The apolipoprotein E (APOE) epsilon2 allele has been associated with both Parkinson's disease (PD) and lower low-density lipoprotein cholesterol (LDL-C). We tested the hypothesis that lower LDL-C may be associated with PD. This case-control study used fasting lipid profiles obtained from 124 PD cases and 112 controls. The PD cases were recruited from consecutive cases presenting at our tertiary Movement Disorder Clinic, and the controls were recruited from the spouse populations of the same clinic. Multivariate odds ratios (ORs) and 95% confidence intervals (CIs) were calculated from unconditional logistic regressions, adjusting for age, gender, smoking status, and use of cholesterol-lowering agents. Lower LDL-C concentrations were associated with a higher occurrence of PD. Compared with participants with the highest LDL-C (> or =138 mg/dL), the OR was 2.2 (95% CI = 0.9-5.1) for participants with LDL-C of 115 to 137, 3.5 (95% CI = 1.6-8.1) for LDL-C of 93 to 114, and 2.6 (95% CI = 1.1-5.9) for LDL-C of < or = 92. Interestingly, use of either cholesterol-lowering drugs, or statins alone, was related to lower PD occurrence. Thus, our data provide preliminary evidence that low LDL-C may be associated with higher occurrence of PD, and/or that statin use may lower PD occurrence, either of which finding warrants further investigation.",
+        "journal": "Movement disorders : official journal of the Movement Disorder Society",
+        "year": "2007",
+        "evidence_id": "PMID:17177184"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:21868014",
+      "kind": "literature",
+      "summary": "Mechanisms of statin-induced myalgia assessed by physiogenomic associations. (Atherosclerosis, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21868014",
+        "title": "Mechanisms of statin-induced myalgia assessed by physiogenomic associations.",
+        "abstract": "We investigated genetic variants predictive of muscular side effects in patients treated with statins. We utilized a physiogenomic approach to prototype a multi-gene panel correlated with statin-induced myalgia. Statin-induced myalgia occurs in ∼10% of lipid clinic outpatients. Its clinical manifestation may depend in part upon gene variation from patient to patient. We genotyped 793 patients (377 with myalgia and 416 without) undergoing statin therapy at four U.S. outpatient clinic sites to evaluate 31 candidate genes from the literature for their association with statin-induced common myalgia. Three previously hypothesized candidate genes were validated: COQ2 (rs4693570) encoding para-hydroxybenzoate-polyprenyltransferase, which participates in the biosynthesis of coenzyme Q10 (p<0.000041); ATP2B1 (rs17381194) which encodes a calcium transporting ATPase involved in calcium homeostasis (p<0.00079); and DMPK (rs672348) which encodes a protein kinase implicated in myotonic dystrophy (p<0.0016). The candidate genes COQ2, ATP2B1, and DMPK, representing pathways involved in myocellular energy transfer, calcium homeostasis, and myotonic dystonia, respectively, were validated as markers for the common myalgia observed in patients receiving statin therapy. The three genes integrated into a physiogenomic predictive system could be relevant to myalgia diagnosis and prognosis in clinical practice.",
+        "journal": "Atherosclerosis",
+        "year": "2011",
+        "evidence_id": "PMID:21868014"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:12771876",
+      "kind": "literature",
+      "summary": "Pretreatment with statins enhances myocardial protection during coronary revascularization. (The Journal of thoracic and cardiovascular surgery, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12771876",
+        "title": "Pretreatment with statins enhances myocardial protection during coronary revascularization.",
+        "abstract": "This experimental study was undertaken to determine whether pretreatment with statins would enhance myocardial protection and minimize ischemic injury during revascularization of acutely ischemic myocardium. In 20 pigs the second and third diagonal arteries were occluded for 90 minutes, followed by 45 minutes of blood cardioplegic arrest and 180 minutes of reperfusion. Ten pigs received atorvastatin (40 mg orally every day) for 21 days before surgical intervention; 10 others received no statins. Ischemic damage was assessed on the basis of the need for cardioversions for ventricular arrhythmias, regional wall-motion scores (4 = normal to -1 = dyskinesia) were determined by means of 2-dimensional echocardiography, endothelial function was assessed on the basis of bradykinin-induced coronary artery relaxation, and infarct size was calculated by determining the area of necrosis to the area of risk by means of histochemical staining. Results are given as means +/- SE. Statin-treated animals required fewer cardioversions (0.11 +/- 0.01 vs 2.87 +/- 0.20, P =.0001), had improved wall-motion scores (2.81 +/- 0.10 vs 1.52 +/- 0.08, P =.01), had lower infarct size (21% +/- 2% vs 41% +/- 2%, P =.0001), and had more complete coronary artery relaxation (34% +/- 5% vs 8% +/- 4%, P =.01). Total serum cholesterol levels were similar between the groups (62 +/- 5 mg/dL for statin-treated animals vs 68 +/- 5 mg/dL for non-statin-treated animals, P =.30). Pretreatment with statins enhances myocardial protection during revascularization by means of mechanisms that are independent of their cholesterol-lowering properties.",
+        "journal": "The Journal of thoracic and cardiovascular surgery",
+        "year": "2003",
+        "evidence_id": "PMID:12771876"
+      }
+    },
+    {
+      "id": "E10",
+      "source_id": "PMID:15734664",
+      "kind": "literature",
+      "summary": "Statins, cholesterol, Co-enzyme Q10, and Parkinson's disease. (Parkinsonism & related disorders, 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15734664",
+        "title": "Statins, cholesterol, Co-enzyme Q10, and Parkinson's disease.",
+        "abstract": "'Statins', drugs that lower cholesterol are widely used. Statins block cholesterol in the body and brain by inhibiting HMG-Co-A reductase. This pathway is shared by CoQ-10. An unintended consequence of the statins is lowering of CoQ-10. As CoQ-10 may play a role in PD, its possible statins may worsen PD. Such a report has appeared. Statins came into wide use in 1997-1998, 6 years before our study began. Thus 74% of our patients on a statin had a PD duration of 1-6 years versus 56% of our patients not on a statin. A direct comparison of patients on a statin and not on a statin would bias the study in favor of the statins: patients on a statin would have a shorter disease duration and less advanced PD. Therefore we divided the patients into two groups. Group I consisted of 128 patients on a statin, and 252 not on a statin who had PD for 1-6 years. In this group, disease severity (Hoehn & Yahr Stage), levodopa dose, Co-enzyme Q10 use, prevalence of 'wearing off', dyskinesia and dementia were similar. Group II consisted of 45 patients on a statin and 200 patients not on a statin who had PD for 7-22 years. In this group disease severity, levodopa dose, Co-enzyme Q10 use, prevalence of wearing off, dyskinesia and dementia were similar. Statins although they may affect Co-enzyme Q10 levels in the body and the brain, do not worsen PD at least as assessed by stage, and prevalence of wearing-off, dyskinesia, and dementia.",
+        "journal": "Parkinsonism & related disorders",
+        "year": "2005",
+        "evidence_id": "PMID:15734664"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "No rosuvastatin label version was found in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 16 reports, ROR 0.62 (95% CI 0.38-1.02) [E2]. Reports were rising in recent years, with a significant increase from 51 to 84 cases over the last two years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 1 paper(s) reported movement disorders as a possible side effect of rosuvastatin or its class (statin): \"Mechanisms of statin-induced myalgia assessed by physiogenomic associations.\" (2011) [E8].",
+      "evidence_ids": [
+        "E8"
+      ]
+    }
+  ],
+  "draft": "Rosuvastatin was not on the label in force on 2011-12-31 [E1]. There were 16 reports, ROR 0.62 (95% CI 0.38-1.02), and reports were rising from 51 to 84 cases over the last two years [E2][E3]. By 2011-12-31, 1 paper(s) reported movement disorders as a possible side effect of rosuvastatin or its class [E8].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 3 not supported by its evidence: The evidence only mentions movement disorders as a possible side effect, not as a confirmed side effect by 2011-12-31."
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "rosuvastatin",
+        "event_terms": [
+          "movement disorders"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "statin",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

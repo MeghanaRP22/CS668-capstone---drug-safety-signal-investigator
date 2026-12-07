@@ -1,0 +1,470 @@
+{
+  "drug": "levetiracetam",
+  "event": "movement disorders",
+  "event_terms": [
+    "MOVEMENT DISORDER",
+    "MYOCLONUS",
+    "OCULOGYRIC CRISIS",
+    "DYSTONIA",
+    "EXTRAPYRAMIDAL DISORDER",
+    "CHOREOATHETOSIS",
+    "DYSKINESIA"
+  ],
+  "as_of": "20120630",
+  "stats": {
+    "a": 302,
+    "b": 14185,
+    "c": 32868,
+    "d": 2935975,
+    "prr": 1.88296581764136,
+    "ror": 1.9017642439316447,
+    "ror_low": 1.6960213212698254,
+    "ror_high": 2.1324656678189875,
+    "chi2": 125.2956001489721,
+    "b1_evans": false,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (91 -> 130 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:2919e43b-69a8-434c-a2d2-1f3ecd7554c0:v4",
+      "kind": "label",
+      "summary": "Label in force on 20120630 (published 20091204): MOVEMENT DISORDER NOT on the label; MYOCLONUS NOT on the label; OCULOGYRIC CRISIS NOT on the label; DYSTONIA NOT on the label; EXTRAPYRAMIDAL DISORDER NOT on the label; CHOREOATHETOSIS NOT on the label; DYSKINESIA NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "levetiracetam",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20091204",
+        "terms": [
+          {
+            "term": "MOVEMENT DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "MYOCLONUS",
+            "on_label": false
+          },
+          {
+            "term": "OCULOGYRIC CRISIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSTONIA",
+            "on_label": false
+          },
+          {
+            "term": "EXTRAPYRAMIDAL DISORDER",
+            "on_label": false
+          },
+          {
+            "term": "CHOREOATHETOSIS",
+            "on_label": false
+          },
+          {
+            "term": "DYSKINESIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:2919e43b-69a8-434c-a2d2-1f3ecd7554c0:v4"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:levetiracetam|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20120630",
+      "kind": "faers",
+      "summary": "302 FAERS reports of levetiracetam + MOVEMENT DISORDER/MYOCLONUS/OCULOGYRIC CRISIS/DYSTONIA/EXTRAPYRAMIDAL DISORDER/CHOREOATHETOSIS/DYSKINESIA by 20120630; PRR 1.88, ROR 1.90 (95% CI 1.70-2.13), chi-square 125.3",
+      "added_by": "data",
+      "data": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "a": 302,
+        "b": 14185,
+        "c": 32868,
+        "d": 2935975,
+        "evidence_id": "FAERS:levetiracetam|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20120630",
+        "stats": {
+          "a": 302,
+          "b": 14185,
+          "c": 32868,
+          "d": 2935975,
+          "prr": 1.88296581764136,
+          "ror": 1.9017642439316447,
+          "ror_low": 1.6960213212698254,
+          "ror_high": 2.1324656678189875,
+          "chi2": 125.2956001489721,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:levetiracetam|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20120630",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of levetiracetam + event up to 20120630 (last years: 2009: 30, 2010: 61, 2011: 79, 2012: 51)",
+      "added_by": "data",
+      "data": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of_used": "20120630",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 7
+          },
+          {
+            "year": 2005,
+            "reports": 19
+          },
+          {
+            "year": 2006,
+            "reports": 17
+          },
+          {
+            "year": 2007,
+            "reports": 13
+          },
+          {
+            "year": 2008,
+            "reports": 25
+          },
+          {
+            "year": 2009,
+            "reports": 30
+          },
+          {
+            "year": 2010,
+            "reports": 61
+          },
+          {
+            "year": 2011,
+            "reports": 79
+          },
+          {
+            "year": 2012,
+            "reports": 51
+          }
+        ],
+        "evidence_id": "FAERS-TREND:levetiracetam|MOVEMENT DISORDER+MYOCLONUS+OCULOGYRIC CRISIS+DYSTONIA+EXTRAPYRAMIDAL DISORDER+CHOREOATHETOSIS+DYSKINESIA|20120630"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:levetiracetam|20120630",
+      "kind": "faers",
+      "summary": "Most reported events for levetiracetam by 20120630: CONVULSION (2584), DRUG EXPOSURE DURING PREGNANCY (734), FATIGUE (572), CONDITION AGGRAVATED (547), GRAND MAL CONVULSION (547)",
+      "added_by": "data",
+      "data": {
+        "drug": "levetiracetam",
+        "as_of_used": "20120630",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "CONVULSION",
+            "reports": 2584
+          },
+          {
+            "event": "DRUG EXPOSURE DURING PREGNANCY",
+            "reports": 734
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 572
+          },
+          {
+            "event": "CONDITION AGGRAVATED",
+            "reports": 547
+          },
+          {
+            "event": "GRAND MAL CONVULSION",
+            "reports": 547
+          },
+          {
+            "event": "SOMNOLENCE",
+            "reports": 536
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 517
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 497
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 495
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 491
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 490
+          },
+          {
+            "event": "VOMITING",
+            "reports": 466
+          },
+          {
+            "event": "FALL",
+            "reports": 463
+          },
+          {
+            "event": "DEPRESSION",
+            "reports": 435
+          },
+          {
+            "event": "CONFUSIONAL STATE",
+            "reports": 426
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 398
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 397
+          },
+          {
+            "event": "STATUS EPILEPTICUS",
+            "reports": 394
+          },
+          {
+            "event": "PREGNANCY",
+            "reports": 390
+          },
+          {
+            "event": "PYREXIA",
+            "reports": 374
+          }
+        ],
+        "evidence_id": "FAERS-TOP:levetiracetam|20120630"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:21496598",
+      "kind": "literature",
+      "summary": "Myoclonus. (Handbook of clinical neurology, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21496598",
+        "title": "Myoclonus.",
+        "abstract": "Myoclonus can be classified as physiologic, essential, epileptic, and symptomatic. Animal models of myoclonus include DDT and posthypoxic myoclonus in the rat. 5-Hydrotryptophan, clonazepam, and valproic acid suppress myoclonus induced by posthypoxia. The diagnostic evaluation of myoclonus is complex and involves an extensive work-up including basic electrolytes, glucose, renal and hepatic function tests, paraneoplastic antibodies, drug and toxicology screens, thyroid antibody and function studies, neurophysiology testing, imaging, and tests for malabsorption disorders, assays for enzyme deficiencies, tissue biopsy, copper studies, alpha-fetoprotein, cytogenetic analysis, radiosensitivity DNA synthesis, genetic testing for inherited disorders, and mitochondrial function studies. Treatment of myoclonus is targeted to the underlying disorder. If myoclonus physiology cannot be demonstrated, treatment should be aimed at the common pattern of symptoms. If the diagnosis is not known, treatment could be directed empirically at cortical myoclonus as the most common physiology. In cortical myoclonus, the most effective drugs are sodium valproic acid, clonazepam, levetiracetam, and piracetam. For cortical-subcortical myoclonus, valproic acid is the drug of choice. Here, lamotrigine can be used either alone or in combination with valproic acid. Ethosuximide, levetiracetam, or zonisamide can also be used as adjunct therapy with valproic acid. A ketogenic diet can be considered if everything else fails. Subcortical-nonsegmental myoclonus may respond to clonazepam and deep-brain stimulation. Rituximab, adrenocorticotropic hormone, high-dose dexamethasone pulse, or plasmapheresis have been reported to improve opsoclonus myoclonus syndrome. Reticular reflex myoclonus can be treated with clonazepam, diazepam and 5-hydrotryptophan. For palatal myoclonus, a variety of drugs have been used.",
+        "journal": "Handbook of clinical neurology",
+        "year": "2011",
+        "evidence_id": "PMID:21496598"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:12869812",
+      "kind": "literature",
+      "summary": "Myoclonus. (Current opinion in neurology, 2003)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "12869812",
+        "title": "Myoclonus.",
+        "abstract": "Myoclonus, one of the most common involuntary movement disorders, poses particular challenges for the treating physician. The evaluation of a patient with myoclonus depends completely on the clinical history and examination, supported when necessary by electrophysiology, neuroimaging and selected genetic and laboratory testing. The sudden, shock-like jerks which define myoclonus may be highly disabling, and when they persist, often require treatment. In a paper published in this journal, we reviewed the published trials of antimyoclonic agents, and formulated a treatment algorithm based on the available evidence. In the current paper, we present our approach for evaluating patients with myoclonus, and suggest practical guidelines for treating patients based on the pre-2000 literature and on studies published in the last 2 years. The newer medications which are being used in management of myoclonus are levetiracetam and gamma-hydroxybutyric acid. Levetiracetam is especially useful for posthypoxic myoclonus and gamma-hydroxybutyric acid for alcohol-sensitive myoclonus. A combination of medications is often needed to obtain adequate control of symptoms. Botulinum toxin is also being introduced for focal myoclonus with encouraging results. There are no approved medications for myoclonus, and most therapies are borrowed from the antiepileptic and psychiatric armamentarium. Nonetheless, there is a logic to the choice and dosing of antimyoclonic drugs, and we hope that by applying a few simple principles, neurologists will approach the care of these patients with confidence.",
+        "journal": "Current opinion in neurology",
+        "year": "2003",
+        "evidence_id": "PMID:12869812"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:19349711",
+      "kind": "literature",
+      "summary": "Stiff person syndrome. (Frontiers of neurology and neuroscience, 2009)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "19349711",
+        "title": "Stiff person syndrome.",
+        "abstract": "Stiff person syndrome (SPS), stiff limb syndrome, jerking SPS and progressive encephalomyelitis with rigidity and myoclonus (PERM) are a family of rare, insidiously progressive diseases of the central nervous system. They all share the core clinical features of appendicular and axial rigidity caused by continuous involuntary motor unit activity, and superimposed stimulus-sensitive spasms. There is good evidence for a primary auto-immune aetiology. Anti-glutamic acid decarboxylase (anti-GAD) antibodies, specifically to the GAD65 isoform, are present in serum or cerebrospinal fluid of 60-80% of patients with SPS and its variants. A paraneoplastic form of SPS is recognized in about 5%, associated with a different profile of auto-antibodies. Repeated intravenous immunoglobulin is the mainstay of disease-modifying therapy in SPS. Rigidity and spasms may be treated symptomatically with benzodiazepines, baclofen, tiagabine and levetiracetam. After an initial progressive phase, patients with SPS generally stabilize over a period of months to years. However, 10% will require prolongedadmission to intensive care at some stage during the disease. Sudden death has been reported in asmany as 10% of patients because of unexplained metabolic acidosis or autonomic crises. The prognosis in paraneoplastic SPS, jerking SPS and PERM, in terms of mortality, is generally worse than in primary SPS.",
+        "journal": "Frontiers of neurology and neuroscience",
+        "year": "2009",
+        "evidence_id": "PMID:19349711"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:21365202",
+      "kind": "literature",
+      "summary": "Tardive dyskinesia. (Current treatment options in neurology, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "21365202",
+        "title": "Tardive dyskinesia.",
+        "abstract": "Tardive dyskinesia (TD) is iatrogenic (drug-induced); hence the best strategy is prevention. Try to limit exposure to any dopamine receptor blocking agents (DRBAs) if possible. These agents may be unavoidable in some psychiatric conditions such as schizophrenia, but alternative therapies can be used in many situations, such as in the treatment of depression, anxiety, gastrointestinal conditions, and other neurologic conditions, including migraines and sleep disorders. When DRBAs are necessary, physicians should prescribe the smallest possible dose and try to taper and stop the drug at the earliest signs of TD. Abrupt cessation should be avoided, as this can worsen symptoms of TD. Always discuss and document the possibility of TD as an adverse effect when starting patients on DRBAs. If TD is mild and tolerable, the withdrawal of the offending agent is possible, and exposure to DRBAs was short, physicians should consider avoiding treatment and waiting for spontaneous recovery. When treatment is necessary, tetrabenazine (TBZ) is considered a potential first-line agent and is known to be one of the most effective drugs in treating TD, but it is expensive and adverse effects such as depression, akathisia and parkinsonism frequently occur. Therefore, second-line agents with better tolerability profiles are often tried first in practice. These include amantadine, benzodiazepines, beta-blockers, and levetiracetam. When using TBZ, adverse effects should be aggressively monitored. (Depression often can be managed with antidepressants, for instance). In patients with psychosis, withdrawal of the antipsychotic may not be possible. Switching to clozapine or quetiapine is one option to minimize TD. When these agents are contraindicated and the patient must continue using other atypical antipsychotic drugs, try to add dopamine-depleting agents such as TBZ or reserpine, but watch for the development of parkinsonism. When the symptoms are focal, such as tongue protrusion or blepharospasm, botulinum toxin injections can be very effective if spontaneous recovery does not occur. As a last resort, when disabling, life-threatening symptoms of TD persist despite all of the above-mentioned methods, some advocate resuming treatment with the DRBA to suppress symptoms of TD. This has the potential to worsen TD in the long run.",
+        "journal": "Current treatment options in neurology",
+        "year": "2011",
+        "evidence_id": "PMID:21365202"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:22675038",
+      "kind": "literature",
+      "summary": "Adult onset startle epilepsy. (BMJ case reports, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "22675038",
+        "title": "Adult onset startle epilepsy.",
+        "abstract": "A 45-year-old gentleman presented for classification of spells precipitated by startle. During these spells, he would briefly lose awareness, develop tonic stiffening of his extremities and fall. He had previously been diagnosed with paroxysmal kinesogenic dyskinesia and treated unsuccessfully with clonazepam, levetiracetam and carbamazepine. The patient was admitted for prolonged video EEG monitoring, during which numerous spells induced by startle were captured. His EEG revealed brief, fast beta activity in the midline central head region during each spell consistent with startle epilepsy. The present case demonstrates that startle epilepsy can rarely be diagnosed in adults; typically seizure onset in this condition is during infancy to childhood. Our patient's ictal EEG further implicates mesial structures in the generation of startle-provoked seizures. Although our patient continued to have startle-provoked seizures at last follow-up, his improvement on lamotrigine supports observations that this anticonvulsant can reduce seizure frequency and resulting morbidity.",
+        "journal": "BMJ case reports",
+        "year": "2011",
+        "evidence_id": "PMID:22675038"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "The side effect 'movement disorders' was not on the label in force on 2012-06-30 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 302 reports, ROR 1.90 (95% CI 1.70-2.13) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-06-30, 1 paper(s) reported movement disorders as a possible side effect of levetiracetam: \"Adult onset startle epilepsy.\" (2011) [E9].",
+      "evidence_ids": [
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Levetiracetam was not on the label in force on 2012-06-30 [E1]. There were 302 reports, ROR 1.90 (95% CI 1.70-2.13) [E2][E3]. By 2012-06-30, 1 paper(s) reported movement disorders as a possible side effect of levetiracetam: \"Adult onset startle epilepsy.\" (2011) [E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "levetiracetam",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "levetiracetam",
+        "event_terms": [
+          "MOVEMENT DISORDER",
+          "MYOCLONUS",
+          "OCULOGYRIC CRISIS",
+          "DYSTONIA",
+          "EXTRAPYRAMIDAL DISORDER",
+          "CHOREOATHETOSIS",
+          "DYSKINESIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

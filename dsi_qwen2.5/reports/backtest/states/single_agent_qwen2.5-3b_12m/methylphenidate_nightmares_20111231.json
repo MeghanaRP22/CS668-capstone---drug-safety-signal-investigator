@@ -1,0 +1,191 @@
+{
+  "drug": "methylphenidate",
+  "event": "nightmares",
+  "event_terms": [
+    "NIGHTMARE"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110713): NIGHTMARE NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110713",
+        "terms": [
+          {
+            "term": "NIGHTMARE",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:981a2ad8-33f7-4678-9162-9df9685bd4a6:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:methylphenidate|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "57 FAERS reports of methylphenidate + NIGHTMARE by 20111231; PRR 1.68, ROR 1.69 (95% CI 1.30-2.19), chi-square 15.7",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 57,
+        "b": 11206,
+        "c": 7904,
+        "d": 2621142,
+        "evidence_id": "FAERS:methylphenidate|NIGHTMARE|20111231",
+        "stats": {
+          "a": 57,
+          "b": 11206,
+          "c": 7904,
+          "d": 2621142,
+          "prr": 1.683340703733805,
+          "ror": 1.6868165577506555,
+          "ror_low": 1.2990593749801744,
+          "ror_high": 2.1903156655523883,
+          "chi2": 15.745924786160192,
+          "b1_evans": false,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:methylphenidate|NIGHTMARE|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of methylphenidate + event up to 20111231 (last years: 2008: 5, 2009: 7, 2010: 8, 2011: 10)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 7
+          },
+          {
+            "year": 2005,
+            "reports": 12
+          },
+          {
+            "year": 2006,
+            "reports": 5
+          },
+          {
+            "year": 2007,
+            "reports": 3
+          },
+          {
+            "year": 2008,
+            "reports": 5
+          },
+          {
+            "year": 2009,
+            "reports": 7
+          },
+          {
+            "year": 2010,
+            "reports": 8
+          },
+          {
+            "year": 2011,
+            "reports": 10
+          }
+        ],
+        "evidence_id": "FAERS-TREND:methylphenidate|NIGHTMARE|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:methylphenidate|NIGHTMARE|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for methylphenidate + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The methylphenidate label does not list nightmares as a side effect [E1]. There are 10 FAERS reports of nightmares associated with methylphenidate by 20111231, with a PRR of 1.68 and ROR of 1.69, indicating a statistical signal [E2]. No relevant PubMed papers were found by 20111231.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "methylphenidate",
+        "event_terms": [
+          "NIGHTMARE"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

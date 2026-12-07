@@ -1,0 +1,368 @@
+{
+  "drug": "clopidogrel",
+  "event": "eosinophilic pneumonia",
+  "event_terms": [
+    "EOSINOPHILIC PNEUMONIA",
+    "EOSINOPHILIC PNEUMONIA ACUTE",
+    "EOSINOPHILIC PNEUMONIA CHRONIC"
+  ],
+  "as_of": "20120831",
+  "stats": {
+    "a": 25,
+    "b": 50414,
+    "c": 632,
+    "d": 3055929,
+    "prr": 2.3971186463859966,
+    "ror": 2.397811469136813,
+    "ror_low": 1.6076630019240215,
+    "ror_high": 3.5763091112025007,
+    "chi2": 19.58667015926257,
+    "b1_evans": true,
+    "b2_ror_ci": true,
+    "combined": true,
+    "trend": "stable (8 -> 7 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7",
+      "kind": "label",
+      "summary": "Label in force on 20120831 (published 20120517): EOSINOPHILIC PNEUMONIA NOT on the label; EOSINOPHILIC PNEUMONIA ACUTE NOT on the label; EOSINOPHILIC PNEUMONIA CHRONIC NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20120517",
+        "terms": [
+          {
+            "term": "EOSINOPHILIC PNEUMONIA",
+            "on_label": false
+          },
+          {
+            "term": "EOSINOPHILIC PNEUMONIA ACUTE",
+            "on_label": false
+          },
+          {
+            "term": "EOSINOPHILIC PNEUMONIA CHRONIC",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:b5aa951f-72de-bea1-98a2-a4085c64a361:v7"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:clopidogrel|EOSINOPHILIC PNEUMONIA+EOSINOPHILIC PNEUMONIA ACUTE+EOSINOPHILIC PNEUMONIA CHRONIC|20120831",
+      "kind": "faers",
+      "summary": "25 FAERS reports of clopidogrel + EOSINOPHILIC PNEUMONIA/EOSINOPHILIC PNEUMONIA ACUTE/EOSINOPHILIC PNEUMONIA CHRONIC by 20120831; PRR 2.40, ROR 2.40 (95% CI 1.61-3.58), chi-square 19.6",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "a": 25,
+        "b": 50414,
+        "c": 632,
+        "d": 3055929,
+        "evidence_id": "FAERS:clopidogrel|EOSINOPHILIC PNEUMONIA+EOSINOPHILIC PNEUMONIA ACUTE+EOSINOPHILIC PNEUMONIA CHRONIC|20120831",
+        "stats": {
+          "a": 25,
+          "b": 50414,
+          "c": 632,
+          "d": 3055929,
+          "prr": 2.3971186463859966,
+          "ror": 2.397811469136813,
+          "ror_low": 1.6076630019240215,
+          "ror_high": 3.5763091112025007,
+          "chi2": 19.58667015926257,
+          "b1_evans": true,
+          "b2_ror_ci": true,
+          "combined": true
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:clopidogrel|EOSINOPHILIC PNEUMONIA+EOSINOPHILIC PNEUMONIA ACUTE+EOSINOPHILIC PNEUMONIA CHRONIC|20120831",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of clopidogrel + event up to 20120831 (last years: 2009: 6, 2010: 2, 2011: 5, 2012: 2)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of_used": "20120831",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 2
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 6
+          },
+          {
+            "year": 2008,
+            "reports": 2
+          },
+          {
+            "year": 2009,
+            "reports": 6
+          },
+          {
+            "year": 2010,
+            "reports": 2
+          },
+          {
+            "year": 2011,
+            "reports": 5
+          },
+          {
+            "year": 2012,
+            "reports": 2
+          }
+        ],
+        "evidence_id": "FAERS-TREND:clopidogrel|EOSINOPHILIC PNEUMONIA+EOSINOPHILIC PNEUMONIA ACUTE+EOSINOPHILIC PNEUMONIA CHRONIC|20120831"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:clopidogrel|20120831",
+      "kind": "faers",
+      "summary": "Most reported events for clopidogrel by 20120831: MYOCARDIAL INFARCTION (3363), DYSPNOEA (2759), NAUSEA (2626), DIZZINESS (2384), CHEST PAIN (2222)",
+      "added_by": "data",
+      "data": {
+        "drug": "clopidogrel",
+        "as_of_used": "20120831",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "MYOCARDIAL INFARCTION",
+            "reports": 3363
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 2759
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 2626
+          },
+          {
+            "event": "DIZZINESS",
+            "reports": 2384
+          },
+          {
+            "event": "CHEST PAIN",
+            "reports": 2222
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 2203
+          },
+          {
+            "event": "CEREBROVASCULAR ACCIDENT",
+            "reports": 2187
+          },
+          {
+            "event": "DRUG INEFFECTIVE",
+            "reports": 1894
+          },
+          {
+            "event": "PAIN",
+            "reports": 1869
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 1855
+          },
+          {
+            "event": "FALL",
+            "reports": 1772
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 1701
+          },
+          {
+            "event": "FLUSHING",
+            "reports": 1686
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 1595
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 1577
+          },
+          {
+            "event": "VOMITING",
+            "reports": 1557
+          },
+          {
+            "event": "DEATH",
+            "reports": 1507
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 1505
+          },
+          {
+            "event": "PRURITUS",
+            "reports": 1410
+          },
+          {
+            "event": "DRUG INTERACTION",
+            "reports": 1364
+          }
+        ],
+        "evidence_id": "FAERS-TOP:clopidogrel|20120831"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:22171488",
+      "kind": "literature",
+      "summary": "[A case of clopidogrel-induced eosinophilic pneumonia]. (Nihon Kokyuki Gakkai zasshi = the journal of the Japanese Respiratory Society, 2011)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "22171488",
+        "title": "[A case of clopidogrel-induced eosinophilic pneumonia].",
+        "abstract": "An 83-year-old man had been prescribed clopidogrel for pontine infarction since 8 months previously, and had had a cough for the last 2 weeks of this period. Laboratory examinations on admission showed a marked increase in eosinophils and elevated serum immunoglobulin E levels. Chest radiography showed bilateral ground-glass opacities, mild reticulation, and interlobar pleural effusion in the minor fissure. After clopidogrel was discontinued his symptoms resolved, and his laboratory tests showed normal results. Bronchoalveolar lavage also showed an increase in eosinophils, and transbronchial biopsy revealed infiltration of eosinophils in the subepithelium of the bronchial mucosa. On the basis of these findings, we diagnosed eosinophilic pneumonia induced by clopidogrel. Reports on cases of lung diseases caused by anti-platelet drugs are rare. To the best of our knowledge, this case is the first report on clopidogrel-induced eosinophilic pneumonia.",
+        "journal": "Nihon Kokyuki Gakkai zasshi = the journal of the Japanese Respiratory Society",
+        "year": "2011",
+        "evidence_id": "PMID:22171488"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "EOSINOPHILIC PNEUMONIA was not on the label in force on 20120831 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 25 reports, ROR 2.40 (95% CI 1.61-3.58) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2012-08-31, PubMed listed 1 paper(s) mentioning clopidogrel and eosinophilic pneumonia; the 1 most recent are cited here without assessment [E5].",
+      "evidence_ids": [
+        "E5"
+      ]
+    }
+  ],
+  "draft": "Clopidogrel was not on the label in force on 20120831 [E1]. There were 25 reports, ROR 2.40 (95% CI 1.61-3.58), and reports were stable in recent years [E2][E3]. By 2012-08-31, PubMed listed 1 paper(s) mentioning clopidogrel and eosinophilic pneumonia [E5].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: Clopidogrel not explicitly mentioned"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "clopidogrel",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "clopidogrel",
+        "event_terms": [
+          "EOSINOPHILIC PNEUMONIA",
+          "EOSINOPHILIC PNEUMONIA ACUTE",
+          "EOSINOPHILIC PNEUMONIA CHRONIC"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

@@ -1,0 +1,710 @@
+{
+  "drug": "trimethoprim",
+  "event": "ocular toxicity",
+  "event_terms": [
+    "OCULAR TOXICITY",
+    "VISION BLURRED",
+    "VISUAL ACUITY REDUCED",
+    "VISUAL IMPAIRMENT",
+    "CYSTOID MACULAR OEDEMA",
+    "MACULAR OEDEMA",
+    "RETINAL VEIN OCCLUSION",
+    "RETINAL VEIN THROMBOSIS",
+    "EYE HAEMORRHAGE",
+    "RETINAL HAEMORRHAGE",
+    "CORNEAL ENDOTHELIITIS",
+    "DRY EYE",
+    "EYE PAIN",
+    "GLAUCOMA",
+    "CATARACT",
+    "CATARACT NUCLEAR",
+    "CATARACT SUBCAPSULAR",
+    "GLAUCOMATOUS OPTIC DISC ATROPHY",
+    "ANGLE CLOSURE GLAUCOMA",
+    "BORDERLINE GLAUCOMA",
+    "DIABETIC GLAUCOMA",
+    "NORMAL TENSION GLAUCOMA",
+    "OCULAR HYPERTENSION",
+    "OPEN ANGLE GLAUCOMA",
+    "PHACOLYTIC GLAUCOMA",
+    "PIGMENTARY GLAUCOMA",
+    "IRITIS",
+    "IRIDOCYCLITIS",
+    "ULCERATIVE KERATITIS"
+  ],
+  "as_of": "20111231",
+  "stats": {
+    "a": 286,
+    "b": 13722,
+    "c": 60892,
+    "d": 2565409,
+    "prr": 0.8805908335410143,
+    "ror": 0.8781020548201813,
+    "ror_low": 0.7808543010764977,
+    "ror_high": 0.9874610636279075,
+    "chi2": 4.718603922225068,
+    "b1_evans": false,
+    "b2_ror_ci": false,
+    "combined": false,
+    "trend": "stable (80 -> 86 reports, last 2 years vs the 2 before)",
+    "rank": "not in the top 20"
+  },
+  "plan": [
+    "label",
+    "data",
+    "literature"
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20100930): OCULAR TOXICITY NOT on the label; VISION BLURRED NOT on the label; VISUAL ACUITY REDUCED NOT on the label; VISUAL IMPAIRMENT NOT on the label; CYSTOID MACULAR OEDEMA NOT on the label; MACULAR OEDEMA NOT on the label; RETINAL VEIN OCCLUSION NOT on the label; RETINAL VEIN THROMBOSIS NOT on the label; EYE HAEMORRHAGE NOT on the label; RETINAL HAEMORRHAGE NOT on the label; CORNEAL ENDOTHELIITIS NOT on the label; DRY EYE NOT on the label; EYE PAIN NOT on the label; GLAUCOMA NOT on the label; CATARACT NOT on the label; CATARACT NUCLEAR NOT on the label; CATARACT SUBCAPSULAR NOT on the label; GLAUCOMATOUS OPTIC DISC ATROPHY NOT on the label; ANGLE CLOSURE GLAUCOMA NOT on the label; BORDERLINE GLAUCOMA NOT on the label; DIABETIC GLAUCOMA NOT on the label; NORMAL TENSION GLAUCOMA NOT on the label; OCULAR HYPERTENSION NOT on the label; OPEN ANGLE GLAUCOMA NOT on the label; PHACOLYTIC GLAUCOMA NOT on the label; PIGMENTARY GLAUCOMA NOT on the label; IRITIS NOT on the label; IRIDOCYCLITIS NOT on the label; ULCERATIVE KERATITIS NOT on the label",
+      "added_by": "label",
+      "data": {
+        "drug": "trimethoprim",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20100930",
+        "terms": [
+          {
+            "term": "OCULAR TOXICITY",
+            "on_label": false
+          },
+          {
+            "term": "VISION BLURRED",
+            "on_label": false
+          },
+          {
+            "term": "VISUAL ACUITY REDUCED",
+            "on_label": false
+          },
+          {
+            "term": "VISUAL IMPAIRMENT",
+            "on_label": false
+          },
+          {
+            "term": "CYSTOID MACULAR OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "MACULAR OEDEMA",
+            "on_label": false
+          },
+          {
+            "term": "RETINAL VEIN OCCLUSION",
+            "on_label": false
+          },
+          {
+            "term": "RETINAL VEIN THROMBOSIS",
+            "on_label": false
+          },
+          {
+            "term": "EYE HAEMORRHAGE",
+            "on_label": false
+          },
+          {
+            "term": "RETINAL HAEMORRHAGE",
+            "on_label": false
+          },
+          {
+            "term": "CORNEAL ENDOTHELIITIS",
+            "on_label": false
+          },
+          {
+            "term": "DRY EYE",
+            "on_label": false
+          },
+          {
+            "term": "EYE PAIN",
+            "on_label": false
+          },
+          {
+            "term": "GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "CATARACT",
+            "on_label": false
+          },
+          {
+            "term": "CATARACT NUCLEAR",
+            "on_label": false
+          },
+          {
+            "term": "CATARACT SUBCAPSULAR",
+            "on_label": false
+          },
+          {
+            "term": "GLAUCOMATOUS OPTIC DISC ATROPHY",
+            "on_label": false
+          },
+          {
+            "term": "ANGLE CLOSURE GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "BORDERLINE GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "DIABETIC GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "NORMAL TENSION GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "OCULAR HYPERTENSION",
+            "on_label": false
+          },
+          {
+            "term": "OPEN ANGLE GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "PHACOLYTIC GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "PIGMENTARY GLAUCOMA",
+            "on_label": false
+          },
+          {
+            "term": "IRITIS",
+            "on_label": false
+          },
+          {
+            "term": "IRIDOCYCLITIS",
+            "on_label": false
+          },
+          {
+            "term": "ULCERATIVE KERATITIS",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:4833319a-a7b3-4bf4-bec4-6531b43182d4:v5"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:trimethoprim|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20111231",
+      "kind": "faers",
+      "summary": "286 FAERS reports of trimethoprim + OCULAR TOXICITY/VISION BLURRED/VISUAL ACUITY REDUCED/VISUAL IMPAIRMENT/CYSTOID MACULAR OEDEMA/MACULAR OEDEMA/RETINAL VEIN OCCLUSION/RETINAL VEIN THROMBOSIS/EYE HAEMORRHAGE/RETINAL HAEMORRHAGE/CORNEAL ENDOTHELIITIS/DRY EYE/EYE PAIN/GLAUCOMA/CATARACT/CATARACT NUCLEAR/CATARACT SUBCAPSULAR/GLAUCOMATOUS OPTIC DISC ATROPHY/ANGLE CLOSURE GLAUCOMA/BORDERLINE GLAUCOMA/DIABETIC GLAUCOMA/NORMAL TENSION GLAUCOMA/OCULAR HYPERTENSION/OPEN ANGLE GLAUCOMA/PHACOLYTIC GLAUCOMA/PIGMENTARY GLAUCOMA/IRITIS/IRIDOCYCLITIS/ULCERATIVE KERATITIS by 20111231; PRR 0.88, ROR 0.88 (95% CI 0.78-0.99), chi-square 4.7",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 286,
+        "b": 13722,
+        "c": 60892,
+        "d": 2565409,
+        "evidence_id": "FAERS:trimethoprim|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20111231",
+        "stats": {
+          "a": 286,
+          "b": 13722,
+          "c": 60892,
+          "d": 2565409,
+          "prr": 0.8805908335410143,
+          "ror": 0.8781020548201813,
+          "ror_low": 0.7808543010764977,
+          "ror_high": 0.9874610636279075,
+          "chi2": 4.718603922225068,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:trimethoprim|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of trimethoprim + event up to 20111231 (last years: 2008: 46, 2009: 34, 2010: 28, 2011: 58)",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 29
+          },
+          {
+            "year": 2005,
+            "reports": 24
+          },
+          {
+            "year": 2006,
+            "reports": 34
+          },
+          {
+            "year": 2007,
+            "reports": 35
+          },
+          {
+            "year": 2008,
+            "reports": 46
+          },
+          {
+            "year": 2009,
+            "reports": 34
+          },
+          {
+            "year": 2010,
+            "reports": 28
+          },
+          {
+            "year": 2011,
+            "reports": 58
+          }
+        ],
+        "evidence_id": "FAERS-TREND:trimethoprim|OCULAR TOXICITY+VISION BLURRED+VISUAL ACUITY REDUCED+VISUAL IMPAIRMENT+CYSTOID MACULAR OEDEMA+MACULAR OEDEMA+RETINAL VEIN OCCLUSION+RETINAL VEIN THROMBOSIS+EYE HAEMORRHAGE+RETINAL HAEMORRHAGE+CORNEAL ENDOTHELIITIS+DRY EYE+EYE PAIN+GLAUCOMA+CATARACT+CATARACT NUCLEAR+CATARACT SUBCAPSULAR+GLAUCOMATOUS OPTIC DISC ATROPHY+ANGLE CLOSURE GLAUCOMA+BORDERLINE GLAUCOMA+DIABETIC GLAUCOMA+NORMAL TENSION GLAUCOMA+OCULAR HYPERTENSION+OPEN ANGLE GLAUCOMA+PHACOLYTIC GLAUCOMA+PIGMENTARY GLAUCOMA+IRITIS+IRIDOCYCLITIS+ULCERATIVE KERATITIS|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "FAERS-TOP:trimethoprim|20111231",
+      "kind": "faers",
+      "summary": "Most reported events for trimethoprim by 20111231: PYREXIA (1332), NAUSEA (1021), VOMITING (872), DIARRHOEA (785), RENAL FAILURE ACUTE (749)",
+      "added_by": "data",
+      "data": {
+        "drug": "trimethoprim",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "top_events": [
+          {
+            "event": "PYREXIA",
+            "reports": 1332
+          },
+          {
+            "event": "NAUSEA",
+            "reports": 1021
+          },
+          {
+            "event": "VOMITING",
+            "reports": 872
+          },
+          {
+            "event": "DIARRHOEA",
+            "reports": 785
+          },
+          {
+            "event": "RENAL FAILURE ACUTE",
+            "reports": 749
+          },
+          {
+            "event": "DYSPNOEA",
+            "reports": 668
+          },
+          {
+            "event": "ANAEMIA",
+            "reports": 612
+          },
+          {
+            "event": "RASH",
+            "reports": 591
+          },
+          {
+            "event": "ASTHENIA",
+            "reports": 575
+          },
+          {
+            "event": "HEADACHE",
+            "reports": 529
+          },
+          {
+            "event": "PAIN",
+            "reports": 516
+          },
+          {
+            "event": "FATIGUE",
+            "reports": 505
+          },
+          {
+            "event": "NEUTROPENIA",
+            "reports": 505
+          },
+          {
+            "event": "THROMBOCYTOPENIA",
+            "reports": 497
+          },
+          {
+            "event": "PNEUMONIA",
+            "reports": 481
+          },
+          {
+            "event": "HYPOTENSION",
+            "reports": 474
+          },
+          {
+            "event": "RENAL FAILURE",
+            "reports": 457
+          },
+          {
+            "event": "ABDOMINAL PAIN",
+            "reports": 451
+          },
+          {
+            "event": "DEHYDRATION",
+            "reports": 450
+          },
+          {
+            "event": "BLOOD CREATININE INCREASED",
+            "reports": 422
+          }
+        ],
+        "evidence_id": "FAERS-TOP:trimethoprim|20111231"
+      }
+    },
+    {
+      "id": "E5",
+      "source_id": "PMID:18349823",
+      "kind": "literature",
+      "summary": "Optimum management of glucocorticoid-treated patients. (Nature clinical practice. Endocrinology & metabolism, 2008)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "18349823",
+        "title": "Optimum management of glucocorticoid-treated patients.",
+        "abstract": "Glucocorticoids are taken by approximately 2% of the US adult population at any given time. The powerful anti-inflammatory and immunosuppressive benefits of these drugs must, however, be weighed against their multisystem adverse effects. Clinicians should always prescribe the lowest possible dose for the shortest possible time. Patients should be informed of the short-term and long-term adverse effects to expect, particularly if the dose of glucocorticoids is expected to exceed the equivalent of approximately 7.5 mg prednisone daily for 2 months or more. At the commencement of glucocorticoid therapy, a patient's blood pressure, lipid profile, 25-hydroxyvitamin D(3) level and fasting glucose level should be measured and baseline bone densitometry performed. Bisphosphonate therapy should be initiated for postmenopausal women and men with a bone density T-score below -1 or for those with a history of fracture. Regular ophthalmic screening for cataracts and glaucoma is warranted, and patients at high-risk of gastric ulceration (especially patients simultaneously taking nonsteroidal anti-inflammatory drugs) should receive proton-pump inhibitors. Prophylaxis against opportunistic infections is appropriate for high-risk populations, such as organ-transplant recipients. Trimethoprim plus sulfamethoxazole can be given to high-risk populations, such as organ transplant recipients. The duration of weaning from glucocorticoid treatment should be proportionate to treatment duration. Appropriate preventive therapy can mitigate many of the adverse effects associated with glucocorticoid therapy.",
+        "journal": "Nature clinical practice. Endocrinology & metabolism",
+        "year": "2008",
+        "evidence_id": "PMID:18349823"
+      }
+    },
+    {
+      "id": "E6",
+      "source_id": "PMID:15767476",
+      "kind": "literature",
+      "summary": "Changing trends in the microbiologic aspects of postcataract endophthalmitis. (Archives of ophthalmology (Chicago, Ill. : 1960), 2005)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15767476",
+        "title": "Changing trends in the microbiologic aspects of postcataract endophthalmitis.",
+        "abstract": "To analyze the microbiologic spectrum and in vitro susceptibility profiles over the last 11 years of organisms isolated from the vitreous of patients with endophthalmitis following cataract surgery. Records of 497 consecutive patients treated at 1 institution for clinically suspected endophthalmitis following cataract surgery from July 1989 through June 2000 were reviewed. Results of microbiologic culture and in vitro antibiotic susceptibility testing from the periods 1989 to 1994 and 1995 to 2000 were compared. Between the 2 periods, there was a significant increase in the incidence of gram-positive bacteria (92%-97% of bacterial isolates). There was a significant increase in resistance among all bacterial isolates to ciprofloxacin (23%-37%; P = .02). There was increased resistance among coagulase-negative staphylococci to both ciprofloxacin (20%-38%) and cefazolin (19%-40%). Resistance to bacitracin, trimethoprim-sulfamethoxazole, and vancomycin remained unchanged. Vancomycin retained in vitro efficacy against more than 99% of gram-positive bacteria. Ceftazidime was effective against 100% of gram-negative bacteria tested. The spectrum of pathogens causing postcataract endophthalmitis is changing, and resistance to antibiotics used for its prophylaxis has grown. These findings may affect the empirical treatment of postcataract endophthalmitis, as well as the use and choice of antibiotics in patients undergoing cataract surgery.",
+        "journal": "Archives of ophthalmology (Chicago, Ill. : 1960)",
+        "year": "2005",
+        "evidence_id": "PMID:15767476"
+      }
+    },
+    {
+      "id": "E7",
+      "source_id": "PMID:15522367",
+      "kind": "literature",
+      "summary": "Endophthalmitis caused by Haemophilus influenzae. (Ophthalmology, 2004)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "15522367",
+        "title": "Endophthalmitis caused by Haemophilus influenzae.",
+        "abstract": "To investigate the clinical settings, management strategies, antibiotic sensitivities, and visual acuity outcomes for eyes with endophthalmitis caused by Haemophilus influenzae. Retrospective, noncomparative, consecutive case series. The medical records were reviewed of all patients treated for culture-proven H. influenzae endophthalmitis at a single institution between January 1, 1980, and December 31, 2002. Visual acuity and antibiotic sensitivities. The study included 16 eyes of 16 patients with a median age of 68 years (range, 6 months-83 years) and a median follow-up of 26 months (range, 2 months-15 years). Clinical settings included post-trabeculectomy (n = 7), post-cataract surgery (n = 6), post-pars plana vitrectomy (n = 1), post-secondary intraocular lens insertion (n = 1), and post-suture removal from an extracapsular cataract wound (n = 1). Eleven (69%) cases were of delayed onset (>6 weeks from surgery/event), with a median interval between surgery/event and presentation with endophthalmitis of 18 months (range, 44 days-21 years); 5 (31%) cases were of acute onset (median, 6 days; range, 2-14 days). Presenting visual acuity was hand movements or better in 7 (44%) eyes. A vitreous tap and inject was performed initially in 9 (56%) eyes, and a vitrectomy was performed initially in the remaining 7 (44%) eyes. All eyes received intravitreal antibiotics on the day of presentation, and 11 (69%) received intravitreal dexamethasone. In vitro testing of the H. influenzae isolates revealed that 14 of 16 (88%) were sensitive to vancomycin, ampicillin, and trimethoprim/sulfamethoxazole; 15 of 16 (94%) were sensitive to aminoglycosides (1 isolate was resistant to gentamicin); and all were sensitive to cephalosporins, fluoroquinolones, and carbapenems. The organisms were sensitive to at least 1 of the initial antibiotics administered in all cases. Final visual acuity was 5/200 or better in 6 (38%) eyes, and 6 (38%) eyes had a final visual acuity of no light perception. Endophthalmitis caused by H. influenzae is generally associated with poor visual outcomes despite prompt treatment with intravitreal antibiotics to which the organisms were sensitive.",
+        "journal": "Ophthalmology",
+        "year": "2004",
+        "evidence_id": "PMID:15522367"
+      }
+    },
+    {
+      "id": "E8",
+      "source_id": "PMID:7523760",
+      "kind": "literature",
+      "summary": "[Ocular involvement in Whipple disease]. (Klinische Monatsblatter fur Augenheilkunde, 1994)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "7523760",
+        "title": "[Ocular involvement in Whipple disease].",
+        "abstract": "PATIENTS AND METHODS We present a 57-year-old white man with progressive deterioration of vision, who had a prolonged history of weakness, migratory arthralgias and loss of weight. Bilateral panuveitis, with iritis, inflammatory vitreous opacities associated with small, round, grayish retinal lesions. The duodenum showed a swollen mucosa, which was flecked over with pinpoint grayish grains. A small-bowel biopsy disclosed PAS-positive granules in the macrophages of the lamina propria mucosa, pathognomonic of Whipple's disease. RESULTS After antibiotic treatment with trimethoprim and sulfamethoxazole there was no relapse of the panuveitis during the follow-up period of 18 months.",
+        "journal": "Klinische Monatsblatter fur Augenheilkunde",
+        "year": "1994",
+        "evidence_id": "PMID:7523760"
+      }
+    },
+    {
+      "id": "E9",
+      "source_id": "PMID:17768563",
+      "kind": "literature",
+      "summary": "[Bilateral angle-closure glaucoma induced by trimetoprim and sulfamethoxazole combination: case report]. (Arquivos brasileiros de oftalmologia, 2007)",
+      "added_by": "literature",
+      "data": {
+        "pmid": "17768563",
+        "title": "[Bilateral angle-closure glaucoma induced by trimetoprim and sulfamethoxazole combination: case report].",
+        "abstract": "Sulfamethoxazole-trimethoprim (cotrimoxazole) is an antibiotic combination widely used for infections treatment and prophylaxis. These and others sulfonamides have been implicated in a rare syndrome of choroidal effusion with transient myopia and angle-closure glaucoma. Previous cases reported in literature evolved to complete resolution after drug withdrawal. In contrast, we describe a rare case in which a patient developed the syndrome while taking cotrimoxazole, but did not recover visual acuity. A 49-year-old man started Pneumocystis carini prophylaxis with cotrimoxazole; four days later, the patient presented severe ocular pain, hyperemia and chemosis. Intraocular pressure reached more than 50 mmHg in both eyes a 360 degrees choroidal effusion occurred. Medication was removed soon after the diagnosis was suspected and intraocular pressure decreased in four days. Even so total cataract and phthisis bulbi occurred in both eyes two months later. This would be the first case in the literature in which the outcome was unfavorable despite early diagnosis and withdrawal of the drug.",
+        "journal": "Arquivos brasileiros de oftalmologia",
+        "year": "2007",
+        "evidence_id": "PMID:17768563"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "agent": "label",
+      "text": "Ocular toxicity was not on the label in force on 2011-12-31 [E1].",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "agent": "data",
+      "text": "There were 286 reports, ROR 0.88 (95% CI 0.78-0.99) [E2]. Reports were stable in recent years [E3].",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "agent": "literature",
+      "text": "By 2011-12-31, 1 paper(s) reported ocular toxicity as a possible side effect of trimethoprim: \"[Bilateral angle-closure glaucoma induced by trimetoprim and sulfamethoxazole combination: case report].\" (2007) [E9].",
+      "evidence_ids": [
+        "E9"
+      ]
+    }
+  ],
+  "draft": "Trimethoprim was not on the label in force on 2011-12-31 [E1]. There were 286 reports, ROR 0.88 (95% CI 0.78-0.99), and reports were stable in recent years [E2][E3]. By 2011-12-31, 1 paper(s) reported ocular toxicity as a possible side effect of trimethoprim: \"Bilateral angle-closure glaucoma induced by trimetoprim and sulfamethoxazole combination: case report.\" (2007) [E9].",
+  "verdicts": [
+    {
+      "passed": true,
+      "problems": [
+        "warning: sentence 1 not supported by its evidence: None of the ocular toxicity related side effects are explicitly stated as 'not on the label'"
+      ]
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "label",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "data",
+      "tool": "faers_top",
+      "inputs": {
+        "drug": "trimethoprim",
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "literature",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "trimethoprim",
+        "event_terms": [
+          "OCULAR TOXICITY",
+          "VISION BLURRED",
+          "VISUAL ACUITY REDUCED",
+          "VISUAL IMPAIRMENT",
+          "CYSTOID MACULAR OEDEMA",
+          "MACULAR OEDEMA",
+          "RETINAL VEIN OCCLUSION",
+          "RETINAL VEIN THROMBOSIS",
+          "EYE HAEMORRHAGE",
+          "RETINAL HAEMORRHAGE",
+          "CORNEAL ENDOTHELIITIS",
+          "DRY EYE",
+          "EYE PAIN",
+          "GLAUCOMA",
+          "CATARACT",
+          "CATARACT NUCLEAR",
+          "CATARACT SUBCAPSULAR",
+          "GLAUCOMATOUS OPTIC DISC ATROPHY",
+          "ANGLE CLOSURE GLAUCOMA",
+          "BORDERLINE GLAUCOMA",
+          "DIABETIC GLAUCOMA",
+          "NORMAL TENSION GLAUCOMA",
+          "OCULAR HYPERTENSION",
+          "OPEN ANGLE GLAUCOMA",
+          "PHACOLYTIC GLAUCOMA",
+          "PIGMENTARY GLAUCOMA",
+          "IRITIS",
+          "IRIDOCYCLITIS",
+          "ULCERATIVE KERATITIS"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "new_signal",
+  "revisions": 0
+}

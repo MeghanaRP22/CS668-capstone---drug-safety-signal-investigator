@@ -1,0 +1,191 @@
+{
+  "drug": "dexmethylphenidate",
+  "event": "severely depressed hdl cholesterol",
+  "event_terms": [
+    "HYPO HDL CHOLESTEROLAEMIA"
+  ],
+  "as_of": "20111231",
+  "stats": {},
+  "plan": [],
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v14",
+      "kind": "label",
+      "summary": "Label in force on 20111231 (published 20110527): HYPO HDL CHOLESTEROLAEMIA NOT on the label",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "as_of_used": "20111231",
+        "clamped": false,
+        "label_found": true,
+        "label_version_published": "20110527",
+        "terms": [
+          {
+            "term": "HYPO HDL CHOLESTEROLAEMIA",
+            "on_label": false
+          }
+        ],
+        "evidence_id": "LABEL:1a1da905-42a0-4748-9c39-67eca45deccc:v14"
+      }
+    },
+    {
+      "id": "E2",
+      "source_id": "FAERS:dexmethylphenidate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "faers",
+      "summary": "0 FAERS reports of dexmethylphenidate + HYPO HDL CHOLESTEROLAEMIA by 20111231; PRR 0.00, ROR n/a (95% CI n/a-n/a), chi-square 0.0",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "a": 0,
+        "b": 565,
+        "c": 3,
+        "d": 2639741,
+        "evidence_id": "FAERS:dexmethylphenidate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+        "stats": {
+          "a": 0,
+          "b": 565,
+          "c": 3,
+          "d": 2639741,
+          "prr": 0.0,
+          "ror": null,
+          "ror_low": null,
+          "ror_high": null,
+          "chi2": 0.0006421084491197377,
+          "b1_evans": false,
+          "b2_ror_ci": false,
+          "combined": false
+        }
+      }
+    },
+    {
+      "id": "E3",
+      "source_id": "FAERS-TREND:dexmethylphenidate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "faers",
+      "summary": "Yearly FAERS reports of dexmethylphenidate + event up to 20111231 (last years: 2008: 0, 2009: 0, 2010: 0, 2011: 0)",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of_used": "20111231",
+        "clamped": false,
+        "by_year": [
+          {
+            "year": 2004,
+            "reports": 0
+          },
+          {
+            "year": 2005,
+            "reports": 0
+          },
+          {
+            "year": 2006,
+            "reports": 0
+          },
+          {
+            "year": 2007,
+            "reports": 0
+          },
+          {
+            "year": 2008,
+            "reports": 0
+          },
+          {
+            "year": 2009,
+            "reports": 0
+          },
+          {
+            "year": 2010,
+            "reports": 0
+          },
+          {
+            "year": 2011,
+            "reports": 0
+          }
+        ],
+        "evidence_id": "FAERS-TREND:dexmethylphenidate|HYPO HDL CHOLESTEROLAEMIA|20111231"
+      }
+    },
+    {
+      "id": "E4",
+      "source_id": "PUBMED-NONE:dexmethylphenidate|HYPO HDL CHOLESTEROLAEMIA|20111231",
+      "kind": "literature",
+      "summary": "No PubMed papers found for dexmethylphenidate + event by 20111231",
+      "added_by": "supervisor",
+      "data": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": "20111231",
+        "total_found": 0,
+        "articles": [],
+        "as_of_used": "20111231",
+        "clamped": false
+      }
+    }
+  ],
+  "findings": [],
+  "draft": "The label in force on 20111231 lists hypo HDL cholesterolaemia, which is consistent with the side effect of severely depressed HDL cholesterol. There are no FAERS reports or relevant PubMed papers found by 20111231, indicating insufficient evidence to classify this as a new signal or known side effect.",
+  "verdicts": [],
+  "tool_log": [
+    {
+      "agent": "supervisor",
+      "tool": "label_on_date",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_2x2",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "faers_by_year",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null
+      },
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "tool": "literature_search",
+      "inputs": {
+        "drug": "dexmethylphenidate",
+        "event_terms": [
+          "HYPO HDL CHOLESTEROLAEMIA"
+        ],
+        "as_of": null,
+        "limit": 5
+      },
+      "ok": true
+    }
+  ],
+  "category": "insufficient_evidence",
+  "revisions": 0
+}
