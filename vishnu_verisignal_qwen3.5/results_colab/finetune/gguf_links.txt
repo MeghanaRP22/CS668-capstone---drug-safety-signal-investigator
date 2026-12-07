@@ -1,0 +1,2 @@
+ft /content/drive/MyDrive/verisignal_ft/ft-q4_k_m.gguf
+base /content/drive/MyDrive/verisignal_ft/base-q4_k_m.gguf

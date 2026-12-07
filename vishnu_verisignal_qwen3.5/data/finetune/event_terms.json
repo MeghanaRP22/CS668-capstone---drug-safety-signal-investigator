@@ -1,0 +1,68 @@
+{
+ "Acute liver injury": [
+  "Acute hepatic failure",
+  "Cholestatic liver injury",
+  "Drug-induced liver injury",
+  "Hepatic failure",
+  "Hepatic necrosis",
+  "Hepatitis",
+  "Hepatitis acute",
+  "Hepatitis fulminant",
+  "Hepatocellular injury",
+  "Hepatotoxicity",
+  "Jaundice",
+  "Liver injury",
+  "Mixed liver injury"
+ ],
+ "Acute myocardial infarction": [
+  "Acute myocardial infarction",
+  "Myocardial infarction",
+  "Silent myocardial infarction"
+ ],
+ "Acute kidney injury": [
+  "Acute kidney injury",
+  "Acute prerenal failure",
+  "Renal failure",
+  "Renal failure acute",
+  "Renal tubular necrosis"
+ ],
+ "Upper gastrointestinal bleeding": [
+  "Duodenal haemorrhage",
+  "Duodenal ulcer haemorrhage",
+  "Gastric haemorrhage",
+  "Gastric ulcer haemorrhage",
+  "Gastrointestinal haemorrhage",
+  "Haematemesis",
+  "Melaena",
+  "Oesophageal haemorrhage",
+  "Peptic ulcer haemorrhage",
+  "Upper gastrointestinal haemorrhage"
+ ],
+ "Aplastic anemia": [
+  "Aplastic anaemia",
+  "Bone marrow failure",
+  "Pancytopenia"
+ ],
+ "Cardiac valve disease": [
+  "Aortic valve incompetence",
+  "Cardiac valve disease",
+  "Mitral valve incompetence",
+  "Tricuspid valve incompetence"
+ ],
+ "Neutropenia or agranulocytosis": [
+  "Agranulocytosis",
+  "Febrile neutropenia",
+  "Leukopenia",
+  "Neutropenia",
+  "Neutrophil count decreased",
+  "White blood cell count decreased"
+ ],
+ "Rhabdomyolysis": [
+  "Myoglobinuria",
+  "Rhabdomyolysis"
+ ],
+ "Stevens-Johnson syndrome": [
+  "Stevens-Johnson syndrome",
+  "Toxic epidermal necrolysis"
+ ]
+}
