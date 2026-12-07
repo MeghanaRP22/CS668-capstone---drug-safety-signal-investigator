@@ -6,9 +6,6 @@ What the page does, top to bottom:
     1. You type a drug, a side effect (MedDRA terms) and a date ("as of").
     2. Stage 1 (code, no AI): 2x2 table from FAERS -> PRR, ROR + 95% CI, chi-square -> flags.
     3. Evidence the agents will use: reports per year, label check, PubMed papers.
-    4. Stage 2 (button): the full multi-agent investigation (LangGraph workflow in dsi/graph.py):
-       Label, Data and Literature agents -> Supervisor report -> Critic checks -> verdict.
-       Needs Ollama running on the laptop.
 All data come through the SAME functions our MCP tools use, with the same time lock.
 """
 import os
@@ -22,12 +19,10 @@ import streamlit as st
 # Our code lives in src/dsi. Streamlit does not know that, so we tell Python where to look.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from dsi import llm  # noqa: E402
 from dsi.connectors.faers import FaersClient  # noqa: E402
 from dsi.connectors.labels import LabelClient  # noqa: E402
 from dsi.connectors.literature import PubMedClient  # noqa: E402
 from dsi.mcp_servers import faers_trend, label_check  # noqa: E402
-from dsi.graph import investigate  # noqa: E402
 from dsi.stats.disproportionality import evaluate  # noqa: E402
 
 # API keys: on Streamlit Cloud they come from "Secrets"; on the laptop from .env. Never in GitHub.
@@ -83,16 +78,12 @@ with st.sidebar:
     terms_text = st.text_input("Side effect (MedDRA terms, comma-separated)", "AORTIC ANEURYSM")
     as_of_date = st.date_input("As of (time lock)", date(2017, 12, 31),
                                min_value=date(2004, 1, 1), max_value=date.today())
-    model = st.selectbox("Model for the agents", ["qwen2.5:3b", "dsi-qwen"],
-                         format_func=lambda m: {"qwen2.5:3b": "Qwen2.5-3B (base)",
-                                                "dsi-qwen": "Qwen2.5-3B (fine-tuned)"}[m])
     run = st.button("Run screening", type="primary")
+    if run:
+        st.session_state["screened"] = True
     st.caption("Only data available on the 'as of' date are used, like going back in time.")
 
-# Streamlit re-runs the page on every click, so remember that screening was started.
-if run:
-    st.session_state["screened"] = True
-if not st.session_state.get("screened"):
+if not (run or st.session_state.get("screened")):
     st.info("Enter a drug, a side effect and a date on the left, then press **Run screening**.")
     st.stop()
 
@@ -174,59 +165,35 @@ with tab_lit:
             st.markdown(f"- **{a['title']}** ({a['journal']}, {a['year']}) "
                         f"[{a['evidence_id']}](https://pubmed.ncbi.nlm.nih.gov/{a['pmid']}/)")
 
-
-# ---- Stage 2: the multi-agent investigation -----------------------------------
-st.subheader("Stage 2: Multi-agent investigation")
-st.caption("Orchestrator (LangGraph): Label agent -> Data agent -> Literature agent -> "
-           "Supervisor writes a cited report -> Critic checks it with code (max 3 drafts, then a code fallback).")
-
-CATEGORY_TEXT = {"new_signal": "New signal", "known": "Known risk (on the label)",
-                 "insufficient_evidence": "Insufficient evidence"}
-key = (drug, terms, as_of, model)
-
-if st.button("Run the agent team", type="primary"):
-    os.environ["DSI_MODEL"] = model            # the agents read the model name at each call
-    if not llm.is_available():
-        st.error(f"Ollama is not running or the model '{model}' is not downloaded. "
-                 "Open the Ollama app and try again.")
-        st.stop()
-    with st.spinner("The agents are working (about 1 to 3 minutes)..."):
+# ---------------- Stage 2: multi-agent investigation ----------------
+st.divider()
+st.header("Stage 2: Multi-agent investigation")
+st.caption("Label, Data and Literature agents gather time-locked evidence; the Supervisor writes a cited report; the Critic checks every sentence.")
+model_choice = st.radio("Model", ["Base Qwen (qwen2.5:3b)", "Fine-tuned Qwen (dsi-qwen)"], horizontal=True)
+if st.button("Investigate with agents"):
+    import os
+    os.environ["DSI_MODEL"] = "dsi-qwen" if model_choice.startswith("Fine") else "qwen2.5:3b"
+    from dsi import llm
+    from dsi.graph import investigate
+    with st.spinner("The agents are working (about 1-2 minutes)..."):
         try:
-            st.session_state["agent_result"] = (key, investigate(drug, ", ".join(terms).lower(),
-                                                                 list(terms), as_of))
+            r = investigate(drug, ", ".join(terms).lower(), list(terms), as_of, save_dir="reports/runs")
         except Exception as exc:
-            st.error(f"The investigation could not finish: {exc}")
-            st.stop()
-
-saved = st.session_state.get("agent_result")
-if not saved or saved[0] != key:
-    st.info("Press **Run the agent team** to investigate this case with the agents.")
-    st.stop()
-r = saved[1]
-
-m1, m2, m3, m4 = st.columns(4)
-m1.metric("Verdict", CATEGORY_TEXT.get(r["category"], r["category"]))
-m2.metric("Report written by", "AI Supervisor" if r["finalized_by"] == "model" else "Code fallback")
-m3.metric("Rewrites", r["revisions"])
-m4.metric("Critic's final check", "Passed" if r["final_check_passed"] else "Failed")
-
-st.markdown("**Report** (every sentence cites evidence)")
-st.success(r["report"] or "(no report)")
-
-col_a, col_b = st.columns(2)
-with col_a:
-    st.markdown("**Workflow, step by step**")
-    st.markdown("\n".join(f"{n}. `{line}`" for n, line in enumerate(r["log"], 1)))
-with col_b:
-    st.markdown("**Evidence store**")
-    st.markdown("\n".join(f"- {e}" for e in r["evidence"]))
-
-problems = [p for p in r["critic_problems"] if p]
-if problems or r["warnings"]:
-    with st.expander("Critic notes"):
-        for n, p in enumerate(problems, 1):
-            st.write(f"Draft {n}: " + "; ".join(p))
+            r = {"error": f"{type(exc).__name__}: {exc}"}
+    if "error" in r:
+        st.error(r["error"])
+    else:
+        show = {"new_signal": st.success, "known": st.info, "insufficient_evidence": st.warning}
+        show.get(r["category"], st.write)(f"Category: **{r['category']}**")
+        st.subheader("Cited report")
+        st.write(r["report"])
+        st.caption(f"Model: {llm.model_name()} | finalized by: {r['finalized_by']} | "
+                   f"revisions: {r['revisions']} | Critic passed: {r['final_check_passed']}")
         for w in r["warnings"]:
-            st.write(f"Warning (model check, not blocking): {w}")
-if r.get("saved_to"):
-    st.caption(f"Full audit trail saved to {r['saved_to']}")
+            st.caption(f"Critic warning: {w}")
+        with st.expander("Workflow steps (LangGraph)"):
+            for line in r["log"]:
+                st.write("- " + line)
+        with st.expander("Evidence used"):
+            for e in r["evidence"]:
+                st.write("- " + e)
