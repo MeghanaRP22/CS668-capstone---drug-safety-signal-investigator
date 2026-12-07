@@ -29,7 +29,6 @@ name-blinding numbers come from there. Unless stated, every run uses the
 | Fig. 3, Qwen3.5-4B row (0.65 → 0.67) | `results_a100/per_pair_137.csv` (single and multi flags) | yes/no AUC = (caught / 62 + (1 − false alarms / 75)) / 2 |
 | Fine-tuned vs untuned Qwen3.5-4B (multi-agent AUC 0.72 vs 0.71, p = 0.31) | `results_colab/models/ft/`, `results_colab/models/base/` | command B |
 | Name blinding (411 tasks, laptop; the model named the hidden drug in 11 tasks) | `results/single.jsonl`, `single_blind.jsonl`, `single_blind_guess.jsonl` | `uv run --with scipy python scripts/draft2_analysis.py` |
-| Qwen2.5-3B rows (Fig. 3, the second-model and QLoRA bullets) | Meghana's repository, not this one | — |
 
 Command A, the A100 runs:
 
