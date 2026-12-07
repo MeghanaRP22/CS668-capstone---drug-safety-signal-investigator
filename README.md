@@ -9,7 +9,7 @@ AI agents find a drug safety warning before the FDA added it to the drug label?
 
 ## workflow
 
-Our project follows this workflow::
+Our project follows this workflow:
 
 1. **Time lock.** Every check sees only data dated on or before a cut-off date.
 2. **Three evidence agents.** Label agent (is the side effect on the label at that date?),
@@ -21,10 +21,10 @@ Our project follows this workflow::
 We tested our system on 137 drug-side effect pairs from Harpaz et al. (2014):
 62 true warnings (2013 FDA label changes) and 75 negative controls.
 
-| Folder | Model | Highlights |
-|---|---|---|
-| `dsi_qwen2.5/` | Qwen2.5-3B, base and QLoRA fine-tuned | LangGraph workflow with MCP tools, Supervisor and Critic; Streamlit demo app |
-| `verisignal_qwen3.5/` | Qwen3.5-4B, base and LoRA fine-tuned | Orchestrator agent, 0 to 1 score (AUC), 3 cut-offs, A100 runs |
+| Folder | Model | Highlights | Details |
+|---|---|---|---|
+| [`dsi_qwen2.5/`](dsi_qwen2.5/) | Qwen2.5-3B, base and QLoRA fine-tuned | LangGraph workflow with MCP tools, Supervisor and Critic; Streamlit demo app | [README](dsi_qwen2.5/README.md) |
+| [`verisignal_qwen3.5/`](verisignal_qwen3.5/) | Qwen3.5-4B, base and LoRA fine-tuned | Orchestrator agent, 0 to 1 score (AUC), 3 cut-offs, A100 runs | [README](verisignal_qwen3.5/README.md) |
 
 Each folder is a separate Python project with its own README.
 
