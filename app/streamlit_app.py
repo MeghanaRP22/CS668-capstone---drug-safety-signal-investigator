@@ -79,9 +79,11 @@ with st.sidebar:
     as_of_date = st.date_input("As of (time lock)", date(2017, 12, 31),
                                min_value=date(2004, 1, 1), max_value=date.today())
     run = st.button("Run screening", type="primary")
+    if run:
+        st.session_state["screened"] = True
     st.caption("Only data available on the 'as of' date are used, like going back in time.")
 
-if not run:
+if not (run or st.session_state.get("screened")):
     st.info("Enter a drug, a side effect and a date on the left, then press **Run screening**.")
     st.stop()
 
@@ -162,3 +164,36 @@ with tab_lit:
         for a in lit["articles"]:
             st.markdown(f"- **{a['title']}** ({a['journal']}, {a['year']}) "
                         f"[{a['evidence_id']}](https://pubmed.ncbi.nlm.nih.gov/{a['pmid']}/)")
+
+# ---------------- Stage 2: multi-agent investigation ----------------
+st.divider()
+st.header("Stage 2: Multi-agent investigation")
+st.caption("Label, Data and Literature agents gather time-locked evidence; the Supervisor writes a cited report; the Critic checks every sentence.")
+model_choice = st.radio("Model", ["Base Qwen (qwen2.5:3b)", "Fine-tuned Qwen (dsi-qwen)"], horizontal=True)
+if st.button("Investigate with agents"):
+    import os
+    os.environ["DSI_MODEL"] = "dsi-qwen" if model_choice.startswith("Fine") else "qwen2.5:3b"
+    from dsi import llm
+    from dsi.graph import investigate
+    with st.spinner("The agents are working (about 1-2 minutes)..."):
+        try:
+            r = investigate(drug, ", ".join(terms).lower(), list(terms), as_of, save_dir="reports/runs")
+        except Exception as exc:
+            r = {"error": f"{type(exc).__name__}: {exc}"}
+    if "error" in r:
+        st.error(r["error"])
+    else:
+        show = {"new_signal": st.success, "known": st.info, "insufficient_evidence": st.warning}
+        show.get(r["category"], st.write)(f"Category: **{r['category']}**")
+        st.subheader("Cited report")
+        st.write(r["report"])
+        st.caption(f"Model: {llm.model_name()} | finalized by: {r['finalized_by']} | "
+                   f"revisions: {r['revisions']} | Critic passed: {r['final_check_passed']}")
+        for w in r["warnings"]:
+            st.caption(f"Critic warning: {w}")
+        with st.expander("Workflow steps (LangGraph)"):
+            for line in r["log"]:
+                st.write("- " + line)
+        with st.expander("Evidence used"):
+            for e in r["evidence"]:
+                st.write("- " + e)
