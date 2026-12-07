@@ -29,7 +29,7 @@ Both builds are tested on the same 137 drug-side effect pairs from Harpaz et al.
 The two folders are separate Python projects with their own setup. Open a terminal in the
 folder you want to run.
 
-## Quick start
+
 
 ```bash
 # DSI (Qwen2.5-3B)
