@@ -7,7 +7,7 @@ Advisor: Dr. Krishna Bathula
 **Question:** using only the evidence that existed before a past date, can a team of small
 AI agents find a drug safety warning before the FDA added it to the drug label?
 
-## workflow
+## Workflow
 
 Our project follows this workflow:
 
