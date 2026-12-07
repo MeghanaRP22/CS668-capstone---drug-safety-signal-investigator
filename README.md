@@ -15,6 +15,20 @@ laptop. Fine-tuning was done once on a free Google Colab T4 GPU.
 **Where each number on the poster comes from:** see
 [`docs/EVIDENCE.md`](docs/EVIDENCE.md).
 
+## Team builds
+
+This repository holds both team builds of the same workflow (time-locked
+evidence, Label / Data / Literature agents, cited report, Critic). Both use the
+same 137 Harpaz drug-event pairs, and the poster reports both models.
+
+| Build | Model | Where | How to run |
+|---|---|---|---|
+| DSI (Meghana) | Qwen2.5-3B, base and QLoRA fine-tuned | `main` branch (this page) | Setup below, then `streamlit run app/streamlit_app.py` |
+| VeriSignal (Vishnu) | Qwen3.5-4B, base and LoRA fine-tuned | [`dev` branch](https://github.com/MeghanaRP22/CS668-capstone---drug-safety-signal-investigator/tree/dev) | See the README on that branch (`uv sync`, `uv run verisignal ...`) |
+
+The two builds are separate Python projects with their own setup, so they are
+kept on separate branches.
+
 ## How it works
 
 1. **Time lock.** Each test case has a date T (12 months before the FDA
