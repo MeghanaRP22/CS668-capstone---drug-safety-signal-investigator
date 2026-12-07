@@ -4,7 +4,6 @@
 #   bash scripts/run_model.sh LABEL OLLAMA_TAG [METHOD ...]        (default methods: single multi)
 #
 #   bash scripts/run_model.sh qwen25_3b    qwen2.5:3b
-#   bash scripts/run_model.sh qwen25_3b_ft dsi-qwen25-3b-ft         (Meghana's fine-tuned model, once registered)
 #
 # Results go to results/models/LABEL/<method>.jsonl, so they never mix with the main results. The statistics
 # baseline is copied in, so every folder can be analysed on its own. Same sample as every other pilot arm:

@@ -16,7 +16,8 @@ poster number and the command that recomputes it.*
 
 The poster's main numbers come from the runs on an NVIDIA A100 at the National Research Platform (NRP), saved in
 `results_a100/`, and from the fine-tuning runs on Google Colab, saved in `results_colab/`. The `results/` folder
-holds the earlier laptop runs; only the name-blinding numbers come from there. Unless stated, every run uses the
+holds earlier runs (the laptop runs of November 16–18 and an earlier 60-task multi-agent pilot); only the
+name-blinding numbers come from there. Unless stated, every run uses the
 137 Harpaz pairs (62 true warnings, 75 negative controls) at a cut-off 12 months before the label change.
 
 | Poster item | Files | Recompute with |
@@ -25,8 +26,8 @@ holds the earlier laptop runs; only the name-blinding numbers come from there. U
 | Table 2 (agent measures) and Table 3 (guardrails: 35 of 567 claims removed, 4 verdicts fixed) | `results_a100/multi.jsonl`, `evidence.sqlite` | command A, section 7 |
 | Table 3, specialist number check (60 tasks) | `results_a100/multi_guard.jsonl` | command A, section 6 |
 | Model alone (60-task pilot, AUC 0.55) | `results_a100/no_tools.jsonl` | command A, section 6 |
-| Fig. 3, Qwen3.5-4B row (0.65 → 0.67) | `results_a100/single.jsonl`, `multi.jsonl` | yes/no AUC = (caught / 62 + (1 − false alarms / 75)) / 2 |
-| Fine-tuned vs untrained Qwen3.5-4B (multi-agent AUC 0.72 vs 0.71, p = 0.31) | `results_colab/models/ft/`, `results_colab/models/base/` | command B |
+| Fig. 3, Qwen3.5-4B row (0.65 → 0.67) | `results_a100/per_pair_137.csv` (single and multi flags) | yes/no AUC = (caught / 62 + (1 − false alarms / 75)) / 2 |
+| Fine-tuned vs untuned Qwen3.5-4B (multi-agent AUC 0.72 vs 0.71, p = 0.31) | `results_colab/models/ft/`, `results_colab/models/base/` | command B |
 | Name blinding (411 tasks, laptop; the model named the hidden drug in 11 tasks) | `results/single.jsonl`, `single_blind.jsonl`, `single_blind_guess.jsonl` | `uv run --with scipy python scripts/draft2_analysis.py` |
 | Qwen2.5-3B rows (Fig. 3, the second-model and QLoRA bullets) | Meghana's repository, not this one | — |
 
@@ -37,7 +38,7 @@ VERISIGNAL_RESULTS_DIR=results_a100 VERISIGNAL_EVIDENCE_DB=results_a100/evidence
   uv run --with scipy python scripts/draft2_analysis.py
 ```
 
-Command B, fine-tuned (`ft`) vs untrained (`base`) model, both built through the same conversion steps:
+Command B, fine-tuned (`ft`) vs untuned (`base`) model, both built through the same conversion steps:
 
 ```bash
 uv run --with scipy python scripts/compare_models.py \
@@ -49,6 +50,14 @@ uv run --with scipy python scripts/compare_models.py \
 `results_a100/analysis_full12.txt` is the saved output of command A from the NRP run; re-running the command gives
 the same numbers. The agents' saved reports are in the `.jsonl` files, one line per task; `evidence.sqlite` is the
 evidence ledger, every tool result the agents saw, stored under the IDs (E1, E2, …) that their claims cite.
+
+**One table per pair.** `results_a100/per_pair_137.csv` has one row for each of the 137 pairs: the true answer and
+every system's verdict, score and flag (statistics, single agent, multi-agent with and without the verifier and the
+verdict rule, and the fine-tuned and untuned models from Colab). `scripts/per_pair_table.py` builds it from the saved
+runs, and `results_a100/per_pair_137_columns.txt` explains each column.
+
+**Figures.** `figures/` contains `fig1_architecture.png`, `fig1_architecture.pdf`, `fig2.png`, and `fig3.png`.
+
 
 **Notebooks** (`notebooks/`) show how each GPU run was started:
 
@@ -136,6 +145,10 @@ those copies with later changes. The trained LoRA weights (85 MB per file) are n
 
 All LLM methods use the same model at temperature 0, fixed seed, thinking mode off.
 
+Built and tested but not run for the poster: `multi_blind`, and `multi_revise` (critique-and-revise: the orchestrator
+repairs claims the verifier removed and the verifier re-checks them; see `agents/multi.py`). No results from them
+are reported.
+
 ### How the hard parts are handled
 
 - **No data after *T*.** The cut-off is set when the tool server starts; no tool accepts a date. Every openFDA
@@ -215,7 +228,7 @@ These match the team's earlier openFDA numbers (57% / 18% at 6 months, 44% at 24
   it avoided (clopidogrel and hypercalcemia) are the same error, "known" without label support.
 - **Unsupported "known" verdicts:** 44 of its 55 "known" verdicts contradict the label tool, which reported the event
   absent. The model misreads "label found" as "event on the label". A deterministic check (as the critic does for
-  numbers) would catch this; not yet applied.
+  numbers) would catch this; it was added later as the verdict rule (`multi_rule`).
 - None of the 87 zero-report tasks is flagged now (82 insufficient, 5 known). Before the fix the tool returned a
   continuity-corrected ROR for them and the agent flagged 8.
 
@@ -281,5 +294,5 @@ All web requests are cached in `data/cache/`, so re-runs do not re-query any API
 - DailyMed label history starts around 2006; when no version was published before *T*, the label agent says so.
 - The model was trained long after 2013 and may know these warnings. `no_tools` measures that memory and the
   `*_blind` methods block recall by name; neither can rule out recognition from details, which `guess` measures.
-- A 4B model is weaker at multi-step tool use and at judging claims; `qwen3.5:9b` is the planned upgrade if
-  results are noisy.
+- A 4B model is weaker at multi-step tool use and at judging claims. The larger Qwen3.5-9B was used only as the
+  teacher that produced the fine-tuning examples.
